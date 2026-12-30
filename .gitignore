@@ -1,0 +1,8 @@
+__pycache__/
+*.tmp
+/ShanShui-Overnight-RC03-PC.zip
+# 15:40 那次被掐断的下载，已被 focus2.json 取代
+data/osm/focus.json
+# 截图脚本出错时误生成的两张图（文件名是坏的），删不删等本人定
+docs/shots$1.png
+docs/shots${1}.png
