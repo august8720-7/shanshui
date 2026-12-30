@@ -1,0 +1,78 @@
+import fs from 'node:fs'
+import assert from 'node:assert/strict'
+import {start} from '../tests/browser.mjs'
+const dir=process.env.OUT||'QA/interactive'
+fs.mkdirSync(dir,{recursive:true})
+const {browser,page}=await start(1360,820)
+const base=process.env.BASE||'http://127.0.0.1:3000/'
+const offline=base.startsWith('file:');const errors=[]
+page.setDefaultTimeout(180000)
+page.on('pageerror',e=>errors.push(e.message))
+page.on('console',m=>{if(m.type()==='error')errors.push(m.text().slice(0,260))})
+page.on('requestfailed',r=>errors.push(r.url().slice(0,100)))
+page.on('request',r=>{if(offline&&/^https?:/.test(r.url()))errors.push('External URL '+r.url().slice(0,120))})
+page.on('response',r=>{if(r.status()>=400)errors.push(r.status()+' '+r.url().slice(0,100))})
+const snap=name=>page.screenshot({path:dir+'/'+name+'.jpg',quality:94,timeout:145000})
+const action=k=>page.locator('[data-act="'+k+'"]').first()
+const status=async()=>page.locator('#area').innerText()
+const station=async(i,label)=>{
+ await page.locator('#stops button').nth(i).click()
+ if(!offline)await page.evaluate(async()=>{
+  await dev.refined.settle();dev.frame(0,true)
+ })
+ await page.waitForFunction(i=>{
+  const text=document.getElementById('length').textContent
+  const d=parseInt(text,10)
+  return i===1?d>37&&d<62:d>192&&d<224
+ },i)
+ await page.waitForTimeout(410)
+ await snap(label)
+}
+try{
+ if(offline)await page.context().setOffline(true)
+ await page.goto(base+(offline?'':'?view=gate&camera=25d&time=afternoon&quality=auto&studio=1'),{waitUntil:'load',timeout:210000})
+ await page.waitForSelector('body[data-ready=true]',{timeout:240000})
+ await page.waitForTimeout(1200)
+ assert.equal(await status(),'武状元坊')
+ assert.equal(await action('miniRoute').innerText(),'走到霁虹桥')
+ await snap('01-gate')
+ if(!offline)await page.evaluate(()=>{if(dev.R.scene.getObjectByName('浴鹄湾 · Dot02')?.children?.length!==4)throw Error('Dot02 missing')})
+ await action('miniRoute').click()
+ await action('pause').click()
+ assert.equal(await page.locator('#stops button').count(),5)
+ assert.equal(await page.locator('#route-name').innerText(),'武状元坊 · 霁虹桥')
+ await station(1,'02-shore')
+ await station(3,'03-gallery')
+ await page.keyboard.press('KeyP')
+ if(!offline)assert(await page.evaluate(()=>dev.ex.displayCamera.isOrthographicCamera))
+ await action('speed').click()
+ assert.equal(await action('speed').innerText(),'2×')
+ const slider=page.locator('#position')
+ await slider.evaluate(el=>{el.value='992';el.dispatchEvent(new Event('input',{bubbles:true}))})
+ await page.waitForFunction(()=>document.querySelector('#area').textContent==='霁虹桥')
+ await snap('04-arrival')
+ await page.keyboard.down('KeyW')
+ await page.waitForSelector('.voyage',{state:'hidden'})
+ await page.keyboard.up('KeyW')
+ await page.keyboard.press('KeyM')
+ await page.waitForSelector('#list [data-place]')
+ assert.equal(await page.locator('#list [data-place]').count(),31)
+ await page.keyboard.press('Escape')
+ await page.keyboard.press('KeyH')
+ const fx=page.locator('#optics-switch')
+ const on=await fx.getAttribute('aria-checked')
+ await fx.click()
+ assert.notEqual(await fx.getAttribute('aria-checked'),on)
+ await fx.click();await page.keyboard.press('Escape')
+ await page.setViewportSize({width:412,height:890})
+ await page.waitForTimeout(680)
+ await action('map').click()
+ await page.locator('#list [data-place="wuzhuang"]').first().click()
+ await page.waitForFunction(()=>document.querySelector('#area').textContent==='武状元坊')
+ await snap('05-phone')
+ await action('miniRoute').click()
+ await action('pause').click()
+ await station(3,'06-phone-journey')
+ assert.deepEqual(errors,[])
+ console.log('PASS '+(offline?'offline':'dev')+' · gate, travel, pause, waypoints, speed, projection, timeline scrub, manual handoff, 31 locations, optics, phone-width controls')
+}finally{if(errors.length)console.log('ERROR',errors.slice(0,5));await browser.close()}

@@ -1,0 +1,1600 @@
+{
+  "build": "WestLake Dot05 · Park01",
+  "file": "WestLake-Dot05.html",
+  "sha256": "a79d016c335ca7bcc344979ce07190c11d08f82e8bb4330350e0dfe61c16fad1",
+  "bytes": 58375975,
+  "comparedTo": "0cb881c01caa1cecf77467248ec82f5bd6117fa9de095c16bf65f13160513a38",
+  "scope": "31 direct landmark arrivals; 7 routes at actual start/pause/scrub checkpoints; 14 fixed cinematic views (not extra landmarks). Offline Chromium SwiftShader. No repair coverage outside tested locations.",
+  "curated": [
+    {
+      "id": "collar",
+      "place": "yuhu",
+      "time": "afternoon",
+      "season": "autumn",
+      "mode": "shoulder",
+      "pixels": [
+        1248,
+        780
+      ],
+      "libraryModelSlots": [
+        "field-gate/far/4efc7a27caf04fc271a2e8d0d73edf92f69ed89b00feafa9fc7023f56503a16a",
+        "yuhu-jihong/far/da71331cd0fc35368fa157b12cccde7e634ebb7d57aea20cf91c6aee7a8d68df"
+      ],
+      "sha256": [
+        "d50589599503e017e6ac23a4bd629cb679705f1f2d8d4f33bbf578c97e742cf4",
+        "8fa25cae79cb48e9618258539cc26a0a7c09a4602a6da2c1584282447a06ae17"
+      ],
+      "calls": [
+        1266,
+        1264
+      ],
+      "triangles": [
+        1529033,
+        1560623
+      ]
+    },
+    {
+      "id": "evening",
+      "place": "ji",
+      "time": "sunset",
+      "season": "autumn",
+      "mode": "eye",
+      "pixels": [
+        1248,
+        780
+      ],
+      "libraryModelSlots": [],
+      "sha256": [
+        "93779759b7afe6b4bcdd7953e7c6cfddb82d8c92be1a1108675a75e8eceb4ef9",
+        "b584607ba50160e3de758b0ec5a757a401b21c0a3ca375a601c70cf46de325ac"
+      ],
+      "calls": [
+        1209,
+        1211
+      ],
+      "triangles": [
+        1039391,
+        1041791
+      ]
+    },
+    {
+      "id": "rings",
+      "place": "moon",
+      "time": "afternoon",
+      "season": "autumn",
+      "mode": "boat",
+      "pixels": [
+        1248,
+        780
+      ],
+      "libraryModelSlots": [],
+      "sha256": [
+        "c75a75822d9a050b4cfaa3fabec306c2f49aa65d82ae9f6d04e125eb36fa78c6",
+        "18fd1a5e7472e96afac9033eac1f6d0e21e5d806518582112eb4c15a5ea6f235"
+      ],
+      "calls": [
+        1338,
+        1338
+      ],
+      "triangles": [
+        1118925,
+        1121949
+      ]
+    },
+    {
+      "id": "shade",
+      "place": "hu",
+      "time": "afternoon",
+      "season": "autumn",
+      "mode": "high",
+      "pixels": [
+        1248,
+        780
+      ],
+      "libraryModelSlots": [],
+      "sha256": [
+        "5bab1b63b61b28a8ba4a73eb165cd6e3aff453c7cf74db48f9c6a3c7f4f06d54",
+        "9f0f8b1f071873a0d9aff1dba60d11b582f5b36a343ba471390cd137daadbaa0"
+      ],
+      "calls": [
+        423,
+        425
+      ],
+      "triangles": [
+        1456504,
+        1499688
+      ]
+    },
+    {
+      "id": "plume",
+      "place": "bao",
+      "time": "afternoon",
+      "season": "autumn",
+      "mode": "high",
+      "pixels": [
+        1248,
+        780
+      ],
+      "libraryModelSlots": [],
+      "sha256": [
+        "ec57521c5b17feffcb31f630c014dec0d88681e1cb68ea30545e4ee57f608331",
+        "e81c5aa48f9de08917aa5682568f84d67888cc57130e8c1103390a35b861215d"
+      ],
+      "calls": [
+        453,
+        454
+      ],
+      "triangles": [
+        1444851,
+        1470532
+      ]
+    },
+    {
+      "id": "lotus",
+      "place": "lotus",
+      "time": "day",
+      "season": "spring",
+      "mode": "eye",
+      "pixels": [
+        1248,
+        780
+      ],
+      "libraryModelSlots": [],
+      "sha256": [
+        "67ed16e32a001f57dee905e897af62afc62ed308cfb63a0cd00f3b659f49f803",
+        "603b4970e4163b4256103d0b20809feaff507bbb7fbf6485238bde3651983f88"
+      ],
+      "calls": [
+        1658,
+        1658
+      ],
+      "triangles": [
+        1880809,
+        1908117
+      ]
+    },
+    {
+      "id": "freeze",
+      "place": "duan",
+      "time": "day",
+      "season": "winter",
+      "mode": "eye",
+      "pixels": [
+        1248,
+        780
+      ],
+      "libraryModelSlots": [],
+      "sha256": [
+        "a094684bc308744bd23b3395ce739af223a7e7ba103929dd3949e91df382e8ec",
+        "a581c216df66192ae36531e1692682a383683070dd9841fc56876120924df98f"
+      ],
+      "calls": [
+        1682,
+        1682
+      ],
+      "triangles": [
+        1445023,
+        1449085
+      ]
+    },
+    {
+      "id": "lamps",
+      "place": "bai",
+      "time": "night",
+      "season": "autumn",
+      "mode": "eye",
+      "pixels": [
+        1248,
+        780
+      ],
+      "libraryModelSlots": [],
+      "sha256": [
+        "23cfa8cba2a089a4fe13a73f6d3342d9ffb13197fc610eb39225708feaf27841",
+        "2a038936edbae99a197b16c70d8169c0e78e0fd3e0747457835f26dbd5f7863a"
+      ],
+      "calls": [
+        1082,
+        1079
+      ],
+      "triangles": [
+        1134553,
+        1142697
+      ]
+    },
+    {
+      "id": "fish",
+      "place": "fish",
+      "time": "day",
+      "season": "summer",
+      "mode": "eye",
+      "pixels": [
+        1248,
+        780
+      ],
+      "libraryModelSlots": [
+        "su-suolan/far/fd84d96fe44b47cc4881a6a6f556e00be0c2bf9ab16a6421b90748abc8f6a233",
+        "su-yingbo/far/89777c5e4a8ab35fd5ca093b41e8c8b98cb195f682d2e96db6f7010edbc096d2",
+        "yuhu-jihong/far/da71331cd0fc35368fa157b12cccde7e634ebb7d57aea20cf91c6aee7a8d68df"
+      ],
+      "sha256": [
+        "565f440070ffb78b5476ab9df31fc1310183b98488b5e63b250669244d1b947a",
+        "bfd4652d0d3a34ed33a850a50d4cf7b4e313443e4044a1ea4497d0175b518a88"
+      ],
+      "calls": [
+        1436,
+        1436
+      ],
+      "triangles": [
+        2041711,
+        2068107
+      ]
+    },
+    {
+      "id": "crossing",
+      "place": "yuhu",
+      "time": "afternoon",
+      "season": "autumn",
+      "mode": "shoulder",
+      "pixels": [
+        1248,
+        780
+      ],
+      "libraryModelSlots": [
+        "yuhu-jihong/near/c0dec16add15d91c6c6a869e5e2274e0def990a1f87c99f7e2b0d84b3c47dbae"
+      ],
+      "sha256": [
+        "28360034068d03ba9b0a1ffdf6fd42ecf768e4e0113341d28c7f29fba467d179",
+        "a09f54d8207bb29755f7d934e2d2734bf5ffd25e81a0e961e7441bb06af1b9e6"
+      ],
+      "calls": [
+        1830,
+        1830
+      ],
+      "triangles": [
+        2738989,
+        2757105
+      ]
+    },
+    {
+      "id": "lanes",
+      "place": "su",
+      "time": "afternoon",
+      "season": "autumn",
+      "mode": "high",
+      "pixels": [
+        1248,
+        780
+      ],
+      "libraryModelSlots": [
+        "field-dawn/near/bb25f12b68685a6c0cd9ac4ebd718cb220968c46b30f2265dd611d61cd6bbf9d",
+        "su-stele/near/b4470e450269578308d8ff6b670a602e43795fb2b63084d89a26465858ca363b",
+        "su-yadi/near/9f699e766af30da5098b080bf05506f07ae6e2cb1e07c04ed36d73c349940056"
+      ],
+      "sha256": [
+        "4919c849d9bc6efa77433ff7d92d94d37e299e9f470a479ac783cb2b871739ca",
+        "0555ebe927d8ee1353752212863a15081d05f0cd17161bf492f88ab7c5dba0bd"
+      ],
+      "calls": [
+        868,
+        868
+      ],
+      "triangles": [
+        1999193,
+        2004259
+      ]
+    },
+    {
+      "id": "skyline",
+      "place": "wushan",
+      "time": "afternoon",
+      "season": "autumn",
+      "mode": "high",
+      "pixels": [
+        1248,
+        780
+      ],
+      "libraryModelSlots": [],
+      "sha256": [
+        "0b3cae36fb1cb6d6ebc76a5200769e96cc9d66682e34aa2c3e44d1a7a3d39f32",
+        "a9907ed8fe72da194c649b361c24427a669de2b9a895350fa2fc03eb2255e51b"
+      ],
+      "calls": [
+        473,
+        475
+      ],
+      "triangles": [
+        2458935,
+        2519249
+      ]
+    },
+    {
+      "id": "chime",
+      "place": "bell",
+      "time": "afternoon",
+      "season": "autumn",
+      "mode": "eye",
+      "pixels": [
+        1248,
+        780
+      ],
+      "libraryModelSlots": [],
+      "sha256": [
+        "c557ea04bc795b273999b23585ace00a5fd9a4194cab81a854faedb0e3933fad",
+        "69b794eb79ae677805e9f39f4bd355d85bac19f36f7204af6918761d2087cc1a"
+      ],
+      "calls": [
+        1448,
+        1448
+      ],
+      "triangles": [
+        1745817,
+        1753517
+      ]
+    },
+    {
+      "id": "steps",
+      "place": "peaks",
+      "time": "afternoon",
+      "season": "autumn",
+      "mode": "eye",
+      "pixels": [
+        1248,
+        780
+      ],
+      "libraryModelSlots": [],
+      "sha256": [
+        "07926a15709cc801e0b945387e7c4080b6982abf3971a1aca6bc407cb7e7ce9a",
+        "99691c3ca64a69abbc1986058b3a15b86cccf3b2f1c658cb1e76389b247b2d75"
+      ],
+      "calls": [
+        556,
+        557
+      ],
+      "triangles": [
+        996852,
+        1027619
+      ]
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "wuzhuang",
+      "label": "武状元坊",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "b514359f5d28d1f53e0f8e73726b8d6b00a2325e2f6aec91b975b716b64afd0a",
+        "fba4b79b37f42594ac15e2f8a009dd083fc08afcec8fc61232154eca38267028"
+      ],
+      "hud": [
+        "bc84f66c06cdb41c39be538cec4206d6e7eb239ca821b42b7d53985f5e4889bf",
+        "ab474367fb62dbfef42a1ee68504836c13f68fe945c575d2299e57049cf518c2"
+      ],
+      "tris": [
+        1850355,
+        1870292
+      ],
+      "calls": [
+        1503,
+        1503
+      ]
+    },
+    {
+      "id": "field-gate",
+      "label": "武状元坊站",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "041953ef3ccc0a68bbc3c61a5b00c161bcc52eec79c1f350e4a314fed97c7e4e",
+        "974f139508099c99299e76549b0dfdd50d972b7f2cbfed61b4b62e47d83ad7ff"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        1383252,
+        1387292
+      ],
+      "calls": [
+        1080,
+        1080
+      ]
+    },
+    {
+      "id": "yuhu",
+      "label": "浴鹄湾",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "59d6cc6fd0f4e5439089bf84ef44c756c65c638adb9840add3d29e98b15d9542",
+        "30c2ab3feff55b100f2a8421990b0d4d5a31487e7b78477e43cf733804326f5a"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        3379884,
+        3416255
+      ],
+      "calls": [
+        2071,
+        2070
+      ]
+    },
+    {
+      "id": "court",
+      "label": "子久草堂",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "7f54175efaf4168d6bfd6ba3160ceca41f29a8c39670dbe53dc8f85c5920c0cd",
+        "cc9c90c8283530c8419e7975d31737b7f3af300c631be839734138934f375912"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        2004198,
+        2021039
+      ],
+      "calls": [
+        711,
+        711
+      ]
+    },
+    {
+      "id": "lang",
+      "label": "霁虹桥西廊",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "2f31a0a8e0ee07c7cc6fad350eccd1f062d87f29e66f217233c578f32df3e603",
+        "97a52f3081184cf492f7c96a33e3a7401375dc59972db2c3814c72da785bbe9f"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        1776897,
+        1787011
+      ],
+      "calls": [
+        700,
+        697
+      ]
+    },
+    {
+      "id": "baybridge",
+      "label": "霁虹桥",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "7362922e4806d19ed6a470a4c1e4ec7fc243bc3c00fe05b5e0435772de598e16",
+        "322251dd51df5308d8d7bbd51ca7a108aa803d2352340867eec282de38404843"
+      ],
+      "hud": [
+        "8675bef4cac98c0b6ab062ee49d9a934483c21638f9d45b26248b76331298966",
+        "a7c983fa84c7cc289b6c8ba075a22a28dbfc8698f201ba3ab27f38be5eddeb8c"
+      ],
+      "tris": [
+        1381593,
+        1388313
+      ],
+      "calls": [
+        539,
+        539
+      ]
+    },
+    {
+      "id": "su",
+      "label": "苏堤春晓",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "62f0b5110094d68d9dfd348cc751385972aeef3fba32627bdaabac6a13918cf8",
+        "8d050c5fa28478c6323cff6b62914397cc11c8377c699613928d33ba5e6c7fbf"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        1999193,
+        2004259
+      ],
+      "calls": [
+        868,
+        868
+      ]
+    },
+    {
+      "id": "stele",
+      "label": "御碑亭",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "2efc88f78f01149c4ba5897830466982946a2406dd993dcc7a1715b9977d17d4",
+        "81f8283210b5d2a51b7f0206fbce83ea0cb5f3d5bc8ba3cd6ee0c4f200c37600"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        1443590,
+        1460458
+      ],
+      "calls": [
+        723,
+        724
+      ]
+    },
+    {
+      "id": "renfeng",
+      "label": "仁风亭",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "393fb78ee1798e04ac53862d2661b732bec66bba1ca49752c0b70190cce91c6b",
+        "31f1dc979f3c19bea945a62ea79a3c9ac7a367f1bf34a925abdfa1f9d8c5f62f"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        1468352,
+        1506534
+      ],
+      "calls": [
+        473,
+        473
+      ]
+    },
+    {
+      "id": "field-map",
+      "label": "苏堤导览图",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "3c8051ad9c6ab495aa258678615871400379a3bb3cff230441ef8c977bf8b39c",
+        "e0e2d4a3701f807b6f52e6b43bf159194685408ca33567c15eaf3515ae6283b9"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        941354,
+        963872
+      ],
+      "calls": [
+        767,
+        767
+      ]
+    },
+    {
+      "id": "lotus",
+      "label": "曲院风荷",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "e97f47e5c2f52612bbeb3af8a9b0cbf5b3d77aa7a1b7d9503bf3999c407b4f54",
+        "0b6f4b14f1d6293e0dfb0d05598fe8352e03dbd67c9ceb013f5be9c37152ed57"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        1323964,
+        1336464
+      ],
+      "calls": [
+        495,
+        497
+      ]
+    },
+    {
+      "id": "west",
+      "label": "杨公堤",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "91b7a2bea8f124185d0261133998ee812fad80df0f46984a4a4a34da91be61ea",
+        "c2281c30ea43a4db7803d7412fd2d2b03316dbf2dcbafb1f3d1588a84bdad52c"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        970324,
+        975389
+      ],
+      "calls": [
+        387,
+        387
+      ]
+    },
+    {
+      "id": "fish",
+      "label": "花港观鱼",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "2651ab81b069de8f1e17f4ce377e6389a199abe3d1e9bed0344c5f974d005ed1",
+        "3a759dbf1aa7999f214937e0c2bc48078ab850a907abd0db51cbd2e7bb671720"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        1136745,
+        1136463
+      ],
+      "calls": [
+        338,
+        334
+      ]
+    },
+    {
+      "id": "duan",
+      "label": "断桥残雪",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "2113a045500e5c35ac1be2eb4c68e8a38a72d8a595554555e02f9c3caf89bf86",
+        "1b97c9c403639a28dd6f89d7d18eef7e05b711e0b19bf9390f0019f714b6e084"
+      ],
+      "hud": [
+        "497dff88843704dae7a4a83ca9bb877d1e9e84bcc131a6b7fd951fead8178ddf",
+        "a041ef0a59333e98099eee7d4238de732b913b399f5f932e23c8b6fa45c345de"
+      ],
+      "tris": [
+        1235146,
+        1236404
+      ],
+      "calls": [
+        717,
+        717
+      ]
+    },
+    {
+      "id": "bai",
+      "label": "白堤",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "3bdb61736fa20ea9840e9a0c705f6d51d8d0ec5b17a3640e1bfa329ed7a6babd",
+        "6542c5f88f77d0b86a9bb2053603d9ebb50ebbe151417242ee68af799680d319"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        1040963,
+        1050785
+      ],
+      "calls": [
+        506,
+        506
+      ]
+    },
+    {
+      "id": "ping",
+      "label": "平湖秋月",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "0f1f5bbe30a034b827a3fffd562a99463221d5cca028f9aeb1b401326cd8920f",
+        "1b3e10ac3c3e8a7511972c0e172a9431b03e74479e9b2bcd288133d6fa47aa77"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        1084241,
+        1107411
+      ],
+      "calls": [
+        544,
+        547
+      ]
+    },
+    {
+      "id": "bao",
+      "label": "保俶塔",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "c1c33bae182c9f9eda923a9cff2c9dca620b6427edf69efe68f3c403039c94bc",
+        "0d93cd704481115f3f1ccad8e2376aac48cfb4e473be1c7b41d3619bfbe46e15"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        1444851,
+        1470532
+      ],
+      "calls": [
+        453,
+        454
+      ]
+    },
+    {
+      "id": "yue",
+      "label": "岳王庙",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "91e69e0cee73d5d816470a3f9fb7e9c55d0aca9dbbb885ee5a22d4f48d4eb82a",
+        "57257f8aef15a0bc7a2866b4547e14f763150db948acd9df58726c72b606d53a"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        901653,
+        909320
+      ],
+      "calls": [
+        499,
+        501
+      ]
+    },
+    {
+      "id": "xiling",
+      "label": "西泠桥",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "3c21623920e0b4c211e6a9a400793acab1ec019b99956fabf4cb2cf89808756f",
+        "d1a2dcbfae23f033db3905de3b775800aca563b56d1fdd5369b480d05b47820a"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        915773,
+        920025
+      ],
+      "calls": [
+        443,
+        441
+      ]
+    },
+    {
+      "id": "moon",
+      "label": "三潭印月",
+      "mode": "boat",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "1ca202fe00689b8c4050a072862734ef08fcb62bc9f6300b7248fc0229e2d0e2",
+        "75dfb75d4a4d1fb85c5910414eb8987e9bdb649d0637cbad905b06c7e8099a7a"
+      ],
+      "hud": [
+        "b2da724d5238da4f4e3077575bfbec91bb5090a22276ed6f647187d9af1b5581",
+        "b08121e6653451e941c7af0875cff19678ac5ab75074e7e67114542fda6b6937"
+      ],
+      "tris": [
+        1118925,
+        1121949
+      ],
+      "calls": [
+        1338,
+        1338
+      ]
+    },
+    {
+      "id": "hu",
+      "label": "湖心亭",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "97f4e69aed1016f3576c3eccbd3b25081c8d617408ee3c40fd389bbd25f77f85",
+        "679110c2c7d45dab1b8e1950e131e9247a61f00eedbe71bc53894dfa7ac2d19b"
+      ],
+      "hud": [
+        "43c703e794cf4c7497503b786a3003037d160a598ae7e915474db27fe432739a",
+        "d02c1cee1d22d1a1c1815b26f0261db1c13f6d62a0e68587c69ff8c551a134be"
+      ],
+      "tris": [
+        1456504,
+        1499688
+      ],
+      "calls": [
+        423,
+        425
+      ]
+    },
+    {
+      "id": "island",
+      "label": "小瀛洲",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "acb371a982675f4d8bdc5b04ba23af891414d5f0550895728ac80b4aeb68e66f",
+        "8b29c9cd991ad475a0440b01e2e82dc705e538c444c19758205e7050bfaa25d3"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        1262632,
+        1271633
+      ],
+      "calls": [
+        457,
+        457
+      ]
+    },
+    {
+      "id": "ruan",
+      "label": "阮公墩",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "1a66c55a960a373a18ba2d22124f32aaf2fd2157a2af581ddf3d5e05d1c4d676",
+        "ac87b938731ad32feaf2bfe02f16543bb809d6cfe09163a641e7d10dd2652085"
+      ],
+      "hud": [
+        "8b334ec13be522455d04fd715a41a979fc27ae5bfc0952fe64f3eaa2cd686e12",
+        "7c0ad46fbf0e6e795d9ab251c7fedb28e1d623b91fd0a794bf89cca35684f9ce"
+      ],
+      "tris": [
+        1636186,
+        1666080
+      ],
+      "calls": [
+        372,
+        372
+      ]
+    },
+    {
+      "id": "chang",
+      "label": "长桥公园",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "0f4946d1537130fd3b45228bc15e849d50b2a10dcdc08f7fa1f8f6c6449ee39f",
+        "5a406ae280401884e1aae61102fa57444c6a3d440de74a639298fc943c6f5745"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        1428778,
+        1436858
+      ],
+      "calls": [
+        582,
+        582
+      ]
+    },
+    {
+      "id": "lei",
+      "label": "雷峰夕照",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "6cca02b15bd84951ca63c97e812084f706c95e91cd7810e706e16cff7c616915",
+        "50fc0223b6f4e40ae09b10d6f7fe8190affc62dd4958dd51e87a8568d7e09733"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        2642511,
+        2685035
+      ],
+      "calls": [
+        784,
+        786
+      ]
+    },
+    {
+      "id": "bell",
+      "label": "南屏晚钟",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "216d526353ceaa008377724e9bfab4370b25d6c6bd97c5d5fe543f780a71e08c",
+        "46c351d35abb8f563870335b559c73ef90789cde60b4be796011ebd0490ca0c2"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        1126598,
+        1135530
+      ],
+      "calls": [
+        440,
+        441
+      ]
+    },
+    {
+      "id": "peaks",
+      "label": "双峰插云",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "0b700db618d824e88f282ab5a2873c42bc0094562a9f921c507bb930f6afc386",
+        "6ec10074695d71d463335002c6f9ecbb16b1be987e766970c22bd45ec26a1683"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        1018169,
+        1037839
+      ],
+      "calls": [
+        349,
+        349
+      ]
+    },
+    {
+      "id": "willow",
+      "label": "柳浪闻莺",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "84a1cb5d5224d99a0cb76cffca7f331d0370335cff36987bae9eb661bc2c4913",
+        "b000df20b5d48aabfe0befe938117c20acced7db12804d568b4baf37acb7d6f1"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        1161364,
+        1188167
+      ],
+      "calls": [
+        381,
+        381
+      ]
+    },
+    {
+      "id": "ji",
+      "label": "集贤亭",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "f353d2125d32daac2a068397a61e7ce7ee6321a0dfe463f95389ab284720aa21",
+        "434f336d2b22491ecc9c0e5cc2acef16a6d03b217711c0164f33d9fc2d1667d4"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        911945,
+        920632
+      ],
+      "calls": [
+        529,
+        529
+      ]
+    },
+    {
+      "id": "wushan",
+      "label": "城隍阁",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "e0aa64cbf7294b85938a36210a59c207bef6561686a20fc4bead72ce79141af5",
+        "ceb6e61c4795f3e866c7c6573835f30b69420460c85e902b0d07dfc08ef185c0"
+      ],
+      "hud": [
+        null,
+        null
+      ],
+      "tris": [
+        2458935,
+        2519249
+      ],
+      "calls": [
+        473,
+        475
+      ]
+    },
+    {
+      "id": "fountain",
+      "label": "湖滨音乐喷泉",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "5445d4d351bf03eda1dc84e4242e5dfdc993987b4a40a45aa155a5bec2b2e784",
+        "a4a920901303f2d366d805b7084bbd4988b4d2af8d55e48a2dcd3dbde3295f09"
+      ],
+      "hud": [
+        "819c96d255979283011a8ab3dfe6642dfe6a0865c79ba6634905601e52342041",
+        "bf1295ad3b1862e79d9adc15ff3080ebb6d1b954350bcc8da222e761e54f72ff"
+      ],
+      "tris": [
+        1004165,
+        1020607
+      ],
+      "calls": [
+        572,
+        571
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "yuhu",
+      "label": "浴鹄湾 · 霁虹桥",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "41129f1ab730715c34223775e55b514fe3831eb6e8fcc5108562b3c6bf0f9d9a",
+        "f6ab793da755ae90d62dff82249382257125cc2eef0c2626d89ebb6762745307"
+      ],
+      "hud": [
+        "900491506ad8d2b1d70adce564d8bde55b3262a6d582984d484f820e62de3077",
+        "a179dc3ab1c929aef418935f32889c24e1ae73608bfba5155259216842712cd1"
+      ],
+      "tris": [
+        1295160,
+        1324792
+      ],
+      "calls": [
+        533,
+        535
+      ],
+      "routeData": {
+        "pose": [
+          [
+            0,
+            -879.66,
+            1846.16,
+            "浴鹄湾 · 霁虹桥，0 米 / 574 米，下一站南岸，余 05:46"
+          ],
+          [
+            121.0739424155469,
+            -989.2209536525291,
+            1870.892798105809,
+            "浴鹄湾 · 霁虹桥，121 米 / 574 米，下一站南岸，余 04:33"
+          ],
+          [
+            558.3172794802234,
+            -941.4294152465677,
+            1705.8628691416325,
+            "浴鹄湾 · 霁虹桥，558 米 / 574 米，已过东岸，余 00:10"
+          ],
+          [
+            31.5079155357236,
+            -904.612552864427,
+            1865.3809320597184,
+            "浴鹄湾 · 霁虹桥，32 米 / 574 米，下一站南岸，余 05:27"
+          ]
+        ],
+        "title": "浴鹄湾 · 霁虹桥",
+        "length": 573.8101536281844,
+        "pace": 1.66,
+        "mode": "walk",
+        "shapeHash": "53710b9d96be1682faf09e177842790660cfda84886a3f29c702713429de5b8b"
+      }
+    },
+    {
+      "id": "su",
+      "label": "苏堤 · 六桥烟柳",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "7da32fa1ac4209e79e86cd7e8a386373fc49e1d75763996b4a4d583562a3b5a0",
+        "ad77025078e01e0cd51f811e11fc8aafad2070a3a906146f26c5cb16b259ef51"
+      ],
+      "hud": [
+        "ed136ccad55fb0df0ed495562a6133216c76aabcedb3c4a921fd504020945bea",
+        "1dd07b5e01b348461a7ac3275cd989bf4e903733237fee479d9762ef8910d78f"
+      ],
+      "tris": [
+        1292523,
+        1316991
+      ],
+      "calls": [
+        464,
+        464
+      ],
+      "routeData": {
+        "pose": [
+          [
+            0,
+            -221.37,
+            1558.44,
+            "苏堤 · 六桥烟柳，0 米 / 2.70 公里，下一站映波桥，余 27:07"
+          ],
+          [
+            569.6900396298406,
+            -468.03219664173986,
+            1045.6103821286965,
+            "苏堤 · 六桥烟柳，570 米 / 2.70 公里，下一站锁澜桥，余 21:24"
+          ],
+          [
+            2627.054069003957,
+            -1050.4870358284284,
+            -923.7842407917215,
+            "苏堤 · 六桥烟柳，2.63 公里 / 2.70 公里，已过跨虹桥，余 00:44"
+          ],
+          [
+            1520.0734232777263,
+            -757.1594884426336,
+            143.37229506032557,
+            "苏堤 · 六桥烟柳，1.52 公里 / 2.70 公里，下一站压堤桥，余 11:51"
+          ]
+        ],
+        "title": "苏堤 · 六桥烟柳",
+        "length": 2699.952794454221,
+        "pace": 1.66,
+        "mode": "walk",
+        "shapeHash": "35d765bec78b18d9a30eed6ba2132292e807dff8796a505dbebed7897aa3a36b"
+      }
+    },
+    {
+      "id": "bridges",
+      "label": "苏堤 · 船看六桥",
+      "mode": "boat",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "7047a2b79f6ce6cfc9958c8c53bf4e259afb0109dd3be0f17e7b87902c0f2df3",
+        "14700e7a95e6779975f27fb7b3a2cfe4e4380e8b104583b8da5b3431ca89a2b5"
+      ],
+      "hud": [
+        "e65e7bd64f4e1e41b88138d48c661696f7c36e24902c444d25942a23c4cccd01",
+        "f4a8133e051567be595bddaa26d8e410aead0a140ced95a8d59589314230a3ab"
+      ],
+      "tris": [
+        1534939,
+        1555971
+      ],
+      "calls": [
+        1625,
+        1625
+      ],
+      "routeData": {
+        "pose": [
+          [
+            0,
+            -249.4886179075897,
+            1382.4715144609174,
+            "苏堤 · 船看六桥，0 米 / 2.46 公里，下一站映波桥，余 08:42"
+          ],
+          [
+            520.0102031823036,
+            -484.8700860679267,
+            922.7974719100216,
+            "苏堤 · 船看六桥，520 米 / 2.46 公里，靠近锁澜桥，余 06:58"
+          ],
+          [
+            2397.9617426368786,
+            -1000.7196538068317,
+            -871.6520609694944,
+            "苏堤 · 船看六桥，2.40 公里 / 2.46 公里，靠近跨虹桥，余 00:23"
+          ],
+          [
+            924.1887497315822,
+            -603.1843222269073,
+            538.7486867280286,
+            "苏堤 · 船看六桥，924 米 / 2.46 公里，下一站望山桥，余 05:32"
+          ]
+        ],
+        "title": "苏堤 · 船看六桥",
+        "length": 2464.5033326175526,
+        "pace": 6.48,
+        "mode": "boat",
+        "shapeHash": "69e62a9f76afb6abd923bc64de56635d39239b34c39b4efa485f6a7275a5f87d"
+      }
+    },
+    {
+      "id": "lake",
+      "label": "外西湖 · 泛舟",
+      "mode": "boat",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "20e1d3dd7c8fbef5277934fdf61698c50daf599a88f0dfff3904ef2c8f046f9c",
+        "996cf5bb17ba247a93fd5b4d7baf0a36ecf1e2fb91a16a0049b2cac899a2c0fc"
+      ],
+      "hud": [
+        "83384209444cdd5db7b61a808196f546c616a6466023e75ff8be194726e03122",
+        "6346fb3127eb78b8bb50dd21bd231b3a1f422ca035b0ab58aaf1f7a8d80c97ed"
+      ],
+      "tris": [
+        1040803,
+        1040803
+      ],
+      "calls": [
+        1334,
+        1334
+      ],
+      "routeData": {
+        "pose": [
+          [
+            0,
+            750,
+            1013,
+            "外西湖 · 泛舟，0 米 / 4.76 公里，余 09:48"
+          ],
+          [
+            1003.671859460052,
+            -146.1947394690925,
+            620.2755505360577,
+            "外西湖 · 泛舟，1.00 公里 / 4.76 公里，余 07:44"
+          ],
+          [
+            4628.306726325263,
+            707.398874991498,
+            894.9994549578889,
+            "外西湖 · 泛舟，4.63 公里 / 4.76 公里，余 00:16"
+          ],
+          [
+            1094.049894198161,
+            -226.7087096426037,
+            654.6567099869861,
+            "外西湖 · 泛舟，1.09 公里 / 4.76 公里，余 07:33"
+          ]
+        ],
+        "title": "外西湖 · 泛舟",
+        "length": 4756.7386704267865,
+        "pace": 8.1,
+        "mode": "boat",
+        "shapeHash": "38cf2bb270750c42f5841d6685692ecf3972554ed513a4424e2fd3ea482cacdd"
+      }
+    },
+    {
+      "id": "bai",
+      "label": "白堤 · 孤山",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "150eb51c7030fd9d5e030e8ffa0da6ca9f230c46292e3bb4cecff4fc60217682",
+        "cd092999ce60fcc328661a61570bd4d039fbc82093f30620106c5dddb9f0bd3e"
+      ],
+      "hud": [
+        "6d4a0099b40826033b311e2e61f45957644f156bec50cb70b867cada8e6594d6",
+        "fc589cf1075c62e4c2115166bc4c4b621ff2043e7d4f145220fe8f4bebfd3eb9"
+      ],
+      "tris": [
+        1354356,
+        1366282
+      ],
+      "calls": [
+        540,
+        540
+      ],
+      "routeData": {
+        "pose": [
+          [
+            0,
+            538.73,
+            -1841.6000000000001,
+            "白堤 · 孤山，0 米 / 1.15 公里，下一站断桥，余 11:32"
+          ],
+          [
+            242.1407574649715,
+            394.651048944437,
+            -1647.3342337991005,
+            "白堤 · 孤山，242 米 / 1.15 公里，下一站锦带桥，余 09:06"
+          ],
+          [
+            1116.601692006717,
+            -152.5672587012424,
+            -967.1798475962862,
+            "白堤 · 孤山，1.12 公里 / 1.15 公里，已过锦带桥，余 00:19"
+          ],
+          [
+            506.0856589670732,
+            236.63108536536564,
+            -1435.9514098766078,
+            "白堤 · 孤山，506 米 / 1.15 公里，下一站锦带桥，余 06:27"
+          ]
+        ],
+        "title": "白堤 · 孤山",
+        "length": 1147.5865282700072,
+        "pace": 1.66,
+        "mode": "walk",
+        "shapeHash": "f2728f48959b84dfafe2272bc5de5fc1f4534bc06923970d9dd7663fb38b804b"
+      }
+    },
+    {
+      "id": "loop",
+      "label": "环湖漫步 · 一湖两堤",
+      "mode": "high",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "e84097b5d1cc2df1f188790ebf349eeb565c5337b3562dcad08660a126684e43",
+        "752769b2ebfcd83dac1d99b18e457e93b6fc7aa3a0e39f53b792aaab07e5dd7a"
+      ],
+      "hud": [
+        "12b2d752c7de8178d972ff64921a0174f7c4db93aa9d25e618604ae9e551aba8",
+        "b752142f73ecb78efbe2fffe24b9f26b2620b3fff9e417e674362c15b7d8b809"
+      ],
+      "tris": [
+        871444,
+        879032
+      ],
+      "calls": [
+        486,
+        486
+      ],
+      "routeData": {
+        "pose": [
+          [
+            0,
+            792.35,
+            1020.83,
+            "环湖漫步 · 一湖两堤，0 米 / 10.70 公里，下一站柳浪，余 1:47:25"
+          ],
+          [
+            2257.351528405989,
+            1197.4125865854626,
+            -642.920077835388,
+            "环湖漫步 · 一湖两堤，2.26 公里 / 10.70 公里，下一站湖滨，余 1:24:45"
+          ],
+          [
+            10409.493067009607,
+            725.1666024969119,
+            1280.9278959919498,
+            "环湖漫步 · 一湖两堤，10.41 公里 / 10.70 公里，已过雷峰，余 02:55"
+          ],
+          [
+            4065.3724208259514,
+            948.3133993944127,
+            -1929.2471403160032,
+            "环湖漫步 · 一湖两堤，4.07 公里 / 10.70 公里，下一站断桥，余 1:06:36"
+          ]
+        ],
+        "title": "环湖漫步 · 一湖两堤",
+        "length": 10698.348475857767,
+        "pace": 1.66,
+        "mode": "walk",
+        "shapeHash": "f05b508e2dae133b876cce5d70dfa05bf197a614869456064d6cd72d5cb3ca74"
+      }
+    },
+    {
+      "id": "cove",
+      "label": "浴鹄湾 · 水上看桥",
+      "mode": "boat",
+      "px": [
+        1344,
+        840
+      ],
+      "sha256": [
+        "35ac0a49c3402211b61ec6c5f669d91cbbc1528946a3b59f7d0ae937e24d3093",
+        "ebc421f247300bdfd0137310748f91d9435e04e65135f0322622d48da53f078c"
+      ],
+      "hud": [
+        "db5432cddb3d69d1ded6971205e62f6cacfa29484009a99d23656c60d36bea7b",
+        "223df1dbd136f8dab57bdebb181ba9007b1dd8404218b6768bc00f5a18700619"
+      ],
+      "tris": [
+        2793044,
+        2814260
+      ],
+      "calls": [
+        2011,
+        2011
+      ],
+      "routeData": {
+        "pose": [
+          [
+            0,
+            -993,
+            1845,
+            "浴鹄湾 · 水上看桥，0 米 / 438 米，余 02:06"
+          ],
+          [
+            92.32573536626906,
+            -1079.878885138144,
+            1819.6251248302365,
+            "浴鹄湾 · 水上看桥，92 米 / 438 米，余 01:39"
+          ],
+          [
+            425.7485332292881,
+            -981.1899438194791,
+            1845.1047325272675,
+            "浴鹄湾 · 水上看桥，426 米 / 438 米，余 00:04"
+          ],
+          [
+            259.4746970246329,
+            -974.9829651833264,
+            1742.9433753478002,
+            "浴鹄湾 · 水上看桥，259 米 / 438 米，余 00:51"
+          ]
+        ],
+        "title": "浴鹄湾 · 水上看桥",
+        "length": 437.56272685435573,
+        "pace": 3.5,
+        "mode": "boat",
+        "shapeHash": "a12d217506a42eb77142fe3482f5aed5318993907dcb7a6b41adc1412535e7b9"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "touch": false,
+      "W": 1120,
+      "H": 700,
+      "checks": [
+        "original first landscape, 2.5D and whole-lake marker",
+        "real route picker starts a walk",
+        "distance advances under real play, and can pause",
+        "fullscreen or denied fullscreen fallback",
+        "walking fullscreen atlas still holds 31 locations",
+        "Escape closes map",
+        "map exit retains exact route progress and 2.5D view",
+        "current marker stays put when map viewport is unchanged",
+        "V switches to near shoulder without changing route",
+        "no JS, WebGL console or remote requests"
+      ],
+      "shots": [
+        {
+          "id": "whole-lake",
+          "bytes": 184806,
+          "sha": "2aa06dcb6d66f342a7396610fd413d988f418633d2f6e370bc51fc5e4f84db94"
+        },
+        {
+          "id": "walk-near",
+          "bytes": 202488,
+          "sha": "3893360aa8dc73556a4fe028c75b84827271cc71476484bbf79baa6d240ae823"
+        }
+      ]
+    },
+    {
+      "touch": true,
+      "W": 390,
+      "H": 844,
+      "checks": [
+        "original first landscape, 2.5D and whole-lake marker",
+        "all 31 locations on touch atlas",
+        "tap arrives at the same lake site",
+        "tap 看集贤亭 gives its authored eye view",
+        "next tap changes to the playable near shoulder without teleporting",
+        "no JS, WebGL console or remote requests"
+      ],
+      "shots": [
+        {
+          "id": "touch-ji",
+          "bytes": 78723,
+          "sha": "edfdb9799eac4439b840c3e15af92681fe77025b498a39d79ffaffadee7f3a78"
+        }
+      ]
+    }
+  ],
+  "caveats": [
+    "Original artist-authorized local source and model geometry is retained, not a geodetic reconstruction.",
+    "No test on the recipient’s Windows GPU or a physical phone. No benchmark-grade FPS measurement.",
+    "Lighting and fine foliage are procedural; foliage cards and simplified buildings remain visible in some angles."
+  ]
+}

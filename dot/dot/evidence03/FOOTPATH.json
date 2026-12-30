@@ -1,0 +1,248 @@
+{
+  "method": "两次都在同一份 Dot03 场景中；只有第二次挂载 14 段局部避让。原件和回退件、人物和船的分段轴盒参数完全相同。这不是 Dot02 原程序实录。",
+  "sampling": "按弧长均匀采样，间距不超过 0.097 m；避让略微改变了总长，故样本数不同。重叠记录按路径、距离、层、物体与人体段去重，非独立事故数。distinctRouteStations 只按路径与距离去重。",
+  "commandBefore": "node dot/dot03-crossings.mjs --both --solids --fallback --source",
+  "commandAfter": "node dot/dot03-crossings.mjs --both --solids --fallback --assert",
+  "limits": "仅测列明的原地物与静态面。树叶和飘动物、完整骨骼、相机射线、任意手动穿行不属于这项断言。",
+  "inputs": {
+    "pitch": 0.097,
+    "profile": {
+      "lower": [
+        0.192,
+        0.126,
+        0.473
+      ],
+      "trunk": [
+        0.238,
+        0.463,
+        1.548
+      ],
+      "head": [
+        0.17,
+        1.541,
+        1.86
+      ],
+      "skiff": [
+        1.11,
+        0.111,
+        2.57
+      ]
+    },
+    "levels": [
+      "near",
+      "far"
+    ],
+    "routeCount": 7,
+    "sites": 31,
+    "staticMeshes": 2016,
+    "staticFacets": 2791671,
+    "totalFacets": 572425
+  },
+  "unadjusted": {
+    "rawJSONsha256": "64d30a34f999a7ab3a492bc812057c5b0ce58a60ed718625f63181d3f238b9c8",
+    "sampleCount": 237689,
+    "separatingAxisTests": 152517,
+    "overlappingRecords": 330,
+    "distinctRouteStations": 140,
+    "unwalkable": 0,
+    "stepHigherThan235mm": 0,
+    "routes": [
+      {
+        "name": "yuhu",
+        "metres": 570.017,
+        "steps": 5878,
+        "hits": 32,
+        "spans": [
+          {
+            "start": 397.8577,
+            "end": 398.9246,
+            "samples": 12
+          },
+          {
+            "start": 522.2004,
+            "end": 523.2673,
+            "samples": 12
+          },
+          {
+            "start": 524.3342,
+            "end": 525.0131,
+            "samples": 8
+          }
+        ]
+      },
+      {
+        "name": "su",
+        "metres": 2699.953,
+        "steps": 27836,
+        "hits": 0,
+        "spans": []
+      },
+      {
+        "name": "bridges",
+        "metres": 2464.503,
+        "steps": 25409,
+        "hits": 0,
+        "spans": []
+      },
+      {
+        "name": "lake",
+        "metres": 4756.739,
+        "steps": 49040,
+        "hits": 0,
+        "spans": []
+      },
+      {
+        "name": "bai",
+        "metres": 1147.587,
+        "steps": 11832,
+        "hits": 0,
+        "spans": []
+      },
+      {
+        "name": "loop",
+        "metres": 10696.309,
+        "steps": 110273,
+        "hits": 96,
+        "spans": [
+          {
+            "start": 402.3532,
+            "end": 402.8382,
+            "samples": 6
+          },
+          {
+            "start": 1780.7135,
+            "end": 1781.0045,
+            "samples": 4
+          },
+          {
+            "start": 1798.6584,
+            "end": 1800.0163,
+            "samples": 15
+          },
+          {
+            "start": 2475.3256,
+            "end": 2476.0046,
+            "samples": 8
+          },
+          {
+            "start": 2487.4505,
+            "end": 2488.4205,
+            "samples": 11
+          },
+          {
+            "start": 6469.1755,
+            "end": 6469.9515,
+            "samples": 9
+          },
+          {
+            "start": 10586.6026,
+            "end": 10587.1846,
+            "samples": 7
+          },
+          {
+            "start": 10657.2181,
+            "end": 10657.8971,
+            "samples": 8
+          },
+          {
+            "start": 10664.59,
+            "end": 10665.463,
+            "samples": 10
+          },
+          {
+            "start": 10678.4609,
+            "end": 10680.1099,
+            "samples": 18
+          }
+        ]
+      },
+      {
+        "name": "cove",
+        "metres": 437.563,
+        "steps": 4512,
+        "hits": 0,
+        "spans": []
+      },
+      {
+        "name": "entry",
+        "metres": 279.067,
+        "steps": 2878,
+        "hits": 12,
+        "spans": [
+          {
+            "start": 211.9436,
+            "end": 213.0106,
+            "samples": 12
+          }
+        ]
+      }
+    ]
+  },
+  "adjusted": {
+    "rawJSONsha256": "72414c36b5a524a1bc0f166c0c9de9a6a967e9f0f902614146467943662dcf6a",
+    "sampleCount": 237785,
+    "separatingAxisTests": 144723,
+    "overlappingRecords": 0,
+    "distinctRouteStations": 0,
+    "unwalkable": 0,
+    "stepHigherThan235mm": 0,
+    "routes": [
+      {
+        "name": "yuhu",
+        "metres": 573.81,
+        "steps": 5917,
+        "hits": 0,
+        "spans": []
+      },
+      {
+        "name": "su",
+        "metres": 2699.953,
+        "steps": 27836,
+        "hits": 0,
+        "spans": []
+      },
+      {
+        "name": "bridges",
+        "metres": 2464.503,
+        "steps": 25409,
+        "hits": 0,
+        "spans": []
+      },
+      {
+        "name": "lake",
+        "metres": 4756.739,
+        "steps": 49040,
+        "hits": 0,
+        "spans": []
+      },
+      {
+        "name": "bai",
+        "metres": 1147.587,
+        "steps": 11832,
+        "hits": 0,
+        "spans": []
+      },
+      {
+        "name": "loop",
+        "metres": 10698.348,
+        "steps": 110294,
+        "hits": 0,
+        "spans": []
+      },
+      {
+        "name": "cove",
+        "metres": 437.563,
+        "steps": 4512,
+        "hits": 0,
+        "spans": []
+      },
+      {
+        "name": "entry",
+        "metres": 282.551,
+        "steps": 2914,
+        "hits": 0,
+        "spans": []
+      }
+    ]
+  }
+}

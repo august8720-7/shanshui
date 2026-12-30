@@ -1,0 +1,59 @@
+1 entrance:f:afternoon 武状元坊 tris 952934 trees 58 floor true bytes 352957 GPU 0 yuhu-jihong/near field-opposite/near field-gate/near
+2 wuzhuang 武状元坊 tris 838258 trees 59 floor true bytes 306985 GPU 0 yuhu-jihong/near field-opposite/near field-gate/near
+3 route-243:f:day 浴鹄湾 tris 873515 trees 53 floor true bytes 402608 GPU 0 yuhu-jihong/near field-opposite/far field-gate/far
+4 lang:f:afternoon 霁虹桥西廊 tris 882239 trees 32 floor true bytes 343017 GPU 0 yuhu-jihong/near field-opposite/far field-gate/far
+5 baybridge:f:afternoon 霁虹桥 tris 763289 trees 48 floor true bytes 242805 GPU 0 yuhu-jihong/near field-opposite/far field-gate/far
+6 yuhu::afternoon 浴鹄湾 tris 1425158 trees 51 floor true bytes 200761 GPU 0 yuhu-jihong/near field-opposite/far field-gate/far
+7 chang::sunset 长桥公园 tris 1098307 trees 71 floor true bytes 267003 GPU 0
+8 su::afternoon 苏堤春晓 tris 1243123 trees 95 floor true bytes 388765 GPU 0 su-stele/near su-yadi/near field-dawn/near
+9 lotus 曲院风荷 tris 1033293 trees 56 floor true bytes 421727 GPU 0
+10 lei 雷峰夕照 tris 844547 trees 46 floor true bytes 315435 GPU 0
+11 duan::day:winter 断桥残雪 tris 925243 trees 34 floor true bytes 211963 GPU 0
+12 moon::night 三潭印月 tris 730357 trees 19 floor true bytes 120972 GPU 0
+13 ji::sunset 集贤亭 tris 620358 trees 29 floor true bytes 195160 GPU 0
+14 all 西湖全景 tris 221361 trees 29 floor false bytes 368882 GPU 0
+PASS 14 views
+1 wuzhuang 武状元坊 tris 836022 trees 59 floor true bytes 197662 GPU 0 yuhu-jihong/near field-opposite/near field-gate/near
+2 field-gate 武状元坊站 tris 1690991 trees 62 floor true bytes 234986 GPU 0 yuhu-jihong/near field-opposite/near field-gate/near
+3 yuhu 浴鹄湾 tris 1377082 trees 51 floor true bytes 130679 GPU 0 yuhu-jihong/near field-opposite/far field-gate/far
+4 court 子久草堂 tris 1828734 trees 72 floor true bytes 209439 GPU 0 yuhu-jihong/near field-opposite/far field-gate/far
+5 lang 霁虹桥西廊 tris 1542527 trees 32 floor true bytes 181201 GPU 0 yuhu-jihong/near field-opposite/far field-gate/far
+6 baybridge 霁虹桥 tris 1481223 trees 48 floor true bytes 168189 GPU 0 yuhu-jihong/near field-opposite/far field-gate/far
+7 su 苏堤春晓 tris 1234253 trees 95 floor true bytes 252333 GPU 0 su-stele/near su-yadi/near field-dawn/near
+8 stele 御碑亭 tris 1105554 trees 93 floor true bytes 215650 GPU 0 su-stele/near su-yadi/near field-dawn/near
+9 renfeng 仁风亭 tris 846747 trees 130 floor true bytes 235695 GPU 0 su-dongpu/far su-kuahong/far field-lotus/far field-map/far
+10 field-map 苏堤导览图 tris 968761 trees 101 floor true bytes 162212 GPU 0 su-dongpu/far su-kuahong/near field-map/near
+11 lotus 曲院风荷 tris 1031605 trees 56 floor true bytes 268245 GPU 0
+12 west 杨公堤 tris 921759 trees 76 floor true bytes 199242 GPU 0
+13 fish 花港观鱼 tris 1051194 trees 78 floor true bytes 198675 GPU 0 yuhu-jihong/far su-yingbo/far su-suolan/far
+14 duan 断桥残雪 tris 1108440 trees 34 floor true bytes 146348 GPU 0
+15 bai 白堤 tris 595747 trees 52 floor true bytes 247471 GPU 0
+16 ping 平湖秋月 tris 920621 trees 74 floor true bytes 147404 GPU 0
+17 bao 保俶塔 tris 384241 trees 46 floor true bytes 197273 GPU 0
+18 yue 岳王庙 tris 611837 trees 28 floor true bytes 163546 GPU 0 su-kuahong/far
+19 xiling 西泠桥 tris 873570 trees 47 floor true bytes 161972 GPU 0 su-kuahong/far
+20 moon 三潭印月 tris 715489 trees 19 floor true bytes 107591 GPU 0
+21 hu 湖心亭 tris 903601 trees 85 floor true bytes 208511 GPU 0
+22 island 小瀛洲 tris 759379 trees 57 floor true bytes 213441 GPU 0
+23 ruan 阮公墩 tris 970565 trees 97 floor true bytes 214793 GPU 0 su-stele/far
+24 chang 长桥公园 tris 1065807 trees 71 floor true bytes 174518 GPU 0
+25 lei 雷峰夕照 tris 841688 trees 46 floor true bytes 204493 GPU 0
+26 bell 南屏晚钟 tris 961633 trees 24 floor true bytes 166637 GPU 0
+27 peaks 双峰插云 tris 470665 trees 48 floor true bytes 201425 GPU 0
+28 willow 柳浪闻莺 tris 779717 trees 62 floor true bytes 228253 GPU 0
+29 ji 集贤亭 tris 618310 trees 29 floor true bytes 140927 GPU 0
+30 wushan 城隍阁 tris 753894 trees 80 floor true bytes 187123 GPU 0
+31 fountain 湖滨音乐喷泉 tris 801124 trees 34 floor true bytes 122049 GPU 0
+PASS 31 views
+{ place: 'wuzhuang', places: 31, slots: 14, trips: 7, issues: [] }
+PASS Park01 / Wuzhuang
+PASS: WebGL2 2.5D, WASD, orthographic, boat/air/walk transitions, 31 places, 3 detail groups
+Guide startup [ false, 'field-map' ]
+bridges {"count":6,"extra":0,"visible":true,"card":535,"inside":true,"pins":6,"spacing":1.4668689932843784,"scroll":0,"focus":true}
+Selected [ null, 'su', false, 0, '苏堤 · 压堤桥' ]
+bay {"count":5,"extra":0,"visible":true,"card":535,"inside":true,"pins":5,"spacing":2.227273176988493,"scroll":0,"focus":true}
+mobile {"count":5,"extra":0,"visible":true,"card":671,"inside":true,"pins":5,"spacing":1.9093252921618837,"scroll":0,"focus":true}
+mobile-su {"count":6,"extra":0,"visible":true,"card":707,"inside":true,"pins":6,"spacing":1.2580041585347104,"scroll":0,"focus":true}
+small-su {"count":6,"extra":0,"visible":true,"card":529,"inside":true,"pins":6,"spacing":1.1236569319323095,"scroll":139,"focus":true}
+landscape-su {"count":6,"extra":0,"visible":true,"card":303,"inside":true,"pins":6,"spacing":1.3801644933502244,"scroll":0,"focus":true}
+PASS interactive local maps for bridge, boat, gate and gallery

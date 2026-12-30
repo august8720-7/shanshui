@@ -1,0 +1,19 @@
+西湖漫游 · Dot05
+==================
+
+此归档是私有编辑工程的完整副本。展开后打开 WestLake-Dot05/DOT05.md。
+
+试玩使用另行交付的 WestLake-Dot05.html，不从源码 ZIP 内启动。
+确认版本及原有模型：node dot.mjs check-dot05
+本地开发入口：node dot.mjs dev 3000
+同机位比较页面是另一交付件：WestLake-Dot05-Views.html
+
+升级 / 恢复原项目
+1. 签出另一份未经修改的 WestLake-Dot04。不要直接操作唯一保留副本。
+2. git apply --check ../Upgrade/Dot04-to-Dot05.patch
+3. git apply ../Upgrade/Dot04-to-Dot05.patch
+4. node dot.mjs check-dot05
+5. 回退使用 git apply --reverse --check ../Upgrade/Dot04-to-Dot05.patch 和 git apply --reverse ../Upgrade/Dot04-to-Dot05.patch，再查 node dot.mjs check-dot04。
+
+包生成时双向核对逐文件 SHA-256；原 32 个 GLB（含 28 个 Park01 近/远件及 4 个早期公开模型文件）和 2 个 Blender 文件均保持逐字节一致。
+不含原交接之外的完整 GIS 总库，亦不将现有资产许可扩展到公网站发布。

@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f8f7ed"><meta name="referrer" content="no-referrer">
+<title>我的行程 · 冬日黄山</title>
+<link rel="stylesheet" href="./field-style.css">
+<link rel="preload" as="image" href="./field-relief.webp">
+<link rel="stylesheet" href="./field-roam.css">
+</head><body>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5Q7 3 12 6Q17 3 21 5V20Q17 18 12 21Q7 18 3 20ZM12 6V21"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><path d="M5 15a7 7 0 0114 0M2 15H22M6 19H18M12 2V5M4 6l2 2M20 6l-2 2"/></symbol>
+<symbol id="i-mt" viewBox="0 0 24 24"><path d="M1 19L8 6l4 5 3-8 8 16H1Zm7-8v-1M4 19l4-6 3 6M12 11l3 4"/></symbol>
+<symbol id="i-fit" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5M5 16l5-7 3 4 2-3 4 6Z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M8 5H21M8 12H21M8 19H21M3 5h1M3 12h1M3 19h1"/></symbol>
+<symbol id="i-seek" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.3"/><path d="M12 1v4M1 12h4M12 19v4M19 12h4"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="M15 15l6 6"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M2 7L12 2l10 5-10 5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+<symbol id="i-settings" viewBox="0 0 24 24"><path d="M3 6h4m5 0h9M3 17h10m5 0h3"/><circle cx="9.5" cy="6" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4v16l14-8Z" stroke-width="1.7" fill="currentColor"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+<symbol id="i-prev" viewBox="0 0 24 24"><path d="M19 5L8 12l11 7ZM5 5v14" fill="currentColor"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="M5 5l11 7-11 7Zm14 0v14" fill="currentColor"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3l10 17H2ZM12 9v5M12 17v.1"/></symbol>
+<symbol id="i-tick" viewBox="0 0 24 24"><path d="M5 12l5 5L20 6"/></symbol>
+</svg>
+<main class="app" id="app">
+<header class="mast">
+ <a class="world" id="world" href="./"><span aria-hidden="true">‹</span> 3D 漫游</a>
+ <span class="rule"></span>
+ <h1>冬日黄山 <span id="trailTitle">我的行程</span></h1>
+ <span class="date">2026.12.19 — 20</span>
+ <nav><button id="safety"><svg><use href="#i-book"/></svg><span>出行核验</span></button><button id="openRoam"><span>自选<span class="extra">步道</span></span></button><button id="returnTrip" hidden>我的行程</button><button id="prefsOpen"><svg><use href="#i-settings"/></svg><span>调整行程</span></button><button id="menu" title="地图与资料" aria-label="地图与资料"><svg><use href="#i-layers"/></svg></button></nav>
+</header>
+<a id="risk" class="risk" href="./winter-check.html">
+ <svg><use href="#i-alert"/></svg><span id="riskMessage">周六雪、周日雾，预报不变建议改期。</span><b>查看管制与电话 ›</b>
+</a>
+<div id="board">
+ <section id="stage" aria-label="黄山 2D 地图">
+  <canvas id="field" role="img" tabindex="0" aria-label="地形图，可拖动缩放，点地名看详情。键盘方向键移动，加减键缩放，Home 返回全山。"></canvas>
+  <div id="mapbar" data-map-block>
+   <button id="all" title="恢复全山"><svg><use href="#i-fit"/></svg><span>全山</span></button>
+   <button id="core"><svg><use href="#i-mt"/></svg>山脊</button>
+   <button id="officialbtn" aria-pressed="false"><svg><use href="#i-book"/></svg><span>官方图</span></button>
+   <button id="sat" aria-label="切换 12 月 1 日离线卫星底图" aria-pressed="false" title="切换 12 月 1 日离线卫星底图">卫星</button>
+   <button id="look" title="查找地点" aria-label="查找地点"><svg><use href="#i-search"/></svg></button>
+  </div>
+  <div id="scanTools" hidden data-map-block>
+   <button id="swipeToggle" type="button" aria-pressed="false">左右对照</button>
+   <a id="scanCloud" target="_blank" rel="noopener noreferrer" title="在 ArcGIS 查看当前地图中心附近的云端卫星影像（需联网）">云端影像 ↗</a>
+   <button id="scanClose" type="button" aria-label="关闭卫星，恢复地形图">完成</button>
+  </div>
+  <div id="scanGuide" hidden><button id="scanDrag" role="slider" aria-label="拖动分界线，左侧地形，右侧卫星真彩" aria-valuemin="8" aria-valuemax="92" aria-valuenow="48" aria-orientation="horizontal" data-map-block><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6m8-12 6 6-6 6"/></svg></span></button></div>
+  <div id="north" data-map-block aria-label="上北下南"><b>北</b><svg viewBox="0 0 26 30"><path d="M13 1L3 28l10-6Z" fill="#103c33"/><path d="M13 1l10 27-10-6Z" fill="#fefbe9" stroke="#103c33"/></svg></div>
+  <div id="zoom" data-map-block><button id="plus" aria-label="放大">＋</button><button id="minus" aria-label="缩小">−</button><button id="follow" title="定位当前行程，双击看周边" aria-label="定位当前行程" aria-pressed="false"><svg><use href="#i-seek"/></svg></button></div>
+  <div id="mapname" data-map-block hidden><span></span><button type="button" hidden id="paperHD" aria-pressed="false" aria-label="高清官图，按需加载约 4.3 MB" title="从管委会原图加载高清预览，约 4.3 MB">高清</button><a id="saveMap" download>保存</a><button id="mapExit">回到地形图</button></div>
+  <button id="key" type="button" data-map-block aria-haspopup="dialog" aria-label="地图图例。查看封闭步道、停运索道与待核区段的位置" title="点此定位封闭、停运或待核路段">
+    <span class="legSat">周六</span><span class="legSun">周日预案</span><span class="legLift">索道</span><span class="legRed">封闭 / 停运</span><span class="legAsk">待核</span>
+  </button>
+  <div id="ruleTray" hidden data-map-block>
+    <button type="button" id="ruleChange" aria-haspopup="dialog"></button><button type="button" id="ruleBack" aria-label="退出管制查看，回到原来位置">回原位</button>
+  </div>
+  <div id="credits" data-map-block><a target="_blank" rel="noopener" href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a> · <a href="./winter-check.html#sources" id="attrib">Copernicus DEM</a></div>
+  <button id="alertnote" role="status" hidden></button>
+ </section>
+ <aside id="side">
+  <div class="sideheader"><div><h2>两日路书</h2><span id="sideStat"></span></div><button id="print" title="打印当前行程">打印</button><button class="sheetClose" aria-label="收起行程表" id="sheetclose">×</button></div>
+  <div class="sideQuick" id="quick"><button data-go="east">东海上山</button><button data-go="hotel">排云过夜</button><button data-go="dawn">日出</button><button data-go="south">南下</button></div>
+  <div id="cards" tabindex="0" aria-label="按时间浏览行程。点任一行，地图跳至对应位置。"></div>
+  <div class="sideFoot"><label><input type="checkbox" id="scrollstep" title="勾选后可在地图或路书上滚动推进行程；在进度条上滚动无需勾选。"> 滚轮推进行程</label><button id="details">里程与折返 ›</button></div>
+ </aside>
+</div>
+<section id="dock">
+ <div class="moment">
+  <div class="timebox"><small id="dateText"></small><strong id="clock"></strong></div>
+  <div class="desc"><div><b id="phase"></b><span id="stat"></span></div><p id="note"></p></div>
+  <div class="inlineActions"><button id="special" hidden></button><a class="go3" id="go3" href="./">到 3D 看</a><button id="itineraryOpen" aria-controls="side" aria-label="查看两日路书"><svg><use href="#i-menu"/></svg><span>行程</span></button></div>
+ </div>
+ <div id="controller">
+  <div class="controls"><button id="prev" aria-label="前一段" title="前一段"><svg><use href="#i-prev"/></svg></button><button id="play" aria-label="播放行程" title="播放行程"><svg><use href="#i-play"/></svg></button><button id="next" aria-label="下一段" title="下一段"><svg><use href="#i-next"/></svg></button></div>
+  <div id="track">
+    <div id="rail" aria-hidden="true"></div>
+    <input type="range" id="scrub" min="0" max="100" step=".05" value="0" aria-label="拖动两天行程，住宿时段已压缩">
+    <div id="ticks"></div>
+  </div>
+  <div id="options"><button id="precision" type="button" aria-pressed="false" aria-controls="scrub" aria-label="放大当前时段">精调</button><button id="tempo" title="变更演示播放速度">1×</button><button id="pace" title="切换实际步行配速">成人常速</button></div>
+ </div>
+ <div id="mini"><button data-go="east">东海</button><button data-go="hotel">排云</button><button data-go="dawn">日出</button><button data-go="south">前山</button><button id="paceM">成人常速</button></div>
+</section>
+<section id="roamBar" hidden aria-label="自由步道预演">
+ <div id="roamHome" class="r-home">
+  <div><div class="r-titleLine"><div id="exploreTitle" class="r-heading">先看全山，再选一段走走</div><button type="button" id="exitHome">周日下山</button></div><p class="r-help" id="exploreHelp">点地名定起终点。红线不走，待核路段不连线。</p></div>
+  <div class="r-presets"><button id="planWalk" class="solid">自选步道</button><button data-route="east">东海上站</button><button data-route="hotel">排云附近</button><button id="cmpHome">比酒店</button></div>
+ </div>
+ <div id="rCompare" hidden>
+  <div class="r-compareIntro"><div><div class="r-heading" id="dualHeading">从云谷上站出发</div><p id="rDifference" class="r-help"></p></div><div class="r-compareActions"><button id="comparePlan">自选</button><button id="compareAll">全山</button></div></div>
+  <button id="rA" class="r-option"></button><button id="rB" class="r-option"></button>
+  <div id="dual" hidden><label for="dualRange">同走 <output id="dualClock" for="dualRange">0 分</output></label><input type="range" id="dualRange" min="0" step="1" value="0" max="100" aria-label="两线分别已走多少分钟，不计休息和等候"><span id="meter0"></span><span id="meter1"></span></div>
+ </div>
+ <div id="roamFocus" class="r-focus" hidden>
+  <div>
+   <div class="r-titleLine"><h2 id="roamTitle"></h2><div class="r-switch"><button id="leaveWalk" type="button">全山</button><button id="chooseWalk" type="button">改路线</button></div></div>
+   <p id="roamStats"></p><p id="roamGuide" aria-live="off"></p>
+  </div>
+  <div>
+    <div class="r-linebox" id="roamLine"><canvas id="roamProfile" aria-hidden="true"></canvas><input type="range" min="0" max="100" step=".05" value="0" id="roamRange" aria-label="沿高程曲线拖动，按实际步道里程预演"></div>
+    <div class="r-ticks"><span id="roamMeters"></span><b id="roamClock"></b><span id="roamElev"></span></div>
+  </div>
+  <div class="r-deck">
+   <button id="backFork">上一处</button><button id="toggleWalk" class="solid">播放</button><button id="nextFork">下一处</button><button id="walkSpeed" title="预演倍率，步行预计用时不随倍率变化">32×</button>
+   <button id="openChoices">看岔路</button><button id="showRoads">分段</button><button id="reverseWalk">反向走</button><a id="stepTo3" href="./">进入 3D</a>
+  </div>
+ </div>
+</section>
+</main>
+<div id="shade" hidden></div>
+<dialog id="planner"><div class="dhead"><h2>选一段步道</h2><button data-close aria-label="关闭">×</button></div>
+ <form class="scrollBody" id="walkForm">
+  <div class="r-picker"><label for="rFrom">起点</label><select id="rFrom"></select><button type="button" id="reverseForm">对调</button></div>
+  <div class="r-picker"><label for="rVia1">途经</label><select id="rVia1"></select></div>
+  <div class="r-picker" id="rowVia2" hidden><label for="rVia2">再经</label><select id="rVia2"></select></div>
+  <div class="r-picker"><label for="rTo">终点</label><select id="rTo"></select></div>
+  <div class="r-steps">
+   <button id="moreVia" type="button">＋ 再加一站</button>
+   <button data-route="A" type="button">轩辕云道</button>
+   <button data-route="B" type="button">北海到丹霞往返</button>
+   <button id="cmpForm" type="button">云谷到酒店</button><button id="exitForm" type="button">周日下山对比</button>
+  </div>
+  <label class="row"><input type="checkbox" id="rPace"> 慢行 · 估计时长 ×1.5</label>
+  <label class="row"><input type="checkbox" id="rPause" checked> 重要岔路自动暂停</label>
+  <output id="choiceResult"></output>
+  <p id="routeGaps"></p>
+  <details id="routeSim">
+   <summary>模拟临时管制 <span id="simCount"></span></summary>
+   <div class="checks"><label><input type="checkbox" id="rEast">东海</label><label><input id="rYungu" type="checkbox">云谷</label><label><input type="checkbox" id="rYuping">玉屏</label></div>
+   <p>勾选视作该索道停运，关联上站不作接驳点。太平和西海地轨已停，不可解除。</p>
+   <p id="restrictionCopy"></p>
+   <button id="rClear" type="button">清除模拟限制</button>
+  </details>
+  <p>只预演有连续记录的步道，已排除封闭与待核段。地表估算不含排队、接驳或停留；里程终点不一定是正门。点地图上的步道可模拟封路。</p>
+  <div class="apply"><button type="button" id="planAll">全山探索</button><button class="solid" type="submit" id="startRoute">看这条路</button></div>
+ </form>
+</dialog>
+<dialog id="choices"><div class="dhead"><h2 id="choiceTitle">看岔路</h2><button data-close aria-label="关闭">×</button></div>
+ <div class="scrollBody">
+ <div class="r-branchHead"><canvas width="380" height="380" id="forkCompass" role="img" aria-label="向上为来时面朝的方向，绿色为下一步"></canvas><div><h3 id="forkName"></h3><p id="forkDescription"></p></div></div>
+ <div class="r-roadList" id="forkRows"></div>
+ <p id="forkCaution">上方是走来时面朝的方向，不是北方。按已绘转角估计；岔路名不等于路牌原文，也不代表当日放行。</p>
+ <div class="r-links"><button id="walkHere" class="solid">在图上看</button><a id="forkTo3" href="./">三维人眼</a><button id="walkerBlock">模拟封下一段</button></div>
+ </div>
+</dialog>
+<dialog id="directions"><div class="dhead"><h2>这条路怎么走</h2><button data-close aria-label="关闭">×</button></div>
+ <div class="scrollBody">
+  <div id="routeIntro"></div>
+  <div class="r-links"><button id="steepest">看起伏较大处</button><button id="roadOptions">调整路线</button><button id="roadLeave">回到全山</button></div>
+  <div id="directionList"></div>
+  <p>以坡面折线估算距离和步行时间。分岔按当前位置的进入方向描述，交叉路未必能通行；出发前要向景区确认。</p>
+ </div>
+</dialog>
+<dialog id="exitMenu">
+ <div class="dhead"><h2>周日怎么下山</h2><button data-close aria-label="关闭">×</button></div>
+ <div class="scrollBody">
+  <p class="danger">先在排云问清整条路线。下列只是放行后的估时，不是已开放通知。雪大、雾浓、结冰或没有确认，不要自行试路。</p>
+  <p>两案从同一条酒店支路出发。图上“同走”只比纯步行，不含接驳与休息。“重走周六”只计同一条已绘步道，前台到步道的距离另核。</p>
+  <div class="hb-actions"><button id="exitEdit" type="button">调整步速或封路</button><button id="exitBudget" type="button" aria-haspopup="dialog">算返程余量</button></div>
+  <div id="exitChoices"></div>
+  <p>如果两天的接驳没法全部落实，留在酒店咨询，必要时调整出行日期。</p>
+  <a href="./winter-check.html#south">查下撤风险与服务电话</a>
+ </div>
+</dialog>
+<dialog id="homeBudget" aria-labelledby="homeHead">
+ <div class="dhead"><h2 id="homeHead">黄山北 · 返程余量</h2><button type="button" data-close aria-label="关闭并返回">×</button></div>
+ <div class="scrollBody">
+  <div class="hb-head"><span id="homePace"></span><button type="button" id="homeReset">还原示例</button></div>
+  <p id="homeBrief"></p>
+  <div id="homeControls">
+   <div class="hb-head"><label for="homeTicket">周日黄山北发车</label><input type="time" min="05:00" max="23:59" step="60" required id="homeTicket" aria-describedby="homeSample" autocomplete="off"></div>
+   <p id="homeSample">18:13 只是示例。按车票改，非实时班次。</p>
+   <div class="hb-head"><label for="homeDelay">乘下山索道前，额外耽搁</label><b id="homeLateVal"></b></div>
+   <input id="homeDelay" type="range" min="0" max="150" step="5" value="0" aria-describedby="homeLateVal">
+  </div>
+  <div id="homeOutput"></div>
+  <div class="hb-sr" id="homeLive" role="status" aria-live="polite" aria-atomic="true"></div>
+  <details id="homeMore">
+   <summary><span id="homeBasis"></span></summary>
+   <div>
+    <div class="hb-head"><label for="homeRoad">汤口候车和去车站</label><b id="homeRoadVal"></b></div>
+    <input id="homeRoad" type="range" min="85" max="205" step="5" value="85" aria-describedby="homeRoadVal">
+    <div class="hb-head"><label for="homeEntry">进站、安检及候车</label><b id="homeEntryVal"></b></div>
+    <input id="homeEntry" type="range" min="35" max="95" step="5" value="35" aria-describedby="homeEntryVal">
+    <p id="homeAssumptions"></p>
+    <p>16:10 索道、16:45 景交是本页停止试算的保守界线，不是官方末班时间。是否放行和接驳请以当日公告、前台和站方为准。</p>
+   </div>
+  </details>
+  <button type="button" id="homeCompare" hidden>只比云谷两条下山线</button>
+  <p id="homeOnly">只在这页试算，不改原行程，不订票。遇到管制或风雪，请先向工作人员核实，别赶车。</p>
+ </div>
+</dialog>
+<dialog id="transit" aria-labelledby="busTitle">
+ <div class="dhead"><h2 id="busTitle">黄山北，来得及换车吗？</h2><button data-close aria-label="关闭">×</button></div>
+ <form id="busForm" class="scrollBody">
+  <div class="busTrack">
+   <div><small>杭州东</small><b>07:15</b></div>
+   <i><span>G2185 参考</span></i>
+   <div><small>黄山北</small><b>08:46</b></div>
+   <i class="transferLine"><span id="transferM"></span></i>
+   <div><small>专线发车</small><b id="boardM"></b></div>
+  </div>
+  <p class="busContext">黄山旅游客运中心认准<b>谭家桥东大门</b>，不是汤口。冬季班次未核实，先在“黄山旅游官方平台”查 12 月 19 日的车票。</p>
+  <div class="busSetting"><label for="boardTime">假设发车时间</label><input id="boardTime" type="time" min="07:00" max="18:00" step="60" required></div>
+  <div class="busRadio" role="group" aria-label="试用六月开线时刻"><span>试用 6 月旧时刻</span><button id="earlyBus" type="button">09:10</button><button id="lateBus" type="button">10:40</button></div>
+  <div class="busFlow" aria-live="polite">
+   <div id="busMessage"></div>
+   <ol id="busEndpoints"><li>谭家桥东门 <b id="gateM"></b></li><li>白亭乘缆车 <b id="liftM"></b></li><li>到排云型旅 <b id="hotelM"></b></li></ol>
+  </div>
+  <div id="busPace" aria-label="选择步速">
+   <button type="button" id="direct"><span>成人常速</span><b></b><small></small></button>
+   <button type="button" id="snow"><span>慢行 ×1.5</span><b></b><small></small></button>
+  </div>
+  <p id="busTerms"></p>
+  <p>20 分钟换乘、16:30 到店均为本页保守预算，不是官方时限。未确认开放或风雪不减，建议改期。</p>
+ </form>
+  <div id="busApply"><button type="button" id="busSource">复核班次来源 ↗</button><button class="solid" id="applyBus" form="busForm" type="submit">带入行程</button></div>
+</dialog>
+<dialog id="prefs"><div class="dhead"><h2>调整行程</h2><button data-close aria-label="关闭">×</button></div>
+ <form id="preform" class="scrollBody">
+  <section><div class="r-titleLine"><h3>步行配速</h3><button type="button" id="editBus">算黄山北换乘</button></div><div class="choice"><label><input name="pace" value="1" type="radio">成人常速</label><label><input name="pace" value="1.5" type="radio">慢行 ×1.5</label></div>
+   <p id="busBrief"></p><p>步行按同版三维路网起伏估算。慢行档不表示雪天可以通行。</p>
+   <label class="row">东门额外排队 <select id="late" aria-label="延误分钟数"><option value="0">不加时</option><option value="15">15 分钟</option><option value="30">30 分钟</option><option value="45">45 分钟</option><option value="60">60 分钟</option><option value="75">75 分钟</option><option value="90">90 分钟</option></select></label>
+  </section>
+  <section><h3>周日清晨</h3><label class="row"><input type="checkbox" id="dawnOption"> 预演丹霞峰往返</label><p>仅供天气好转且获准通行时参考。有雾、积雪、结冰时取消，留在酒店。</p></section>
+  <section><div class="r-titleLine hb-pref"><h3>周日下山</h3><div class="hb-actions"><button id="exitPrefs" type="button">对比下山线</button><button id="prefsBudget" type="button" aria-haspopup="dialog">算返程</button></div></div>
+    <label class="option"><input type="radio" name="route" value="south"><span>前山待核实 <small>只画至鳌鱼洞，不跨越检修范围。</small></span></label>
+    <label class="option"><input type="radio" name="route" value="ifclear"><span>假设主梯获准通行 <small>看玉屏南下和返杭的时间余量。未知路段仍不画。</small></span></label>
+    <label class="option"><input type="radio" name="route" value="ridge"><span>改从云谷下 · 经光明顶 <small>经飞来石、光明顶、白鹅岭，少走昨日路。仅限主脊与云谷都获确认。</small></span></label>
+    <label class="option"><input type="radio" name="route" value="north"><span>改从云谷下 · 经黑虎松 <small>较短，重走部分北海路段。核实步道、云谷索道和景交再走。</small></span></label>
+    <label class="option"><input type="radio" name="route" value="eastback"><span>改从东海原侧下 <small>大段走回头路，先核对轩辕云道、东海下行及东门接驳。不排固定车次。</small></span></label>
+    <label class="option"><input type="radio" name="route" value="stay"><span>前山未放行 <small>从酒店确认下撤，取消固定返程安排。</small></span></label>
+  </section>
+  <section><h3>周六可选支线</h3><div class="checks"><label><input type="checkbox" id="shixin">始信峰</label><label><input type="checkbox" id="monkey">猴子观海</label><label><input type="checkbox" id="pavilion">排云亭</label></div>
+   <p>尽量不折返，默认不加。慢行、模拟封路或日照余量不足时自动略过；天气和开放须另核。</p></section>
+  <section><h3>模拟停运或封路</h3><div class="checks"><label><input type="checkbox" id="eastStop">东海停运</label><label><input type="checkbox" id="cloudStop">云谷停运</label><label><input type="checkbox" id="yupingStop">玉屏停运</label><label><input type="checkbox" id="trailStop">轩辕云道不通</label></div>
+   <p id="from3d"></p><button type="button" id="clearSimulation">清除模拟限制</button>
+  </section>
+  <output id="forecast"></output>
+  <div class="apply"><button type="button" id="reset">还原行程</button><button type="submit" class="solid">查看调整结果</button></div>
+ </form>
+</dialog>
+<dialog id="riskPanel" aria-labelledby="ruleTitle">
+ <div class="dhead"><h2 id="ruleTitle">哪段不能走？</h2><button data-close aria-label="关闭">×</button></div>
+ <div class="scrollBody">
+  <p>12 月 19–20 日预演 · 点一项看位置。描线只标出本版排除的路径，不代表现场封控边界。临时雪管另看当天公告。</p>
+  <div id="ruleList"></div>
+ </div>
+</dialog>
+<dialog id="collection"><div class="dhead"><h2>底图与资料</h2><button data-close aria-label="关闭">×</button></div>
+ <div class="scrollBody">
+ <button type="button" id="riskCatalog" aria-haspopup="dialog">定位封闭和待核路段 ›</button>
+ <p>上北下南的地形图用于认方向。官方图和对照图按各自原方位展示，不当作 GPS 轨迹。</p>
+ <div class="layerList">
+ <button data-map="relief"><b>北向地形图</b><small>三维同源 · 约 30 米级地表</small></button>
+ <button data-map="paper"><b>官方导览图</b><small>管委会 · 2026 年 7 月</small></button>
+ <button data-map="figure2"><b>图 2 · 黄山风景区导览图</b><small>你提供的对照图，箭头不改变行程</small></button>
+ <button data-map="reference"><b>2026 导览对照图</b><small>你提供的线路示意</small></button>
+ <button data-map="lines"><b>名胜区游览线路</b><small>你提供的距离参考</small></button>
+ <button data-map="ink"><b>原两日批注图</b><small>存档，不随模拟变化</small></button>
+ <button id="sentinel"><b>卫星真彩 · 可离线</b><small>12 月 1 日 · 10 米级</small></button><button id="satellite"><b>卫星与地形对照</b><small>拖动分界线 · 可跳至云端</small></button>
+ </div>
+ <div class="checks"><label><input id="more" type="checkbox">更多地点</label><label><input id="road" type="checkbox" checked>公路</label><label><input id="ridge" type="checkbox" checked>地势明暗</label><label><input id="contours" type="checkbox" checked>等高线</label><label><input id="milestones" type="checkbox" checked>里程</label></div>
+ <p>山脊放大可看原始地物轮廓和 25 米等高线。卫星真彩为 12 月 1 日亮度拉伸，不是实时路况，不能用来辨认步道。云端影像在 ArcGIS 原站打开，仅传地图中心与缩放级别。</p>
+ <p>红色虚线为封闭或停运，棕色点线为待核或受限，橙色虚线仅是周日条件预案。时间轴箭头是模拟位置，不是手机定位。</p>
+ <div class="links"><a href="./official-original.jpg" download>下载官图原件</a><a href="./field-points.csv" download>坐标来源表</a><a href="./winter-check.html#sources">核验来源</a><a id="sceneBasis" href="./sources.html#map">全站资料</a><button id="dawnArt">云海美术样片</button><button id="report">行程明细</button><button id="skyOpen">日出遮挡推演</button></div>
+ </div>
+</dialog>
+<dialog id="find"><div class="dhead"><h2>查找地点</h2><button data-close aria-label="关闭">×</button></div>
+ <div class="scrollBody"><input id="q" type="search" enterkeyhint="search" autocomplete="off" aria-controls="results" placeholder="搜索地点或旧名，如排云楼、东海上站" aria-label="搜索地点">
+ <div id="results"></div></div>
+</dialog>
+<dialog id="point"><div class="dhead"><h2 id="pointName"></h2><button id="pointPage" type="button" hidden aria-controls="pointText">更多 ↓</button><button data-close aria-label="关闭">×</button></div>
+ <div class="scrollBody" id="pointText"><p class="tint" id="pointArea"></p><p id="pointNote"></p><p id="pointStatus"></p>
+  <div id="pointBooks" class="links" hidden></div>
+  <div id="transferSteps" hidden></div>
+  <details id="neighbors" hidden><summary id="nearbyTitle">看周边</summary><div id="nearbyList"></div></details>
+  <div class="links" id="pointSwitches"><button class="solid" id="pointFrom">从这里出发</button><button id="pointTo">走到这里</button><button id="pointToggle" hidden>模拟封闭这段</button></div>
+  </div><div class="links" id="pointActions"><button id="pointHere">拉近看</button><button id="pointGo">看这一段</button><a id="point3">三维查看 ↗</a><a id="pointCheck">核验 ›</a></div>
+</dialog>
+<dialog id="summary"><div class="dhead"><h2>里程与折返</h2><button data-close aria-label="关闭">×</button></div>
+ <div class="scrollBody" id="summaryBody"></div>
+</dialog>
+<dialog id="sunview"><div class="dhead"><h2>丹霞峰 · 山脊与日出</h2><button data-close aria-label="关闭">×</button></div>
+ <div class="scrollBody">
+  <h3>12 月 20 日，平地理论日出约 06:59</h3><p>此时太阳在东偏南约 27°，并不一定越过前方山脊。拖动时间，比较太阳与地形。</p>
+  <canvas id="sky" width="960" height="478" aria-label="丹霞峰附近冬季晨光模型。山脊上方才可能见到太阳。"></canvas>
+  <input type="range" min="390" max="480" step="1" id="skyScrub" value="419" aria-label="06:30–08:00 光照演示">
+  <div class="sunTicks"><span>06:30</span><b id="skyClock">06:59</b><span>08:00</span></div>
+  <p id="skyRead" class="tint"></p>
+  <p>按地图峰位、地表上方 1.6 米和约 30 米级地表演算。三维近景另叠加示意岩面，视点约高 0.8 米。最近的观景台、树木、云雾和表面折射未实测。不同站位会改变遮挡，不能据此认定何时能看见太阳。</p>
+  <p class="danger">若有积雪、结冰、雾或管制，取消摸黑登峰。天气好转也先问排云前台。</p>
+  <div class="links"><a id="solar3" href="./#sun=419">去 3D 看此时</a><a href="./winter-check.html#dawn">看日出核验卡</a><button id="skipSun">取消日出往返</button></div>
+ </div>
+</dialog>
+<dialog id="media"><div class="dhead"><h2 id="mediaTitle">云海美术小样</h2><button data-close aria-label="关闭">×</button></div><div id="mediaBody"></div></dialog>
+<noscript><p>本页互动需要 JavaScript。可直接<a href="./official-original.jpg">打开官方图</a>或<a href="./winter-check.html">离线核验页</a>。</p></noscript>
+<script src="./field-net.js"></script><script src="./field-plate.js"></script><script src="./field-sky.js"></script>
+<script src="./field-chairs.js"></script><script src="./field-plan.js"></script><script src="./field-sites.js"></script><script src="./field-detail.js"></script><script src="./poi-v14-registry.js"></script><script src="./poi-v14-paper.js"></script><script src="./field-map.js"></script><script src="./field-walkbook.js"></script><script src="./field-routing.js"></script><script src="./field-descent.js"></script><script src="./field-roam.js"></script><script src="./field-satellite.js"></script><script src="./field-nearby.js"></script><script src="./field-closures.js"></script><script src="./field-budget.js"></script><script src="./field-view.js"></script>
+</body></html>

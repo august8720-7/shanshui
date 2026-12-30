@@ -1,0 +1,32 @@
+﻿地点,内部编号,项目 X 米,项目 Z 米,视角,入口按钮,WebGL 错误,图像文件,SHA-256
+武状元坊,wuzhuang,-1077.35,1853.73,high,看门楼 / V,0,wuzhuang-ui.jpg,6129cdc1c303089d7724deabdff9d502ff1c76d87024b7981088e86e21654d5d
+武状元坊站,field-gate,-1064.201864628752,1877.836781029522,high,看站台 / V,0,field-gate-ui.jpg,5860d99bf39fae80c41198f463d13d63d39d91efb4a259daf5eba25c4f43fdd4
+浴鹄湾,yuhu,-998.68,1860.24,high,望霁虹桥 / V,0,yuhu-ui.jpg,b1876d02d06688d42733a3e537bfefdfc22db9af7315e995ce8e3b17f816fb07
+子久草堂,court,-1085.19,1764.27,high,看花窗 / V,0,court-ui.jpg,d60c11b732201eac07f89ce481dbebd8f36999d19adf7ab70d858c0ad6c660eb
+霁虹桥西廊,lang,-1025.88,1772.9,high,看长廊 / V,0,lang-ui.jpg,352e9103dda61bd2356d248952b5a74f955b5d38060ac4ff41016ab72a33282f
+霁虹桥,baybridge,-1009.23,1746.8,high,看折桥 / V,0,baybridge-ui.jpg,e5c90f3317f3952a1da51834b25af86155bca51fe449c78964ed678f9d9b1067
+苏堤春晓,su,-824.95,-125.8,high,望压堤桥 / V,0,su-ui.jpg,39fa147054983a1635869be71b4403dc851a776a3c739dfdcc675951f554bfb8
+御碑亭,stele,-835.77,-130.59,high,看题字 / V,0,stele-ui.jpg,673497caeb4b63e1f2492ace0aa5a820b38d9be8a822c234743dabe7764834e1
+仁风亭,renfeng,-1007.47,-755.74,high,看湖亭 / V,0,renfeng-ui.jpg,76aff3c70f2dc9912d998ef32f7fb59e2ee8b359bdbc162cd28a62a15253bd21
+苏堤导览图,field-map,-1033.833520936788,-826.4063282117987,high,看导览图 / V,0,field-map-ui.jpg,4434fb7d7540bb66e305d6170b4c930e77cb58c6dcdb5caaa8968c120d2fa793
+曲院风荷,lotus,-1441.44,-743.3,high,看荷塘 / V,0,lotus-ui.jpg,4336e225805cad4de6bb8b3349028756c34518422cc0ec02e26cdb6d4110923e
+杨公堤,west,-1360,152,high,望西里湖 / V,0,west-ui.jpg,98c17c83c49bf884ec7d80d0d501b55a8842fe28d811aabf379f3c9c827bb1c3
+花港观鱼,fish,-602.65,1298.15,high,看锦鲤 / V,0,fish-ui.jpg,efe51d9f5d3786294ff8bab1d5a1a20feb3f0c6c78cf3a7bf1512c7813b03fdb
+断桥残雪,duan,516.42,-1805.58,high,望断桥 / V,0,duan-ui.jpg,f00c0ceab62813044fc7ba9cfbdf29eaa8a853039520ab376e3c1c52d39c3d08
+白堤,bai,110.37,-1266.82,high,望白堤 / V,0,bai-ui.jpg,2542e767251b264c9aca03d9e87fe0166d4a5ee75e9e2e04171581409b5bcdc9
+平湖秋月,ping,-48.3,-1030.92,high,望外湖 / V,0,ping-ui.jpg,a59687b719f3dce50120955a11a882695b2c71d7da891237ac67d24b83b0d711
+保俶塔,bao,110.31,-2001.32,high,看保俶塔 / V,0,bao-ui.jpg,2bdaa052c0912e1a938454bc305d94229836753fee5639e8edb614b1c4b56ab3
+岳王庙,yue,-1174.67,-1011.52,high,看山门 / V,0,yue-ui.jpg,5107e17d5b02d0169ff0254f1b3396272953ddbc6830a6bc928897edfe940a33
+西泠桥,xiling,-798,-1027,high,看西泠桥 / V,0,xiling-ui.jpg,dd4f10f7d81755ecbf4fc09f100f00b5c9aa8618ec137d2bf8e687933f505b4d
+三潭印月,moon,-168.31,597.52,boat,跟随,0,moon-ui.jpg,1fc1509dd9dc0a5b82813f48b6aae943118ebde0877cb54856b0bbb14416e5dc
+湖心亭,hu,-211,-376,high,看湖心亭 / V,0,hu-ui.jpg,a4f25f10244f80f7eee2f968d85017d5a8105d0b809a93ab1c797355a2d8b130
+小瀛洲,island,-84.42,363.2,high,看九曲桥 / V,0,island-ui.jpg,c1ae8b1ccd85fa598477b01aa1cd9761f652dae60704a10873513e5a5211859f
+阮公墩,ruan,-501,-422,high,看湖心 / V,0,ruan-arrival.jpg,4ed3b23f77c9d2fd0d521d2d0344a01b49fce56c4b5f9c49084a3d878db174f4
+长桥公园,chang,792.35,1020.83,high,望雷峰塔 / V,0,chang-ui.jpg,5eaee635d2d10e92558b94e38cab3a9d35948669c17699eb9779586db6dbbcd7
+雷峰夕照,lei,336,1277.2,high,看雷峰塔 / V,0,lei-ui.jpg,e8463b011849d25fc40c62d00e06a6e6f58b29b7512ff1ae77417501385762e4
+南屏晚钟,bell,180.09,1518.9,high,听钟处 / V,0,bell-ui.jpg,8393be3e46ef0c0344994a7817e2874e29bc62933b671dbea1185be642e5c5db
+双峰插云,peaks,-2295.63,-544.54,high,望双峰 / V,0,peaks-ui.jpg,ded325e0a73297c8ca9d48d009dc11e625f8076eb79bae5880cc59a2c4a03375
+柳浪闻莺,willow,746.68,326.59,high,看岸柳 / V,0,willow-ui.jpg,73dbe4ffde60d0ab58124bdd95fa9a06e82da190612c3bbc4fcc41b3988ee42d
+集贤亭,ji,1447,-874,high,看集贤亭 / V,0,ji-ui.jpg,913c94b18eb0e17c01c174a35382a41606d554ea6882b300a93cf15c19db4ad3
+城隍阁,wushan,1753.27,617.74,high,看城隍阁 / V,0,wushan-ui.jpg,d6bc98f58be9075dc46df246c24e140c2e51b3b3e2e10408bf0d8eab7215b15e
+湖滨音乐喷泉,fountain,1374.1,-1263.4,high,看喷泉 / V,0,fountain-ui.jpg,12980906689732aa154f2c35414eb57ca57c2ed4fec720f7d43065516a305449

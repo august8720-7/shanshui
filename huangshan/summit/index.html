@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#173d36">
+<title>黄山漫游 · 山水之间</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect rx='8' width='32' height='32' fill='%23a5422c'/%3E%3Cpath d='M3 25L13 7 19 15 23 11 29 25M10 25L15 15 22 25Z' fill='none' stroke='%23fff8df' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="/shared/ridge.webp">
+<link rel="stylesheet" href="./ink.css">
+<link rel="modulepreload" href="./summit.mjs">
+</head>
+<body>
+<main id="stage">
+  <canvas id="mountain" tabindex="0" aria-label="黄山漫游。W 向前，S 后退，拖动镜头，M 地图，空格自动走。"></canvas>
+  <div id="hud"></div>
+  <div id="notice" role="status" hidden></div>
+  <small id="credit">© OpenStreetMap contributors　·　Copernicus DEM</small>
+</main>
+<section id="welcome" aria-live="polite">
+  <div class="welcome-note"><div class="folio">山水之间　/　安徽</div><h1>黄山漫游<em>皖</em></h1><p id="loading">准备进山</p><progress id="ready" max="1" value=".02"></progress><p><a id="exit" href="../">返回作品集</a><a href="./trip.html">平面游览</a><button id="again" hidden>重新打开</button></p></div>
+</section>
+<noscript>需要启用 JavaScript 才能进入黄山。<a href="./wander.webp">查看地形底图</a></noscript>
+<script type="module" src="./summit.mjs"></script>
+</body>
+</html>

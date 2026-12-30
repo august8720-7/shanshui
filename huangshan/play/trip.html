@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="same-origin">
+<meta name="description" content="黄山全山地图：看山谷与山脊、检索景点、选择四门模拟出发。非导航、非实时运营。">
+<title>全山地图 · 黄山漫游</title>
+<link rel="stylesheet" href="./public-map.css">
+<script type="module" src="./public-map.mjs"></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <symbol id="i-mountain" viewBox="0 0 24 24"><path d="m2 19 7-12 3 5 4-8 6 15H2zm4-7 3 2 2-2m3-3 2 2 2-2"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+ <symbol id="i-gate" viewBox="0 0 24 24"><path d="M3 8h18M5 8v12m14-12v12M3 20h4m10 0h4M8 8V5h8v3m-7 12v-5a3 3 0 1 1 6 0v5"/></symbol>
+ <symbol id="i-lift" viewBox="0 0 24 24"><path d="M2 7l20-4m-10 2v5m-5 2h10a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2Zm0 3h10m-5 0v2"/></symbol>
+ <symbol id="i-house" viewBox="0 0 24 24"><path d="m2 12 10-8 10 8M5 10v10h14V10m-9 10v-6h4v6"/></symbol>
+ <symbol id="i-track" viewBox="0 0 24 24"><path d="M6 19h11a3 3 0 0 0 0-6H7a3 3 0 0 1 0-6h10m-3-3 3 3-3 3"/></symbol>
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+ <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+ <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+ <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+ <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+ <symbol id="i-center" viewBox="0 0 24 24"><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/></symbol>
+ <symbol id="i-fit" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></symbol>
+ <symbol id="i-layer" viewBox="0 0 24 24"><path d="m3 8 9-5 9 5-9 5-9-5Zm0 4 9 5 9-5m-18 4 9 5 9-5"/></symbol>
+</svg>
+<a href="#lookup" class="skip">跳到景点列表</a>
+<main class="shell">
+ <header class="head">
+  <div class="eyebrow"><svg aria-hidden="true"><use href="#i-mountain"/></svg><a id="brandLink" href="../">黄山漫游</a></div>
+  <h1>全山地图</h1>
+  <p>先选出发点，再看山脊与峡谷。</p>
+  <a id="headBack" class="headBack" href="./index.html" aria-label="返回三维漫游" title="返回三维漫游"><svg aria-hidden="true"><use href="#i-x"/></svg></a>
+ </header>
+ <section class="quick" aria-labelledby="gateTitle">
+  <div class="quickHead"><h2 id="gateTitle">选个出发点</h2><span>模拟漫游</span></div>
+  <div id="gatePicks" class="gatePicks">
+   <a href="./index.html#start=east" data-start="east" aria-label="从黄山东大门出发"><svg aria-hidden="true"><use href="#i-gate"/></svg><span><b>东大门</b><small>东海索道方向</small></span><svg class="go" aria-hidden="true"><use href="#i-chevron"/></svg></a>
+   <a href="./index.html#start=south" data-start="south" aria-label="从黄山南大门出发"><svg aria-hidden="true"><use href="#i-gate"/></svg><span><b>南大门</b><small>汤口方向</small></span><svg class="go" aria-hidden="true"><use href="#i-chevron"/></svg></a>
+   <a href="./index.html#start=north" data-start="north" aria-label="查看黄山北大门位置"><svg aria-hidden="true"><use href="#i-gate"/></svg><span><b>北大门</b><small>松谷方向</small></span><svg class="go" aria-hidden="true"><use href="#i-chevron"/></svg></a>
+   <a href="./index.html#start=west" data-start="west" aria-label="查看黄山西大门位置"><svg aria-hidden="true"><use href="#i-gate"/></svg><span><b>西大门</b><small>钓桥庵方向</small></span><svg class="go" aria-hidden="true"><use href="#i-chevron"/></svg></a>
+  </div>
+  <p class="gateNote">仅设定三维起点，不表示景区放行。</p>
+  <nav class="westFocus" aria-label="西海地标">
+   <small>西海</small>
+   <button type="button" data-focus-place="西海大峡谷" aria-pressed="false">西海大峡谷</button>
+   <button type="button" data-focus-place="排云型旅" aria-pressed="false">排云型旅</button>
+  </nav>
+ </section>
+ <section class="plate" aria-labelledby="mapTitle">
+  <h2 class="sr" id="mapTitle">黄山北向地形图</h2>
+  <div id="stage" class="stage" tabindex="0" aria-label="互动全山地图" aria-describedby="mapHelp">
+   <svg id="map" class="map" aria-hidden="true"><g id="geo">
+    <image id="relief" href="./public-relief.webp" preserveAspectRatio="none"></image>
+    <g id="routes"></g><g id="skyways"></g>
+   </g></svg>
+   <div id="pins" class="pins" aria-label="地图地点标记"></div>
+   <div id="herePin" class="herePin" aria-hidden="true" hidden><svg><path d="m12 2 8 17-8-3-8 3 8-17Z"/></svg><span>在此</span></div>
+   <div class="mapTop">
+    <div class="compass" aria-label="地图上方是北"><span>北</span><svg viewBox="0 0 22 33" aria-hidden="true"><path d="M11 1 21 27 11 23 1 27Z" fill="#a24e31"/><path d="M11 1v22L1 27Z" fill="#344f3f"/></svg></div>
+    <button id="mapLayers" class="layerButton" type="button" aria-expanded="false" aria-controls="layerLegend"><svg aria-hidden="true"><use href="#i-layer"/></svg>地形图层</button>
+    <a id="mapBack" class="capBack" href="./index.html" aria-label="关闭全山地图，返回漫游" title="返回漫游"><svg aria-hidden="true"><use href="#i-x"/></svg></a>
+   </div>
+   <section id="layerLegend" class="layerLegend" aria-label="地图图层" hidden>
+    <div class="slope"><i></i><span>低谷</span><span>高脊</span></div>
+    <label><input id="trails" type="checkbox" checked><i class="trailSwatch"></i>步道地理线</label>
+    <label><input id="lifts" type="checkbox" checked><i class="liftSwatch"></i>索道／地轨</label>
+    <p>淡色纹为约 100 米一层的等高线，不是步道。</p>
+   </section>
+   <nav class="controls" aria-label="地图操作">
+    <button id="jumpHere" type="button" hidden title="回到画面当前位置" aria-label="回到画面当前位置"><svg aria-hidden="true"><use href="#i-center"/></svg></button>
+    <button id="zoomIn" type="button" title="放大" aria-label="放大全山地图"><svg aria-hidden="true"><use href="#i-plus"/></svg></button>
+    <button id="zoomOut" type="button" title="缩小" aria-label="缩小全山地图"><svg aria-hidden="true"><use href="#i-minus"/></svg></button>
+    <button id="showAll" type="button" title="全山" aria-label="重置为全山地图"><svg aria-hidden="true"><use href="#i-fit"/></svg></button>
+   </nav>
+   <div class="scale" id="scale" aria-hidden="true"></div>
+   <div class="mapCredit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap</a> · <a href="#sources" data-sources>Copernicus DEM</a></div>
+   <p id="loadMsg" class="load" role="status">正在绘制全山地图…</p>
+  </div>
+  <div class="subplate">
+   <span id="mapHelp">拖动地图 · 滚轮或双指缩放</span>
+   <span id="zoomLevel" aria-hidden="true">1.0×</span>
+   <span class="sr">键盘：方向键移动、加号和减号缩放、Home 键回到全山。</span>
+   <a href="#sources" data-sources>资料与使用范围</a>
+  </div>
+   <div id="mapInfo" class="mapInfo" aria-label="地图所选地点" hidden>
+    <div class="pickedText"><b id="pickedName"></b><span id="pickedMeta"></span></div>
+    <a id="openPlace" class="openPlace" href="./index.html"><span id="openTitle">进入漫游</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <button id="clearMap" type="button" aria-label="取消地图上的选中地点" title="取消选择"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+   </div>
+ </section>
+ <aside class="lookup" id="lookup" aria-labelledby="lookupTitle" tabindex="-1">
+  <h2 class="sr" id="lookupTitle">搜索和浏览地点</h2>
+  <form id="searchForm" class="search" role="search">
+   <svg aria-hidden="true"><use href="#i-search"/></svg>
+   <label class="sr" for="query">搜索景点、出入口或索道</label>
+   <input type="search" id="query" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="搜索景点、出入口或索道">
+   <span id="amount">—</span>
+  </form>
+  <section id="detail" class="detail" aria-label="选中地点详情" hidden>
+    <header><div><h3 id="detailName"></h3><p id="detailMeta"></p></div><a id="detailSource" href="#" target="_blank" rel="noopener noreferrer">地物来源 ↗</a></header>
+    <p id="detailNote"></p>
+  </section>
+  <div class="listHead"><b id="listTitle">从这些地方逛起</b><span id="results" aria-live="polite"></span></div>
+  <div id="placeList" class="placeList" aria-label="地点列表"></div>
+ </aside>
+ <footer class="sideFoot"><a href="#sources" data-sources>地图来源</a><span>数字漫游 · 非导航</span><a id="backWorld" href="./index.html">返回漫游 <span aria-hidden="true">↗</span></a></footer>
+</main>
+<dialog id="sources" aria-labelledby="sourceTitle">
+ <header><h2 id="sourceTitle">资料与使用范围</h2><button type="button" id="closeSources" aria-label="关闭资料与使用范围"><svg aria-hidden="true"><use href="#i-x"/></svg></button></header>
+ <div class="rights">
+  <p>全山地图是数字作品，不是官方导览、现场测绘、导航或实时状态。四门选项只设置模拟出发位置。山路、索线和站点不表示当前可以通行或运营。</p>
+  <p>位置与线路：<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap 贡献者</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener noreferrer">ODbL 1.0</a> · <a href="./public-geo.json" download>下载本图线与点（局部米坐标）</a>。出入口为原公开数据的标记，东门标在交通停靠点，不是检票口。</p>
+  <p>等高纹和地点标高根据 <a href="https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM" target="_blank" rel="noopener noreferrer">Copernicus DEM</a> 约 30 米级网格绘制；标高为格网投影参照附近的近似值，不是官方峰顶海拔、门槛或站台实测。图面不含实时天气。</p>
+  <p lang="en">produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>
+  <p>实际出行请看 <a href="https://hsgwh.huangshan.gov.cn/bzzx/jqdt/9333422.html" target="_blank" rel="noopener noreferrer">黄山风景区官方导览 ↗</a>、现场通知和景区公告。本图没有复制或套描官方导览图片。</p>
+ </div>
+</dialog>
+<noscript><p class="ns">互动地图需要 JavaScript，不需要 WebGL 或定位权限。可<a href="./public-geo.json">查看文字和位置资料</a>，或到<a href="https://hsgwh.huangshan.gov.cn/bzzx/jqdt/9333422.html">景区官网看官方导览</a>。</p></noscript>
+</body>
+</html>

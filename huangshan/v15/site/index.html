@@ -1,0 +1,58 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>黄山漫游 V14 · 全山与步道预演</title><link rel="icon" href="data:,"><link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./field.css"><link rel="stylesheet" href="./sunrise.css"><link rel="stylesheet" href="./poi-v14.css"><link rel="stylesheet" href="./camera-v14.css"><link rel="stylesheet" href="./overview-v14.css"><body><main></main><canvas id="guideOverlay" hidden></canvas><div id="labels"></div>
+<div id="shortcuts" hidden><strong>从这里开始</strong><button id="eastTour"><i data-i="lift"></i>东海上山</button><button id="stay"><i data-i="hotel"></i>排云型旅</button><button id="bTour"><i data-i="walk"></i>北海往返</button></div>
+<button id="cue" hidden></button><div id="branch" hidden></div>
+<button id="dawnTour" hidden title="丹霞峰上空 · 云海日出演示，非实时天气" aria-label="进入丹霞峰上空，预演云海日出"><svg viewBox="0 0 25 21" width="19" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M1 15h23m-19 4h15M12.5 1v3M2 6l2.5 2M23 6l-2.5 2M6 15a6.5 6.5 0 1 1 13 0"/></svg>云上日出 <em>›</em></button>
+<button id="keyInfo" title="查看管制与待核实路段" hidden><i></i>冬季管制 <em>›</em></button>
+<div id="railDatum" hidden></div>
+<header><div class="brand"><svg width="44" height="38" viewBox="0 0 52 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><circle cx="38" cy="8" r="5" fill="#d18a4d" stroke="none"/><path d="M1 34L15 12l5 7L26 4l9 20 5-7 11 17M9 34l6-10 2 4 9-15 9 21M25 34l3-6"/></svg><b>黄山漫游<small>HUANGSHAN · V14</small></b></div><div class="search"><i data-i="search"></i><input id="q" role="combobox" aria-label="搜索地点或索道" aria-expanded="false" aria-autocomplete="list" aria-haspopup="listbox" enterkeyhint="search" spellcheck="false" placeholder="搜地点、索道" autocomplete="off"><button id="list" aria-label="地点分类"><i data-i="grid"></i></button></div></header>
+<div id="top"><button id="planar" aria-label="打开 2D 导览">2D 图</button><button id="trip" title="打开两日行程，拖动时间查看沿途" aria-label="我的行程，拖动时间查看沿途"><i data-i="book"></i>我的行程</button><button id="layers" aria-label="图层"><i data-i="layers"></i></button></div>
+<div id="tools"><button id="north" title="正北"><b>N</b><span>▲</span></button><button id="plus" title="放大">＋</button><button id="minus" title="缩小">−</button><button id="home" title="恢复全景"><i data-i="fit"></i></button></div>
+<div id="quietBar" role="group" aria-label="净景观察" hidden><button id="restore" title="恢复导览面板 · H 或 Esc"><svg viewBox="0 0 20 20"><path d="m11 4-6 6 6 6M5 10h12"/></svg>返回导览</button><button id="quietAngle" title="切换视角 · 方向键">换角度</button><button id="quietHome" title="回到全山俯瞰">全山</button><small id="quietWarn" hidden>仅看位置 · 注意通行限制</small></div>
+<aside hidden><div id="head"><span></span><button id="scenic" title="暂时收起面板和标签 · H" hidden><svg viewBox="0 0 20 20"><path d="M7 3H3v4m10-4h4v4M3 13v4h4m6 0h4v-4M6 13l3-5 2 3 1-2 3 4"/></svg>看景</button><button id="close" aria-label="关闭">×</button></div><section></section></aside>
+<div id="toast" hidden></div><div id="map" hidden><canvas width="260" height="260"></canvas><b>北</b></div>
+<div id="play" hidden></div>
+<div id="sectionHint" hidden><i></i>西海饭店 · 楼廓与步道重叠，剖视示意</div>
+<div id="railHud" hidden></div>
+<nav><button data-mode="all" class="on"><i data-i="mt"></i>全山俯瞰</button><button data-mode="orbit"><i data-i="orbit"></i>3D 环游</button><button data-mode="walk"><i data-i="walk"></i>下去走走</button><button data-mode="plan"><i data-i="path"></i>路线预演</button></nav>
+<footer><a href="./sources.html">资料与限制</a>　<a href="https://www.openstreetmap.org/copyright" target="_blank">© OpenStreetMap</a> · <a href="./sources.html#satellite">Copernicus DEM / S2</a>　<a href="./winter-check.html">12 月管制 ↗</a></footer>
+<div id="load"><div><span class="miniTitle">安徽 · 黄山　 /　冬季篇</span><b>黄山漫游</b><p role="status" aria-live="polite">正在铺开山脊与步道…</p><progress id="steps" max="1" value=".01" aria-label="三维载入进度"></progress><a id="lightFallback" href="./trip.html#explore">打开轻量导览 ↗</a>　<a href="./sources.html">资料与限制</a></div></div>
+<script>
+const link=new URL('./trip.html',location.href),params=new URLSearchParams(location.search)
+function retainChoices(params){
+ const v=new URLSearchParams()
+ const ban=[...new Set((params.get('ban')||'').split(',').filter(x=>/^\d{1,3}$/.test(x)&&+x<182).map(Number))]
+ const stop=[...new Set((params.get('stop')||'').split(',').filter(x=>['east','yungu','yuping','taiping','xihai'].includes(x)))]
+ if(ban.length)v.set('ban',ban.join(','))
+ if(stop.length)v.set('stop',stop.join(','))
+ for(const k of ['pace','plan','late','sun','via','origin','anchor','paper','bus']){
+  const x=params.get(k)
+  if(x&&(k==='bus'?/^\d{3,4}$/:/^[a-zA-Z0-9.,]{1,48}$/).test(x))v.set(k,x)
+ }
+ return v.size?'?'+v.toString().replace(/%2C/ig,','):''
+}
+function localAnchor(el,suffix){
+ const href=el?.getAttribute('href')||''
+ const route=href.match(/^\.\/(index|trip|sources|winter-check)\.html(?:\?[^#]*)?(#.*)?$/)
+ if(route)el.setAttribute('href','./'+route[1]+'.html'+suffix+(route[2]||''))
+}
+link.search=retainChoices(params)
+for(const a of document.querySelectorAll('footer a,#load a'))localAnchor(a,link.search)
+const target=new URLSearchParams(location.hash.slice(1))
+link.hash='explore'
+if(target.has('place')||target.has('walk')||target.has('sun')||target.has('ride'))link.hash=target.toString()
+if(target.has('route'))link.hash=({A:'east',B:'hotel',east:'east',hotel:'hotel',compare:'compare'})[target.get('route')]||'explore'
+document.getElementById('lightFallback').href=link.href
+window.fail=reason=>{
+ const d=document.getElementById('load')
+ if(d.classList.contains('fallback'))return
+ d.hidden=false;d.classList.add('fallback')
+ const msg=reason==='unsupported'?'当前浏览器未启用 WebGL 2。':reason==='lost'?'设备中断了三维绘制。':'三维场景载入未完成。'
+ d.querySelector('p').textContent=msg+'轻量图仍可查看全山、行程和管制。'
+ for(const e of document.body.children)if(e!==d)e.inert=true
+ if(reason!=='unsupported'&&reason!=='lost')console.warn('三维场景未载入',reason)
+}
+window.addEventListener('unhandledrejection',e=>window.fail(e.reason))
+window.addEventListener('error',e=>window.fail(e.error))
+</script>
+<script type="module" src="./main.js"></script></body></html>

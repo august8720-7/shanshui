@@ -1,0 +1,497 @@
+{
+  "plan": [
+    "entrance:f:afternoon",
+    "wuzhuang",
+    "route-243:f:day",
+    "lang:f:afternoon",
+    "baybridge:f:afternoon",
+    "yuhu::afternoon",
+    "chang::sunset",
+    "su::afternoon",
+    "lotus",
+    "lei",
+    "duan::day:winter",
+    "moon::night",
+    "ji::sunset",
+    "all"
+  ],
+  "results": [
+    {
+      "input": "entrance",
+      "where": "武状元坊",
+      "mode": "walk",
+      "follow": true,
+      "sky": "afternoon",
+      "season": "summer",
+      "origin": [
+        -1078.2,
+        1864.9
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [
+        "yuhu-jihong/near",
+        "field-opposite/near",
+        "field-gate/near"
+      ],
+      "lightCount": 0,
+      "pixel": [
+        1026,
+        643
+      ],
+      "trees": 58,
+      "grass": true,
+      "core": 0,
+      "render": {
+        "frame": 18,
+        "calls": 1047,
+        "triangles": 952934,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "entrance-f-afternoon.jpg",
+      "bytes": 352957
+    },
+    {
+      "input": "wuzhuang",
+      "where": "武状元坊",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -1077.35,
+        1853.73
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [
+        "yuhu-jihong/near",
+        "field-opposite/near",
+        "field-gate/near"
+      ],
+      "lightCount": 0,
+      "pixel": [
+        1026,
+        643
+      ],
+      "trees": 59,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 28,
+        "calls": 1128,
+        "triangles": 838258,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "wuzhuang.jpg",
+      "bytes": 306985
+    },
+    {
+      "input": "route-243",
+      "where": "浴鹄湾",
+      "mode": "walk",
+      "follow": true,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -1105.887512821502,
+        1838.0266736429026
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [
+        "yuhu-jihong/near",
+        "field-opposite/far",
+        "field-gate/far"
+      ],
+      "lightCount": 0,
+      "pixel": [
+        1026,
+        643
+      ],
+      "trees": 53,
+      "grass": true,
+      "core": 0,
+      "render": {
+        "frame": 44,
+        "calls": 700,
+        "triangles": 873515,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "route-243-f-day.jpg",
+      "bytes": 402608
+    },
+    {
+      "input": "lang",
+      "where": "霁虹桥西廊",
+      "mode": "walk",
+      "follow": true,
+      "sky": "afternoon",
+      "season": "summer",
+      "origin": [
+        -1025.88,
+        1772.9
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [
+        "yuhu-jihong/near",
+        "field-opposite/far",
+        "field-gate/far"
+      ],
+      "lightCount": 0,
+      "pixel": [
+        1026,
+        643
+      ],
+      "trees": 32,
+      "grass": true,
+      "core": 0,
+      "render": {
+        "frame": 50,
+        "calls": 591,
+        "triangles": 882239,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "lang-f-afternoon.jpg",
+      "bytes": 343017
+    },
+    {
+      "input": "baybridge",
+      "where": "霁虹桥",
+      "mode": "walk",
+      "follow": true,
+      "sky": "afternoon",
+      "season": "summer",
+      "origin": [
+        -1009.23,
+        1746.8
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [
+        "yuhu-jihong/near",
+        "field-opposite/far",
+        "field-gate/far"
+      ],
+      "lightCount": 0,
+      "pixel": [
+        1026,
+        643
+      ],
+      "trees": 48,
+      "grass": true,
+      "core": 0,
+      "render": {
+        "frame": 60,
+        "calls": 499,
+        "triangles": 763289,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "baybridge-f-afternoon.jpg",
+      "bytes": 242805
+    },
+    {
+      "input": "yuhu",
+      "where": "浴鹄湾",
+      "mode": "walk",
+      "follow": false,
+      "sky": "afternoon",
+      "season": "summer",
+      "origin": [
+        -998.68,
+        1860.24
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [
+        "yuhu-jihong/near",
+        "field-opposite/far",
+        "field-gate/far"
+      ],
+      "lightCount": 0,
+      "pixel": [
+        1026,
+        643
+      ],
+      "trees": 51,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 70,
+        "calls": 1635,
+        "triangles": 1425158,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "yuhu--afternoon.jpg",
+      "bytes": 200761
+    },
+    {
+      "input": "chang",
+      "where": "长桥公园",
+      "mode": "walk",
+      "follow": false,
+      "sky": "sunset",
+      "season": "summer",
+      "origin": [
+        792.35,
+        1020.83
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        1026,
+        643
+      ],
+      "trees": 71,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 80,
+        "calls": 1218,
+        "triangles": 1098307,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "chang--sunset.jpg",
+      "bytes": 267003
+    },
+    {
+      "input": "su",
+      "where": "苏堤春晓",
+      "mode": "walk",
+      "follow": false,
+      "sky": "afternoon",
+      "season": "summer",
+      "origin": [
+        -824.95,
+        -125.8
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [
+        "su-stele/near",
+        "su-yadi/near",
+        "field-dawn/near"
+      ],
+      "lightCount": 0,
+      "pixel": [
+        1026,
+        643
+      ],
+      "trees": 95,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 96,
+        "calls": 1472,
+        "triangles": 1243123,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "su--afternoon.jpg",
+      "bytes": 388765
+    },
+    {
+      "input": "lotus",
+      "where": "曲院风荷",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -1441.44,
+        -743.3
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        1026,
+        643
+      ],
+      "trees": 56,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 102,
+        "calls": 1188,
+        "triangles": 1033293,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "lotus.jpg",
+      "bytes": 421727
+    },
+    {
+      "input": "lei",
+      "where": "雷峰夕照",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        336,
+        1277.2
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        1026,
+        643
+      ],
+      "trees": 46,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 112,
+        "calls": 988,
+        "triangles": 844547,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "lei.jpg",
+      "bytes": 315435
+    },
+    {
+      "input": "duan",
+      "where": "断桥残雪",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "winter",
+      "origin": [
+        516.42,
+        -1805.58
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        1026,
+        643
+      ],
+      "trees": 34,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 122,
+        "calls": 1254,
+        "triangles": 925243,
+        "points": 19400,
+        "lines": 0
+      },
+      "file": "duan--day-winter.jpg",
+      "bytes": 211963
+    },
+    {
+      "input": "moon",
+      "where": "三潭印月",
+      "mode": "boat",
+      "follow": false,
+      "sky": "night",
+      "season": "summer",
+      "origin": [
+        -168.31,
+        597.52
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 11,
+      "pixel": [
+        1026,
+        643
+      ],
+      "trees": 19,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 132,
+        "calls": 1036,
+        "triangles": 730357,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "moon--night.jpg",
+      "bytes": 120972
+    },
+    {
+      "input": "ji",
+      "where": "集贤亭",
+      "mode": "walk",
+      "follow": false,
+      "sky": "sunset",
+      "season": "summer",
+      "origin": [
+        1447,
+        -874
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        1026,
+        643
+      ],
+      "trees": 29,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 142,
+        "calls": 1002,
+        "triangles": 620358,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "ji--sunset.jpg",
+      "bytes": 195160
+    },
+    {
+      "input": "all",
+      "where": "西湖全景",
+      "mode": "air",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        1447,
+        -874
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        1026,
+        643
+      ],
+      "trees": 29,
+      "grass": false,
+      "core": null,
+      "render": {
+        "frame": 150,
+        "calls": 90,
+        "triangles": 221361,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "all.jpg",
+      "bytes": 368882
+    }
+  ],
+  "errors": []
+}

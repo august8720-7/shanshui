@@ -1,0 +1,88 @@
+import {start} from './browser.mjs'
+import {mkdirSync} from 'node:fs'
+import assert from 'node:assert/strict'
+const {browser,page}=await start(1280,780)
+const dir=process.env.SHOTS||'../scratch/qa/'
+mkdirSync(dir,{recursive:true})
+const errors=[]
+page.on('pageerror',e=>errors.push(e.message.slice(0,280)))
+const url=process.env.BASE||'http://127.0.0.1:3011/'
+const t=Date.now(),e=fn=>page.evaluate(fn)
+async function state(id){
+ const r=await e(()=>{const {ex,R,time}=window.dev;return {x:ex.p.x,z:ex.p.z,yaw:ex.yaw,fov:ex.fov,view:ex.third,mode:ex.mode,frame:R.frame,quality:R.gl.getPixelRatio(),time}})
+ console.log(id,Date.now()-t,JSON.stringify(r));return r
+}
+const shot=async id=>page.screenshot({path:dir+id+'.png',timeout:80000})
+const delay=ms=>page.waitForTimeout(ms)
+// SwiftShader and a simultaneous Cycles render can take more than 2s per frame.
+// Require actual displacement while the key is held rather than a wall-clock delay.
+const displaced=from=>page.waitForFunction(({x,z})=>{
+ const p=window.dev.ex.p
+ return Math.hypot(p.x-x,p.z-z)>1
+},from,{timeout:70000,polling:150})
+try{
+ await page.goto(url+'?view=su&time=day',{waitUntil:'load',timeout:100000})
+ await page.waitForSelector('body[data-ready="true"]',{timeout:95000})
+ const start=await state('ready')
+ await delay(900)
+ await shot('realsu')
+ await page.keyboard.down('w')
+ await displaced(start)
+ const walking=await state('held')
+ await shot('realwalk')
+ await page.keyboard.up('w')
+ await delay(800)
+ const still=await state('moved')
+ assert(Math.hypot(start.x-still.x,start.z-still.z)>1)
+ await page.mouse.move(955,435)
+ await page.mouse.down()
+ await page.mouse.move(580,430,{steps:5})
+ await page.mouse.up()
+ await page.mouse.wheel(0,-117)
+ await delay(800)
+ const pan=await state('drag')
+ assert(Math.abs(pan.yaw-still.yaw)>1&&pan.fov<still.fov)
+ await page.keyboard.press('v')
+ await page.keyboard.press('2')
+ await delay(700)
+ const cast=await state('launch')
+ assert.equal(cast.mode,'boat')
+ await page.keyboard.press('v');await page.keyboard.down('w');await displaced(cast);await page.keyboard.up('w')
+ const sail=await state('boat')
+ assert.equal(sail.view,true)
+ assert(Math.hypot(sail.x-cast.x,sail.z-cast.z)>1)
+ await delay(1200)
+ await shot('realboat')
+ await page.keyboard.press('3')
+ await delay(800)
+ await shot('realair')
+ assert.equal((await state('air')).mode,'air')
+ await page.keyboard.press('Escape')
+ await page.keyboard.press('r')
+ await page.locator('[data-start=yuhu]').click()
+ await page.waitForFunction(()=>window.dev.ex.route?.d>0,null,{timeout:70000,polling:160})
+ await page.locator('[data-act=pause]').click()
+ const n=await e(()=>window.dev.ex.route.d)
+ assert(n>0)
+ await page.locator('[data-act=speed]').click()
+ await page.locator('#stops button').nth(2).click()
+ await delay(1100)
+ await shot('realbay')
+ const pos=await e(()=>window.dev.ex.route.d)
+ await delay(500)
+ assert.equal(pos,await e(()=>window.dev.ex.route.d))
+ await page.keyboard.press('Escape')
+ await page.keyboard.press('h')
+ await page.locator('[data-quality=eco]').click()
+ await page.locator('#pin-switch').click()
+ await page.keyboard.press('Escape')
+ await page.keyboard.press('u')
+ await delay(600)
+ await page.keyboard.press('u')
+ await page.locator('[data-act=sound]').click();await delay(300)
+ assert(await e(()=>window.dev.sound.enabled))
+ await page.locator('[data-act=sound]').click()
+ assert.equal(await e(()=>window.dev.ui.hide),false)
+ assert.deepEqual(errors,[])
+ console.log('PASS keyboard, wheel, drag, ride, route, HUD and audio')
+}finally{await browser.close()}

@@ -1,0 +1,2642 @@
+{
+  "schema": 1,
+  "root": "WestLake",
+  "attribution": "public/NOTICE.txt",
+  "files": [
+    {
+      "path": "masters/art/asphalt_03_diff_1k.jpg",
+      "pack": "source",
+      "bytes": 788840,
+      "sha256": "95ad02e2631c41cf9fdd6a37596cf75adb4fb8a8b6880567cc78ed1c41dc5681",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_03/asphalt_03_diff_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "1dba74b167b3d8460717776b22ca42c5",
+      "material": "road"
+    },
+    {
+      "path": "masters/art/asphalt_03_nor_gl_1k.jpg",
+      "pack": "source",
+      "bytes": 974676,
+      "sha256": "978de8349ce2e9989325099a6fd1f5ea6b2826528e1264606a5c51296b1e2888",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_03/asphalt_03_nor_gl_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "e24cfa2b2c30c16374424eecbebfc201",
+      "material": "road"
+    },
+    {
+      "path": "masters/art/bark_willow_diff_1k.jpg",
+      "pack": "source",
+      "bytes": 779438,
+      "sha256": "c7de3072c2320934a3d9f5bc6c9cb58819952c0b3bd04f4e71b24cf89dbb6ad6",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_willow/bark_willow_diff_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "792d4f8467fe360092eee335ee60b698",
+      "material": "bark"
+    },
+    {
+      "path": "masters/art/bark_willow_nor_gl_1k.jpg",
+      "pack": "source",
+      "bytes": 1438304,
+      "sha256": "9d5a771315a85c2d890526af9826843e7967ed3330da49bef7e86c3e5a6c0b6a",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_willow/bark_willow_nor_gl_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "91ffa6e3a1ba8cccb714908ef50122d5",
+      "material": "bark"
+    },
+    {
+      "path": "masters/art/chinese_hackberry_bark_diff_1k.jpg",
+      "pack": "source",
+      "bytes": 1466689,
+      "sha256": "dea0ece8e153a614331f51291eefdee71b8f5948395eecb40ffcd9aa67016913",
+      "sizePx": [
+        1024,
+        2048
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/chinese_hackberry_bark/chinese_hackberry_bark_diff_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "3751924f9dae48280cfa3dc93daac5d5",
+      "material": "candidate"
+    },
+    {
+      "path": "masters/art/cobblestone_floor_06_diff_1k.jpg",
+      "pack": "source",
+      "bytes": 878595,
+      "sha256": "8d9b2f0c41ac5e03c80a155ebe363f6f2f1adc954de06be475b0dec4210a1e57",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_06/cobblestone_floor_06_diff_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "3a38cdd2140d53bd1fe59d9145e729f1",
+      "material": "candidate"
+    },
+    {
+      "path": "masters/art/concrete_tiles_02_diff_1k.jpg",
+      "pack": "source",
+      "bytes": 599451,
+      "sha256": "2b0af74cd45e3e0e31ad309499929b8957eab624994e820ac39ed4c0d1022b39",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tiles_02/concrete_tiles_02_diff_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "14703e48d201d2c252fc3f43d44f6d14",
+      "material": "slab"
+    },
+    {
+      "path": "masters/art/concrete_tiles_02_nor_gl_1k.jpg",
+      "pack": "source",
+      "bytes": 649927,
+      "sha256": "4efe50cb11d1443991741d9fa7707332ff2cedb9e77a3726b064068f14b696a4",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tiles_02/concrete_tiles_02_nor_gl_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "d83ac62ea1865dc310b4527e3143a2e6",
+      "material": "slab"
+    },
+    {
+      "path": "masters/art/grass_path_2_diff_1k.jpg",
+      "pack": "source",
+      "bytes": 716010,
+      "sha256": "7f30b163739435c11f500f3818c7bb4922bab5f2734cc9ba6dd36817f0c9a8ab",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_path_2/grass_path_2_diff_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "48cebe95af233211c9469a9bfe2f42f2",
+      "material": "candidate"
+    },
+    {
+      "path": "masters/art/grey_roof_tiles_02_diff_1k.jpg",
+      "pack": "source",
+      "bytes": 402212,
+      "sha256": "3f001b2f07b5b1f4f8475187ed8fde2699319b15dfcf72ea4741570679560fe7",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_tiles_02/grey_roof_tiles_02_diff_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "1c0ba5a73f832ae3e47921f083a38163",
+      "material": "tile"
+    },
+    {
+      "path": "masters/art/grey_roof_tiles_02_nor_gl_1k.jpg",
+      "pack": "source",
+      "bytes": 570336,
+      "sha256": "94a3f9eebe085b0df60efb34dff132caf85bc77b66c8d50c44404cdcbc5c67e7",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_tiles_02/grey_roof_tiles_02_nor_gl_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "7aaab6831321d2afad5b1d86fbf6420f",
+      "material": "tile"
+    },
+    {
+      "path": "masters/art/grey_stone_path_diff_1k.jpg",
+      "pack": "source",
+      "bytes": 839527,
+      "sha256": "9b98572f768a5ca2a050f060807c737e640da303eb1700383bf4d549def2835c",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_stone_path/grey_stone_path_diff_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "587730d9d8cee8d49819cee606cfeff0",
+      "material": "cobble"
+    },
+    {
+      "path": "masters/art/grey_stone_path_nor_gl_1k.jpg",
+      "pack": "source",
+      "bytes": 914614,
+      "sha256": "a48a14b446ab1e9968e4a21b5a5e48b3de634680f988c9af26d1759a500e2d1c",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_stone_path/grey_stone_path_nor_gl_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "8a25acc911e56867569b5f473857e187",
+      "material": "cobble"
+    },
+    {
+      "path": "masters/art/industrial_sunset_02_puresky_2k.hdr",
+      "pack": "source",
+      "bytes": 4132592,
+      "sha256": "439d7e99b34bd3727896d9a06247d4bd80d8276f208f4fdefce919ce74b602c3",
+      "sizePx": [
+        2048,
+        1024
+      ],
+      "colorSpace": "scene linear",
+      "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/industrial_sunset_02_puresky_2k.hdr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "b54af864f1868a59cdc391744532776c",
+      "material": "sky"
+    },
+    {
+      "path": "masters/art/kloofendal_38d_partly_cloudy_puresky_2k.hdr",
+      "pack": "source",
+      "bytes": 5294817,
+      "sha256": "a24bde75b46707fb51770626fad7dbd6986eb80754e4b05bc76739d4f3122cd7",
+      "sizePx": [
+        2048,
+        1024
+      ],
+      "colorSpace": "scene linear",
+      "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kloofendal_38d_partly_cloudy_puresky_2k.hdr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "38ee83ed18b97311af058e41056999ea",
+      "material": "sky"
+    },
+    {
+      "path": "masters/art/leafy_grass_diff_1k.jpg",
+      "pack": "source",
+      "bytes": 1195394,
+      "sha256": "cfa40bc9d9417d1852db8753a8d5917f110c40101179f63543c382e39bc05e4a",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_diff_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "0dbc071e91d6905edfcfbe8eb785a1ab",
+      "material": "grass"
+    },
+    {
+      "path": "masters/art/leafy_grass_nor_gl_1k.jpg",
+      "pack": "source",
+      "bytes": 1466049,
+      "sha256": "832328216adc0a7e1f70a31d5ee48c9ab7f2152d83816122736cf42ac4b2ebd6",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_nor_gl_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "8279e096e204ea326d57a318869f99df",
+      "material": "grass"
+    },
+    {
+      "path": "masters/art/qwantani_late_afternoon_puresky_2k.hdr",
+      "pack": "source",
+      "bytes": 4429634,
+      "sha256": "d1c4d610811b7b94328d67fa48fc107078af21318197e5b937310c825d72074d",
+      "sizePx": [
+        2048,
+        1024
+      ],
+      "colorSpace": "scene linear",
+      "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/qwantani_late_afternoon_puresky_2k.hdr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "29e6be57b9ce3ead992131fdd2eff285",
+      "material": "sky"
+    },
+    {
+      "path": "masters/art/qwantani_moonrise_puresky_2k.hdr",
+      "pack": "source",
+      "bytes": 4916599,
+      "sha256": "810443e6c76c60505e389ce52f29096d6d574251e29c1ae95de1b1972f2998d8",
+      "sizePx": [
+        2048,
+        1024
+      ],
+      "colorSpace": "scene linear",
+      "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/qwantani_moonrise_puresky_2k.hdr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "e3e8fc9c9ef82b6eb37279f494b13900",
+      "material": "sky"
+    },
+    {
+      "path": "masters/art/rectangular_paving_diff_1k.jpg",
+      "pack": "source",
+      "bytes": 649580,
+      "sha256": "23f3da5644a95fbcc1916165c8b03ac74d0836ce4b6f5bf2a28b0266dcdf84c5",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rectangular_paving/rectangular_paving_diff_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "bed8a330f7a03e21be9c719a25bb6a89",
+      "material": "candidate"
+    },
+    {
+      "path": "masters/art/rock_moss_set_01_diff_1k.jpg",
+      "pack": "source",
+      "bytes": 168099,
+      "sha256": "40cea65d8aa4ee73a93b04af19963834d061eee9779c3fc2c1cba76eef812ccc",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_moss_set_01/rock_moss_set_01_diff_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "b8742301e6b4bc5683d2de712e83f772",
+      "material": "candidate"
+    },
+    {
+      "path": "masters/art/rock_pitted_mossy_diff_1k.jpg",
+      "pack": "source",
+      "bytes": 1087680,
+      "sha256": "afc60b7dee7c161c12a9fb3fffee2c118f1fe47aa1f1e21e4670180bbf29de3c",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_pitted_mossy/rock_pitted_mossy_diff_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "03b18a8408cda2cd99c08da2b567c6ce",
+      "material": "rock"
+    },
+    {
+      "path": "masters/art/rock_pitted_mossy_nor_gl_1k.jpg",
+      "pack": "source",
+      "bytes": 1137508,
+      "sha256": "070501836252ec7a7c2193531095fe4d442b649b9374361500183c3ed832f2fb",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_pitted_mossy/rock_pitted_mossy_nor_gl_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "b59f8349d301c3c3e886acfba561352b",
+      "material": "rock"
+    },
+    {
+      "path": "masters/art/rock_wall_08_diff_1k.jpg",
+      "pack": "source",
+      "bytes": 768570,
+      "sha256": "9cd907e8d8ce9317bc51a840a9e87b547fdf768aa61f5288aaee0f6fbcaac2ac",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_wall_08/rock_wall_08_diff_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "d75a5bea1a06474902c3af8cbfd5960b",
+      "material": "wall"
+    },
+    {
+      "path": "masters/art/rock_wall_08_nor_gl_1k.jpg",
+      "pack": "source",
+      "bytes": 1236281,
+      "sha256": "862f7ed95069bc629d63d0dc18c6c2ad7a96c7c9534b7629e9e90e3896793168",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_wall_08/rock_wall_08_nor_gl_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "9c969040b794c63238577cf770001d8d",
+      "material": "wall"
+    },
+    {
+      "path": "masters/art/rough_wood_diff_1k.jpg",
+      "pack": "source",
+      "bytes": 567074,
+      "sha256": "abc46d8e3163d911220f4ec3a4043b68d2b0c6d750513f80871211acfefb2a98",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_diff_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "92d4b3dd46bab95248f5a7680b7882e7",
+      "material": "beam"
+    },
+    {
+      "path": "masters/art/rough_wood_nor_gl_1k.jpg",
+      "pack": "source",
+      "bytes": 790334,
+      "sha256": "3d1c6f098b66d93e52071b41834dd14a424d8cd2f7c4130c62dc062acfa65011",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_nor_gl_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "1c9829c9023f74c74eaeba28e56e5144",
+      "material": "beam"
+    },
+    {
+      "path": "masters/art/stone_pavers_diff_1k.jpg",
+      "pack": "source",
+      "bytes": 772390,
+      "sha256": "1e13349b9b6f956ba6ec8bf5443addde1ad31813879bf646918e7943684bba25",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_pavers/stone_pavers_diff_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "f4105e343506abd2fbeca014fe62c22a",
+      "material": "stone"
+    },
+    {
+      "path": "masters/art/stone_pavers_nor_gl_1k.jpg",
+      "pack": "source",
+      "bytes": 910668,
+      "sha256": "b06868bf171c9ffdaee50d08ee65ce8b36cb660ea772d711095a47890ee81deb",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_pavers/stone_pavers_nor_gl_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "bcc54ee7f372d58789b28fbc56c0f417",
+      "material": "stone"
+    },
+    {
+      "path": "masters/art/stone_wall_03_diff_1k.jpg",
+      "pack": "source",
+      "bytes": 1134947,
+      "sha256": "ec9c3f4674a01d135e9d0c4a0cc844d6c03c52984a8dd20e2629201fb3c5b4c6",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_wall_03/stone_wall_03_diff_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "893c6460b40af126daaa206bc48a6034",
+      "material": "candidate"
+    },
+    {
+      "path": "masters/art/wood_floor_deck_diff_1k.jpg",
+      "pack": "source",
+      "bytes": 925789,
+      "sha256": "1f2c623e87b0ee905f6f4ec8664dd19b4b135207c96e86198ff2919770b47166",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor_deck/wood_floor_deck_diff_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "186a695239216a4b9dc970a87d6dbb15",
+      "material": "wood"
+    },
+    {
+      "path": "masters/art/wood_floor_deck_nor_gl_1k.jpg",
+      "pack": "source",
+      "bytes": 665094,
+      "sha256": "2fa427b9196099c0ff72d1a1ab472e2a79ca2a76906a5c46d134f8a86e086d23",
+      "sizePx": [
+        1024,
+        1024
+      ],
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor_deck/wood_floor_deck_nor_gl_1k.jpg",
+      "license": "CC0-1.0",
+      "upstreamMD5": "dddabd549ede92e370d5268b0d895179",
+      "material": "wood"
+    },
+    {
+      "path": "masters/audio/chapters.ffmeta",
+      "pack": "source",
+      "bytes": 1084,
+      "sha256": "75f5519456dc0baba0c2310c6e39298a1ddec073883f8255190b024fb177f5d7",
+      "source": "scripts/film.mjs + scripts/score.py + scripts/finish.mjs",
+      "type": "project score or timing"
+    },
+    {
+      "path": "masters/audio/score.wav",
+      "pack": "source",
+      "bytes": 9024044,
+      "sha256": "30e3d6bb7902d3012024483aec86f780437c1a50b3d8773ef1dc7eeae151c7d6",
+      "source": "scripts/film.mjs + scripts/score.py + scripts/finish.mjs",
+      "type": "project score or timing"
+    },
+    {
+      "path": "masters/audio/timeline.json",
+      "pack": "source",
+      "bytes": 535,
+      "sha256": "a00a1c13bc4d0b7356093ebb52f3925c73c5b55562559e55abd37c3d5c62745b",
+      "source": "scripts/film.mjs + scripts/score.py + scripts/finish.mjs",
+      "type": "project score or timing"
+    },
+    {
+      "path": "masters/catalog/asphalt_03.json",
+      "pack": "source",
+      "bytes": 25208,
+      "sha256": "2b08a74ea3b786946dffc421dba2efe873d14218e573aa15e5fb81ddfe12d253",
+      "source": "https://api.polyhaven.com/files/asphalt_03",
+      "license": "Poly Haven API metadata"
+    },
+    {
+      "path": "masters/catalog/bark_willow.json",
+      "pack": "source",
+      "bytes": 25561,
+      "sha256": "75eeb2bf93ba1d84ac7cf2141f08645ee5c7cd3e191797a7d2906d1a3b078e22",
+      "source": "https://api.polyhaven.com/files/bark_willow",
+      "license": "Poly Haven API metadata"
+    },
+    {
+      "path": "masters/catalog/chinese_hackberry_bark.json",
+      "pack": "source",
+      "bytes": 29258,
+      "sha256": "0e663f6bf2f1c239e13a9757652ab19fa1f5194cf198878fe9afbab5ebe9d7d6",
+      "source": "https://api.polyhaven.com/files/chinese_hackberry_bark",
+      "license": "Poly Haven API metadata"
+    },
+    {
+      "path": "masters/catalog/cobblestone_floor_06.json",
+      "pack": "source",
+      "bytes": 35816,
+      "sha256": "535abff88dbf059480c604a018654b73fb2df29a42a3c30d315df24475913208",
+      "source": "https://api.polyhaven.com/files/cobblestone_floor_06",
+      "license": "Poly Haven API metadata"
+    },
+    {
+      "path": "masters/catalog/concrete_tiles_02.json",
+      "pack": "source",
+      "bytes": 27529,
+      "sha256": "13f0e46df02365a8246db115fa6818a27111fe204107981f5dc47f9500b31b00",
+      "source": "https://api.polyhaven.com/files/concrete_tiles_02",
+      "license": "Poly Haven API metadata"
+    },
+    {
+      "path": "masters/catalog/grass_path_2.json",
+      "pack": "source",
+      "bytes": 29923,
+      "sha256": "c22b0141fc3091ba382786e895c364b510b6cc6c98ab0ea50c3fb23a573a6a9c",
+      "source": "https://api.polyhaven.com/files/grass_path_2",
+      "license": "Poly Haven API metadata"
+    },
+    {
+      "path": "masters/catalog/grey_roof_tiles_02.json",
+      "pack": "source",
+      "bytes": 30123,
+      "sha256": "fc230c92b6eaae532e290dba4c146e1cc296a19c4ce6263422966a514c900659",
+      "source": "https://api.polyhaven.com/files/grey_roof_tiles_02",
+      "license": "Poly Haven API metadata"
+    },
+    {
+      "path": "masters/catalog/grey_stone_path.json",
+      "pack": "source",
+      "bytes": 33725,
+      "sha256": "169aada1c3289c8d57f041665cc4f53cc6179cc0432db9906e6754b205ab9ade",
+      "source": "https://api.polyhaven.com/files/grey_stone_path",
+      "license": "Poly Haven API metadata"
+    },
+    {
+      "path": "masters/catalog/industrial_sunset_02_puresky.json",
+      "pack": "source",
+      "bytes": 1859,
+      "sha256": "c412867bbd5893502daff6ea45352aed49066d9dd2d453e026fa99d6ad8eb83d",
+      "source": "https://api.polyhaven.com/files/industrial_sunset_02_puresky",
+      "license": "Poly Haven API metadata"
+    },
+    {
+      "path": "masters/catalog/kloofendal_38d_partly_cloudy_puresky.json",
+      "pack": "source",
+      "bytes": 2308,
+      "sha256": "cd19bab1f155f704f23a2f41ec6cf328d2874f6feed43c0948572c255226a861",
+      "source": "https://api.polyhaven.com/files/kloofendal_38d_partly_cloudy_puresky",
+      "license": "Poly Haven API metadata"
+    },
+    {
+      "path": "masters/catalog/leafy_grass.json",
+      "pack": "source",
+      "bytes": 29115,
+      "sha256": "705daf71157e399391d094d14cd9e932d5c337bb2c3044bb91823145162afc83",
+      "source": "https://api.polyhaven.com/files/leafy_grass",
+      "license": "Poly Haven API metadata"
+    },
+    {
+      "path": "masters/catalog/qwantani_late_afternoon_puresky.json",
+      "pack": "source",
+      "bytes": 2243,
+      "sha256": "3e349dbdec48602f4fb6c239f54a52c36a322d2faf1d2ede57e7eb278ad8da7e",
+      "source": "https://api.polyhaven.com/files/qwantani_late_afternoon_puresky",
+      "license": "Poly Haven API metadata"
+    },
+    {
+      "path": "masters/catalog/qwantani_moonrise_puresky.json",
+      "pack": "source",
+      "bytes": 2165,
+      "sha256": "39b6e586029ec2b95eb7a4d3b7454831e97c4c06296786b37689b184feab0dd9",
+      "source": "https://api.polyhaven.com/files/qwantani_moonrise_puresky",
+      "license": "Poly Haven API metadata"
+    },
+    {
+      "path": "masters/catalog/rectangular_paving.json",
+      "pack": "source",
+      "bytes": 27885,
+      "sha256": "2b38ef4140b301fa2b606f2f448ddfdad410a0f99653ee3286eec2b13dfdb62a",
+      "source": "https://api.polyhaven.com/files/rectangular_paving",
+      "license": "Poly Haven API metadata"
+    },
+    {
+      "path": "masters/catalog/rock_moss_set_01.json",
+      "pack": "source",
+      "bytes": 26375,
+      "sha256": "07302bec237ba887a93ae977bdfd33d464553cbba75ef8393512cc3766d39506",
+      "source": "https://api.polyhaven.com/files/rock_moss_set_01",
+      "license": "Poly Haven API metadata"
+    },
+    {
+      "path": "masters/catalog/rock_pitted_mossy.json",
+      "pack": "source",
+      "bytes": 27561,
+      "sha256": "aefaaf3e249ca2e7a0a61ee5a81c6a5dbc200e74415ebaf3b994e7213f880917",
+      "source": "https://api.polyhaven.com/files/rock_pitted_mossy",
+      "license": "Poly Haven API metadata"
+    },
+    {
+      "path": "masters/catalog/rock_wall_08.json",
+      "pack": "source",
+      "bytes": 32459,
+      "sha256": "a4ecf0e20754bc4f051f73ffa66bfca433fe37a33fbacdcf228ca16d5a709277",
+      "source": "https://api.polyhaven.com/files/rock_wall_08",
+      "license": "Poly Haven API metadata"
+    },
+    {
+      "path": "masters/catalog/rough_wood.json",
+      "pack": "source",
+      "bytes": 29159,
+      "sha256": "33d4cd8061a14864c35efbc73a5bc1d165130e6f1ff928b098f9bb1c877c07a2",
+      "source": "https://api.polyhaven.com/files/rough_wood",
+      "license": "Poly Haven API metadata"
+    },
+    {
+      "path": "masters/catalog/stone_pavers.json",
+      "pack": "source",
+      "bytes": 32442,
+      "sha256": "22b777e8c5394ef3301707ba5ad47d345dabeca16de155ca9885fa8f0590c2a9",
+      "source": "https://api.polyhaven.com/files/stone_pavers",
+      "license": "Poly Haven API metadata"
+    },
+    {
+      "path": "masters/catalog/stone_wall_03.json",
+      "pack": "source",
+      "bytes": 26210,
+      "sha256": "d0251d0c11251eb55730392b1a63206aca752f9dc15e917b2f77a5e060b2b0fd",
+      "source": "https://api.polyhaven.com/files/stone_wall_03",
+      "license": "Poly Haven API metadata"
+    },
+    {
+      "path": "masters/catalog/wood_floor_deck.json",
+      "pack": "source",
+      "bytes": 26881,
+      "sha256": "03955c7f079afcbb384c7a0494381f68090373eeae844bd8767f6b943ed24ae4",
+      "source": "https://api.polyhaven.com/files/wood_floor_deck",
+      "license": "Poly Haven API metadata"
+    },
+    {
+      "path": "masters/font/MaShanZheng-Regular.ttf",
+      "pack": "source",
+      "bytes": 5857936,
+      "sha256": "6d2546bb189c732a8ca29af9e22457b152387d158aa459e4ac2ce1e51788b7fb",
+      "license": "OFL-1.1",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/mashanzheng/MaShanZheng-Regular.ttf"
+    },
+    {
+      "path": "masters/font/OFL.txt",
+      "pack": "source",
+      "bytes": 4397,
+      "sha256": "d7bdb1cee215b689e23c2f95672a6084c790542170648267a55114103d756a08",
+      "license": "OFL-1.1",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/mashanzheng/OFL.txt"
+    },
+    {
+      "path": "masters/font/brush-early-subset.ttf",
+      "pack": "source",
+      "bytes": 8248,
+      "sha256": "e136c7db7a22838332480a3884751d5a1e9ce870861184827cfef95e773787fa",
+      "license": "OFL-1.1",
+      "source": "masters/font/MaShanZheng-Regular.ttf",
+      "type": "fontTools subset"
+    },
+    {
+      "path": "masters/font/brush-runtime.ttf",
+      "pack": "source",
+      "bytes": 8248,
+      "sha256": "ef39076eb7842bb2af9fd6a9b6fa8193c98b06929ae42ae10fe3162e81188034",
+      "license": "OFL-1.1",
+      "source": "masters/font/MaShanZheng-Regular.ttf",
+      "type": "fontTools subset"
+    },
+    {
+      "path": "masters/geo/dem.tif",
+      "pack": "source",
+      "bytes": 47859448,
+      "sha256": "929b54f8bb3a51910e4a6b4ac9f052a607245fd0e43a0846b5501663d18af010",
+      "sizePx": [
+        3600,
+        3600
+      ],
+      "crs": "EPSG:4326",
+      "transform": [
+        0.0002777777777777778,
+        0.0,
+        119.99986111111112,
+        0.0,
+        -0.0002777777777777778,
+        31.000138888888888
+      ],
+      "bands": 1,
+      "dataType": [
+        "float32"
+      ],
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N30_00_E120_00_DEM/Copernicus_DSM_COG_10_N30_00_E120_00_DEM.tif",
+      "license": "Copernicus DEM GLO-30"
+    },
+    {
+      "path": "masters/geo/zhejiang.osm.pbf",
+      "pack": "source",
+      "bytes": 92043400,
+      "sha256": "7b6e6957fa61beecff3f473d7c237590dd4b4d15643859ae23fe96dbb98a4f83",
+      "source": "https://download.geofabrik.de/asia/china/zhejiang-latest.osm.pbf",
+      "asOfUTC": "2026-12-11T21:21:20Z",
+      "mutableURL": true,
+      "license": "ODbL-1.0"
+    },
+    {
+      "path": "masters/sentinel/S2A_51RTP_20261130_0_L2A.stac.json",
+      "pack": "source",
+      "bytes": 33652,
+      "sha256": "af1a52ef645fefdbdeb00871d7e772f2a59dcd462608dc6180f69f039ce0a235",
+      "acquisitionUTC": "2026-11-30T02:49:27.376000Z",
+      "license": "Copernicus Sentinel",
+      "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_51RTP_20261130_0_L2A",
+      "type": "STAC Item (JSON)"
+    },
+    {
+      "path": "masters/sentinel/S2A_51RTP_20261130_0_L2A.tif",
+      "pack": "source",
+      "bytes": 13741616,
+      "sha256": "77162de96bd4e7f35f4998b1405a226f40e778ca99786371485472aabe9377e7",
+      "sizePx": [
+        2300,
+        2300
+      ],
+      "crs": "EPSG:32651",
+      "transform": [
+        10.0,
+        0.0,
+        213980.0,
+        0.0,
+        -10.0,
+        3359020.0
+      ],
+      "bands": 3,
+      "dataType": [
+        "uint8",
+        "uint8",
+        "uint8"
+      ],
+      "acquisitionUTC": "2026-11-30T02:49:27.376000Z",
+      "license": "Copernicus Sentinel",
+      "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/51/R/TP/2026/11/S2A_51RTP_20261130_0_L2A/TCI.tif",
+      "type": "lossless pixel window",
+      "windowColRowWH": [
+        1400,
+        4100,
+        2300,
+        2300
+      ]
+    },
+    {
+      "path": "masters/sentinel/S2A_51RTP_20261130_0_L2A_TCI.tif",
+      "pack": "source",
+      "bytes": 352372951,
+      "sha256": "d26fac29e0371d1fbc27c9cb2aba337dd3cd8c261ed9961f8c19c65fe235bbfa",
+      "sizePx": [
+        10980,
+        10980
+      ],
+      "crs": "EPSG:32651",
+      "transform": [
+        10.0,
+        0.0,
+        199980.0,
+        0.0,
+        -10.0,
+        3400020.0
+      ],
+      "bands": 3,
+      "dataType": [
+        "uint8",
+        "uint8",
+        "uint8"
+      ],
+      "acquisitionUTC": "2026-11-30T02:49:27.376000Z",
+      "license": "Copernicus Sentinel",
+      "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/51/R/TP/2026/11/S2A_51RTP_20261130_0_L2A/TCI.tif",
+      "type": "True Color Image"
+    },
+    {
+      "path": "masters/sentinel/S2C_51RTP_20260731_0_L2A.stac.json",
+      "pack": "source",
+      "bytes": 33603,
+      "sha256": "55fba7fbc78d5a2225655cd311a2e02be1d58e1498b614482bf6a548bf212544",
+      "acquisitionUTC": "2026-07-31T02:49:24.356000Z",
+      "license": "Copernicus Sentinel",
+      "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_51RTP_20260731_0_L2A",
+      "type": "STAC Item (JSON)"
+    },
+    {
+      "path": "masters/sentinel/S2C_51RTP_20260731_0_L2A.tif",
+      "pack": "source",
+      "bytes": 14544677,
+      "sha256": "810d36a352d64fa1279943db5da0e59fa55587deb000796df3b4f99518c2633a",
+      "sizePx": [
+        2300,
+        2300
+      ],
+      "crs": "EPSG:32651",
+      "transform": [
+        10.0,
+        0.0,
+        213980.0,
+        0.0,
+        -10.0,
+        3359020.0
+      ],
+      "bands": 3,
+      "dataType": [
+        "uint8",
+        "uint8",
+        "uint8"
+      ],
+      "acquisitionUTC": "2026-07-31T02:49:24.356000Z",
+      "license": "Copernicus Sentinel",
+      "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/51/R/TP/2026/7/S2C_51RTP_20260731_0_L2A/TCI.tif",
+      "type": "lossless pixel window",
+      "windowColRowWH": [
+        1400,
+        4100,
+        2300,
+        2300
+      ]
+    },
+    {
+      "path": "masters/studio/asphalt_03_ao_4k.exr",
+      "pack": "studio",
+      "bytes": 21674164,
+      "sha256": "ed2633a3c61a0c398644fd77a858fb75769b20211f0c94344f39789f2fab54bd",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/asphalt_03/asphalt_03_ao_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "3001e4660e4b8b4d35ed5ff6b76bc042",
+      "material": "road"
+    },
+    {
+      "path": "masters/studio/asphalt_03_diff_4k.exr",
+      "pack": "studio",
+      "bytes": 29691685,
+      "sha256": "dc1093ad87bd65ae4182d5e6d8364df28a40259eac3fdadd145fd10b2212af11",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "sRGB",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/asphalt_03/asphalt_03_diff_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "34c0275358a51db8160ea2b227fbfa61",
+      "material": "road"
+    },
+    {
+      "path": "masters/studio/asphalt_03_disp_4k.exr",
+      "pack": "studio",
+      "bytes": 12259207,
+      "sha256": "1086e3c6e832a6977510c98d40c9f2809f36e9ff645ccec18150345c3cd9ab3e",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/asphalt_03/asphalt_03_disp_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "a9bf732d44d5c607044f162a92404fa0",
+      "material": "road"
+    },
+    {
+      "path": "masters/studio/asphalt_03_nor_gl_4k.exr",
+      "pack": "studio",
+      "bytes": 33142209,
+      "sha256": "c61a5f1a073d8717bb02e422f6cb5dd684a913163cea515eb284af3a7cb4fb7c",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/asphalt_03/asphalt_03_nor_gl_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "99ffa91655d7388e090ca8c401036b57",
+      "material": "road"
+    },
+    {
+      "path": "masters/studio/asphalt_03_rough_4k.exr",
+      "pack": "studio",
+      "bytes": 12345758,
+      "sha256": "9e578d2b489a134a085f174d97ce8da89a1420fb3e330fbb927d2103982c3c80",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/asphalt_03/asphalt_03_rough_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "805425c775943b136ded3bfcb65f8fb9",
+      "material": "road"
+    },
+    {
+      "path": "masters/studio/bark_willow_ao_4k.exr",
+      "pack": "studio",
+      "bytes": 20456400,
+      "sha256": "cb5e398f37c034500ece0e4ab44a3b85dfec737c25ca60e2223c258e8c873a64",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/bark_willow/bark_willow_ao_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "4ef278cf924f3a673e79985958dc88bf",
+      "material": "bark"
+    },
+    {
+      "path": "masters/studio/bark_willow_diff_4k.exr",
+      "pack": "studio",
+      "bytes": 22501053,
+      "sha256": "cc1f59955e60749881c2874f0a596fbf70e506b2522470b5be6211352a98892e",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "sRGB",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/bark_willow/bark_willow_diff_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "ec9e82b5f518cd55621cf33fcb9ffdbb",
+      "material": "bark"
+    },
+    {
+      "path": "masters/studio/bark_willow_disp_4k.exr",
+      "pack": "studio",
+      "bytes": 12084289,
+      "sha256": "13520247cd538b34b403429ac528791443413127bfd89acc4e2df0e5ccad94cc",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/bark_willow/bark_willow_disp_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "4cc9958375ad05e0b16570b6e093eccd",
+      "material": "bark"
+    },
+    {
+      "path": "masters/studio/bark_willow_nor_gl_4k.exr",
+      "pack": "studio",
+      "bytes": 39852887,
+      "sha256": "ab29b9b90b056cf27621cd5c47580552e72e5f4612eac6038357acf4bf70cace",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/bark_willow/bark_willow_nor_gl_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "c529e576e54695cc8e3c8e0da78ce795",
+      "material": "bark"
+    },
+    {
+      "path": "masters/studio/bark_willow_rough_4k.exr",
+      "pack": "studio",
+      "bytes": 6147722,
+      "sha256": "01bd95f4cce2e194ad45d3be32dbeb939ff78820591263789066f2f83f9f17a3",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/bark_willow/bark_willow_rough_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "b927aa162ae0109d977d3ff150726ae2",
+      "material": "bark"
+    },
+    {
+      "path": "masters/studio/concrete_tiles_02_ao_4k.exr",
+      "pack": "studio",
+      "bytes": 8444480,
+      "sha256": "565d58e6e06fdf02934fb7d7e30882772aac9b1ec2bc79e02f087c47ff21534c",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/concrete_tiles_02/concrete_tiles_02_ao_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "216a340e316737be33efda8d53aa4731",
+      "material": "slab"
+    },
+    {
+      "path": "masters/studio/concrete_tiles_02_diff_4k.exr",
+      "pack": "studio",
+      "bytes": 17938238,
+      "sha256": "8be1567936f86b3900860c5b747c64da75faa4aa08f43fe5c0856a084ace0291",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "sRGB",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/concrete_tiles_02/concrete_tiles_02_diff_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "ebf1dc6f220378d06db8e6ed782b3d25",
+      "material": "slab"
+    },
+    {
+      "path": "masters/studio/concrete_tiles_02_disp_4k.exr",
+      "pack": "studio",
+      "bytes": 2948583,
+      "sha256": "ec1e0f19f2383137d55b113b8f574d1e41c841e6f6850dcf5ca200fa4b918bc4",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/concrete_tiles_02/concrete_tiles_02_disp_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "3016217d8363a8e324f48c9a2595e64c",
+      "material": "slab"
+    },
+    {
+      "path": "masters/studio/concrete_tiles_02_nor_gl_4k.exr",
+      "pack": "studio",
+      "bytes": 25753315,
+      "sha256": "9a83e4c050f3ce293fe13d35e50406e54f7478a97c1f7496025802dc8b976546",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/concrete_tiles_02/concrete_tiles_02_nor_gl_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "c3c82e1912e5e9e4b283c66807360dc9",
+      "material": "slab"
+    },
+    {
+      "path": "masters/studio/concrete_tiles_02_rough_4k.exr",
+      "pack": "studio",
+      "bytes": 2341584,
+      "sha256": "ba2d0f7faa3e3c48de498de496379517b36e327fcf107050d0d07dc9c9da778c",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/concrete_tiles_02/concrete_tiles_02_rough_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "4dd5cdeaddea5edea3ca93cda22a1944",
+      "material": "slab"
+    },
+    {
+      "path": "masters/studio/grey_roof_tiles_02_ao_4k.exr",
+      "pack": "studio",
+      "bytes": 10950771,
+      "sha256": "f0ce1aa424a6f22932805a397c565caee5c6b9b59daeecd3f8417f701b4207b4",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/grey_roof_tiles_02/grey_roof_tiles_02_ao_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "a7135ae7220f28692b7020c1106b076c",
+      "material": "tile"
+    },
+    {
+      "path": "masters/studio/grey_roof_tiles_02_diff_4k.exr",
+      "pack": "studio",
+      "bytes": 13638381,
+      "sha256": "63a747d465c1393287f066668606bd450372cadb8152a6837421eae17fa24051",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "sRGB",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/grey_roof_tiles_02/grey_roof_tiles_02_diff_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "0160c83a623b9ca30ad6b7d9d5392547",
+      "material": "tile"
+    },
+    {
+      "path": "masters/studio/grey_roof_tiles_02_disp_4k.exr",
+      "pack": "studio",
+      "bytes": 2315761,
+      "sha256": "f0bac1bd68c11b008dedd67ac4cec3f593e21d05ef1b57d43bbeb63dd9f2703a",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/grey_roof_tiles_02/grey_roof_tiles_02_disp_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "7c4724e945c5e1152a9a6b28ad2de6ae",
+      "material": "tile"
+    },
+    {
+      "path": "masters/studio/grey_roof_tiles_02_nor_gl_4k.exr",
+      "pack": "studio",
+      "bytes": 29968113,
+      "sha256": "2338a60d995a2799094d515b86afe0713145ea4d008b889a9f49e485ee7eb925",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/grey_roof_tiles_02/grey_roof_tiles_02_nor_gl_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "32bdc580874a30014ee6e99a46cd1c5f",
+      "material": "tile"
+    },
+    {
+      "path": "masters/studio/grey_roof_tiles_02_rough_4k.exr",
+      "pack": "studio",
+      "bytes": 9930883,
+      "sha256": "ecd829816eda7cad5f9fac86b90ccee8d7003be900b53e406c38ede7b176b764",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/grey_roof_tiles_02/grey_roof_tiles_02_rough_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "cc5f71d77afd5518ea07d32d03e29393",
+      "material": "tile"
+    },
+    {
+      "path": "masters/studio/grey_stone_path_ao_4k.exr",
+      "pack": "studio",
+      "bytes": 15285638,
+      "sha256": "928c2de1c79aa3a6ac8aac74cc3a89b768400d683599273ffde4c30ae34f1849",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/grey_stone_path/grey_stone_path_ao_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "410a1461e6ba77cbb102bb49b60916d7",
+      "material": "cobble"
+    },
+    {
+      "path": "masters/studio/grey_stone_path_diff_4k.exr",
+      "pack": "studio",
+      "bytes": 23732353,
+      "sha256": "e2a72f9a1f759c173b4334ab347b822857f4af2b4cb136ab8d3e55ad588068b7",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "sRGB",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/grey_stone_path/grey_stone_path_diff_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "9ccabbd5fb4bd3b9a66510ec37e51f47",
+      "material": "cobble"
+    },
+    {
+      "path": "masters/studio/grey_stone_path_disp_4k.exr",
+      "pack": "studio",
+      "bytes": 11770167,
+      "sha256": "47b4311107f212538ea697be6b9c2b60219724c537c4ead1cd98c493833467e7",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/grey_stone_path/grey_stone_path_disp_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "f54e76ac2a4fea8153f20c037f75bd3a",
+      "material": "cobble"
+    },
+    {
+      "path": "masters/studio/grey_stone_path_nor_gl_4k.exr",
+      "pack": "studio",
+      "bytes": 33987296,
+      "sha256": "ab32efac26d4d48c14eb637f363f1f5dcbbcf233919d0087510fac0d31600e4f",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/grey_stone_path/grey_stone_path_nor_gl_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "9b32fae51e097f4657936fa1d8bb26e7",
+      "material": "cobble"
+    },
+    {
+      "path": "masters/studio/grey_stone_path_rough_4k.exr",
+      "pack": "studio",
+      "bytes": 19410419,
+      "sha256": "9541e82e3109536d5e114e78fcc3a35905793ce96cb6a3e1a56da5b1e9999182",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/grey_stone_path/grey_stone_path_rough_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "4892ab2e0f18f20d18e453423fb17a6a",
+      "material": "cobble"
+    },
+    {
+      "path": "masters/studio/industrial_sunset_02_puresky_8k.hdr",
+      "pack": "studio",
+      "bytes": 58269340,
+      "sha256": "589f6151b04a4641e88cf485cf6dca68e2adc35031217f77af17219c543ebfbb",
+      "sizePx": [
+        8192,
+        4096
+      ],
+      "colorSpace": "scene linear",
+      "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/industrial_sunset_02_puresky_8k.hdr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "f652934c68327087b0a699be76ca7bf6",
+      "material": "sky"
+    },
+    {
+      "path": "masters/studio/kloofendal_38d_partly_cloudy_puresky_8k.hdr",
+      "pack": "studio",
+      "bytes": 77213869,
+      "sha256": "ba9b7c130a3637a8d4731ef85641e6a23bb5fb724d941d3c0b701c8c77c728f5",
+      "sizePx": [
+        8192,
+        4096
+      ],
+      "colorSpace": "scene linear",
+      "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/kloofendal_38d_partly_cloudy_puresky_8k.hdr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "0eb99ea80a3006a307f6ed8889e11d5a",
+      "material": "sky"
+    },
+    {
+      "path": "masters/studio/leafy_grass_ao_4k.exr",
+      "pack": "studio",
+      "bytes": 21695743,
+      "sha256": "4aedd6cab95ca6070c692cfaad46a683f3541188802cad700058eb69b90819fc",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/leafy_grass/leafy_grass_ao_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "11c334a2c949531e572b645c1054e4b6",
+      "material": "grass"
+    },
+    {
+      "path": "masters/studio/leafy_grass_diff_4k.exr",
+      "pack": "studio",
+      "bytes": 31698825,
+      "sha256": "0f1187647c0181fbee6e061584113828fd6465d57c1a1b4fc6475cb1d5aba46f",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "sRGB",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/leafy_grass/leafy_grass_diff_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "357826b9c1f5b5ce07fdfb53f40f64a2",
+      "material": "grass"
+    },
+    {
+      "path": "masters/studio/leafy_grass_disp_4k.exr",
+      "pack": "studio",
+      "bytes": 18746968,
+      "sha256": "d2a6271396f9d67339f766113045911d710c2bc695a453e17ada4a2258ad1c9c",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/leafy_grass/leafy_grass_disp_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "a746530809e2c40f921d8e3ae4f44d0a",
+      "material": "grass"
+    },
+    {
+      "path": "masters/studio/leafy_grass_nor_gl_4k.exr",
+      "pack": "studio",
+      "bytes": 43621902,
+      "sha256": "1b312055e7ec20f3cc17379cc4f2de86d110ca8014288ad071bd7ae58f7a7285",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/leafy_grass/leafy_grass_nor_gl_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "2aecc4b6f6361c765896a55c566541fa",
+      "material": "grass"
+    },
+    {
+      "path": "masters/studio/leafy_grass_rough_4k.exr",
+      "pack": "studio",
+      "bytes": 9817112,
+      "sha256": "7021d63c50fb8c9899dbde72464fa6da5ee2eb70ab855ac4464f0ac0e8610e53",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/leafy_grass/leafy_grass_rough_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "2a2c4f7bfdd4dcbd7c40f7bba7b300a3",
+      "material": "grass"
+    },
+    {
+      "path": "masters/studio/qwantani_late_afternoon_puresky_8k.hdr",
+      "pack": "studio",
+      "bytes": 68619677,
+      "sha256": "33c84d2d77b79836ceb3dca0e81eedd29107e189d7a79b6b513bc64eb1fd65dd",
+      "sizePx": [
+        8192,
+        4096
+      ],
+      "colorSpace": "scene linear",
+      "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/qwantani_late_afternoon_puresky_8k.hdr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "3dd7dd0731f52522d5c7fe33ffa302dc",
+      "material": "sky"
+    },
+    {
+      "path": "masters/studio/qwantani_moonrise_puresky_8k.hdr",
+      "pack": "studio",
+      "bytes": 75592100,
+      "sha256": "abcbbc3af5688609c057500406f30185c50d9e09fa23650b8ed6b8c6a9d0008b",
+      "sizePx": [
+        8192,
+        4096
+      ],
+      "colorSpace": "scene linear",
+      "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/qwantani_moonrise_puresky_8k.hdr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "8cc99b041b8e1a804143338799882d9b",
+      "material": "sky"
+    },
+    {
+      "path": "masters/studio/rock_pitted_mossy_ao_4k.exr",
+      "pack": "studio",
+      "bytes": 15972699,
+      "sha256": "a43226bc3cadae13eb2dc8497b4731bac06aa030101b1e6472c9ac606fcda308",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/rock_pitted_mossy/rock_pitted_mossy_ao_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "db6da3ce5655b0f3488fb82b388a7da4",
+      "material": "rock"
+    },
+    {
+      "path": "masters/studio/rock_pitted_mossy_diff_4k.exr",
+      "pack": "studio",
+      "bytes": 25835568,
+      "sha256": "0c0ba7dc4472a75aca6cc783ebfcb4722f4ff05fe60bfd0e57cbc9c46ffdac6a",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "sRGB",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/rock_pitted_mossy/rock_pitted_mossy_diff_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "2d19c60a35bdc41ad892270bb29cf683",
+      "material": "rock"
+    },
+    {
+      "path": "masters/studio/rock_pitted_mossy_disp_4k.exr",
+      "pack": "studio",
+      "bytes": 1904788,
+      "sha256": "c6bab59e8239abc77d2ad05c628d213b3aa6be5121e57c1443a4a7afd904166a",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/rock_pitted_mossy/rock_pitted_mossy_disp_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "5a2ad5cab491044351ad92570f7639d5",
+      "material": "rock"
+    },
+    {
+      "path": "masters/studio/rock_pitted_mossy_nor_gl_4k.exr",
+      "pack": "studio",
+      "bytes": 36629799,
+      "sha256": "a3290689955c3bf3863414b82130edee43c55abfd18d873133e86a8d4f5a512f",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/rock_pitted_mossy/rock_pitted_mossy_nor_gl_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "ff03e12e7901f7fb775b6cd4803ded28",
+      "material": "rock"
+    },
+    {
+      "path": "masters/studio/rock_pitted_mossy_rough_4k.exr",
+      "pack": "studio",
+      "bytes": 10057497,
+      "sha256": "10b205d535d733e5ec5bece0c0f7867acf31edbbf3a1d7df58da97f9781499fd",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/rock_pitted_mossy/rock_pitted_mossy_rough_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "4936603257e4cf619a5692dffc09b45b",
+      "material": "rock"
+    },
+    {
+      "path": "masters/studio/rock_wall_08_ao_4k.exr",
+      "pack": "studio",
+      "bytes": 15718894,
+      "sha256": "b74aeb68dc50874dddcbf775c4ebd3ffb03d5ef4fbeb4a57895fc262411e7b23",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/rock_wall_08/rock_wall_08_ao_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "cfacc43d9557f2e01ac38f65a857a9fe",
+      "material": "wall"
+    },
+    {
+      "path": "masters/studio/rock_wall_08_diff_4k.exr",
+      "pack": "studio",
+      "bytes": 18526421,
+      "sha256": "6631e8852b318b566234538014a88b419c74c8522729eae4473b04524b8017bc",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "sRGB",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/rock_wall_08/rock_wall_08_diff_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "02f7bd25435fd7bb533f0935eac6af92",
+      "material": "wall"
+    },
+    {
+      "path": "masters/studio/rock_wall_08_disp_4k.exr",
+      "pack": "studio",
+      "bytes": 9082136,
+      "sha256": "3093a0d7e7875236a05ae70af2559899a2300225bf7cc704fe77f60fb7c1d64c",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/rock_wall_08/rock_wall_08_disp_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "6cadcd225cbc3b29531f7f0dc35d61b7",
+      "material": "wall"
+    },
+    {
+      "path": "masters/studio/rock_wall_08_nor_gl_4k.exr",
+      "pack": "studio",
+      "bytes": 38241497,
+      "sha256": "b0ce101ef7e497f86a69f814c4265ebf7719c3bf1d89a661fa2478cce07c283c",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/rock_wall_08/rock_wall_08_nor_gl_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "11fee69ce0a42639f90ac93aa9b89a73",
+      "material": "wall"
+    },
+    {
+      "path": "masters/studio/rock_wall_08_rough_4k.exr",
+      "pack": "studio",
+      "bytes": 13183201,
+      "sha256": "e69dd530f0720a80aac82d3849ee88107c954d628a4c10d811fe8bddcb630d9f",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/rock_wall_08/rock_wall_08_rough_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "de86e7b2b494e3127044698b2d010d28",
+      "material": "wall"
+    },
+    {
+      "path": "masters/studio/rough_wood_ao_4k.exr",
+      "pack": "studio",
+      "bytes": 15630337,
+      "sha256": "42fa10620a3baef435deeef3697038360295ceb34c1be4e1c42b2ac34f700e5d",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/rough_wood/rough_wood_ao_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "3fbd8bb308b887398ea47f4e32654d7a",
+      "material": "beam"
+    },
+    {
+      "path": "masters/studio/rough_wood_diff_4k.exr",
+      "pack": "studio",
+      "bytes": 21394979,
+      "sha256": "fb3861ca5de11cf939ac4b3824a9b1a188b5d0cdde58750a9777b9b51dcec26c",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "sRGB",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/rough_wood/rough_wood_diff_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "12240b8e15a045c836abea976b2be8aa",
+      "material": "beam"
+    },
+    {
+      "path": "masters/studio/rough_wood_disp_4k.exr",
+      "pack": "studio",
+      "bytes": 8637596,
+      "sha256": "872a6584b65922b74ef257cbb26de7f96e0cd08b1e33cffa271b1fec3bb13c1f",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/rough_wood/rough_wood_disp_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "75a1aa7ee5172c939f4a8d4ec599e2d7",
+      "material": "beam"
+    },
+    {
+      "path": "masters/studio/rough_wood_nor_gl_4k.exr",
+      "pack": "studio",
+      "bytes": 18523862,
+      "sha256": "da9fe99e232785942905f12f8c0ab1f88af30cfe39af616fe7cc5815ad82352f",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/rough_wood/rough_wood_nor_gl_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "40a4fd5e741aa8b798fa66a5e9543400",
+      "material": "beam"
+    },
+    {
+      "path": "masters/studio/rough_wood_rough_4k.exr",
+      "pack": "studio",
+      "bytes": 17643939,
+      "sha256": "220a016325ef4635f469be4a9634611b197e221935908ceef67d17bd9c813369",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/rough_wood/rough_wood_rough_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "3782ab0137174fd7d5a09715ced847d3",
+      "material": "beam"
+    },
+    {
+      "path": "masters/studio/stone_pavers_ao_4k.exr",
+      "pack": "studio",
+      "bytes": 8214783,
+      "sha256": "672cbd9678653ff48fb5efa96884412338cc3ff4124acf4ef4f88dbaf1c005ae",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/stone_pavers/stone_pavers_ao_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "89c23a4dae83667b56508b9b63f185ae",
+      "material": "stone"
+    },
+    {
+      "path": "masters/studio/stone_pavers_diff_4k.exr",
+      "pack": "studio",
+      "bytes": 20442877,
+      "sha256": "9a3178d961f7ecb4096a5195c19983865fe22a359c4b0c1e1c912e6ed3bccbb6",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "sRGB",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/stone_pavers/stone_pavers_diff_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "9ba859ac6200abd36f223f403628dbfa",
+      "material": "stone"
+    },
+    {
+      "path": "masters/studio/stone_pavers_disp_4k.exr",
+      "pack": "studio",
+      "bytes": 3230360,
+      "sha256": "8525d02b16e03954c1dcc07fc37abfbbcce0709b34fca629bf679d466999e979",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/stone_pavers/stone_pavers_disp_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "af9e9cff4e3038b94473f42eb8de25dd",
+      "material": "stone"
+    },
+    {
+      "path": "masters/studio/stone_pavers_nor_gl_4k.exr",
+      "pack": "studio",
+      "bytes": 23610958,
+      "sha256": "cd432ed398593f4d05c8c82086a84f88b933ace665818845f446ad032715af4b",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/stone_pavers/stone_pavers_nor_gl_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "e95b180d3add3d38e6e72c0a7e81e00a",
+      "material": "stone"
+    },
+    {
+      "path": "masters/studio/stone_pavers_rough_4k.exr",
+      "pack": "studio",
+      "bytes": 5881068,
+      "sha256": "ce3135c9d2f38e3360464aebc59dd95c343693d8c4c5f07c22aa2cbcadbf665a",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/stone_pavers/stone_pavers_rough_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "cfb4ce17455873816e661eb41c2338a2",
+      "material": "stone"
+    },
+    {
+      "path": "masters/studio/wood_floor_deck_ao_4k.exr",
+      "pack": "studio",
+      "bytes": 18834826,
+      "sha256": "f2b00e21c493fe498767f4987c1a4887402d0156186f3f150c658948bf710af5",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/wood_floor_deck/wood_floor_deck_ao_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "35fe9950adfc1595a45e092f4fe00364",
+      "material": "wood"
+    },
+    {
+      "path": "masters/studio/wood_floor_deck_diff_4k.exr",
+      "pack": "studio",
+      "bytes": 31739662,
+      "sha256": "29a9274813845dd29486f586f59fc6c241d18f7956ce6a83772e5eac1df484af",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "sRGB",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/wood_floor_deck/wood_floor_deck_diff_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "2616b529d6a6763fe7547dafd9ffb995",
+      "material": "wood"
+    },
+    {
+      "path": "masters/studio/wood_floor_deck_disp_4k.exr",
+      "pack": "studio",
+      "bytes": 8436298,
+      "sha256": "18b383f5a7b8995d3a4d1c215221487946d2475f66def2bcf95fb382f74c5c31",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/wood_floor_deck/wood_floor_deck_disp_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "5d8586a47bb150babdc145fe6275ac57",
+      "material": "wood"
+    },
+    {
+      "path": "masters/studio/wood_floor_deck_nor_gl_4k.exr",
+      "pack": "studio",
+      "bytes": 29326273,
+      "sha256": "c259f531f4b3934d3e36391a075266b9b842ba8b92a0c7b695af9af4e8e43b53",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/wood_floor_deck/wood_floor_deck_nor_gl_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "13de08a9bd735742c4708174b6533635",
+      "material": "wood"
+    },
+    {
+      "path": "masters/studio/wood_floor_deck_rough_4k.exr",
+      "pack": "studio",
+      "bytes": 12490371,
+      "sha256": "ab5d07fdd5810f048e11102f26368b07d7694ed5ab60939bd24a238e0c7a758e",
+      "sizePx": [
+        4096,
+        4096
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/4k/wood_floor_deck/wood_floor_deck_rough_4k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "e7bbaaa69f6437e5b1dd86ee081a92b6",
+      "material": "wood"
+    },
+    {
+      "path": "masters/ultra/asphalt_03_ao_8k.exr",
+      "pack": "ultra3",
+      "bytes": 83127148,
+      "sha256": "347bc6c1e68f0088b84324455474f1443ce601eda5370d919516f46563e793d1",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/asphalt_03/asphalt_03_ao_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "17522865edaff88b77f4bda8a55f1137",
+      "material": "road"
+    },
+    {
+      "path": "masters/ultra/asphalt_03_diff_8k.exr",
+      "pack": "ultra3",
+      "bytes": 116712118,
+      "sha256": "c53487da48605cefe5b05b4681ae0420c1c42cf69d622b9c5efa884302397c67",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "sRGB",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/asphalt_03/asphalt_03_diff_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "5453187035e87a3e4dd215e0ec7c06e6",
+      "material": "road"
+    },
+    {
+      "path": "masters/ultra/asphalt_03_disp_8k.exr",
+      "pack": "ultra3",
+      "bytes": 36212937,
+      "sha256": "e18428d35831fd365f52ac1374c44045471c073be05f861d9bfa1a1aa53b5ffe",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/asphalt_03/asphalt_03_disp_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "c1c80af5a5aaa4d92eb49f18a9c466ff",
+      "material": "road"
+    },
+    {
+      "path": "masters/ultra/asphalt_03_nor_gl_8k.exr",
+      "pack": "ultra3",
+      "bytes": 95148049,
+      "sha256": "eca01d0b7571a7e971be5274479ea75f90223ace047b834398fc43ed456be698",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/asphalt_03/asphalt_03_nor_gl_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "9716de5a939b252fbe940299f7ac2338",
+      "material": "road"
+    },
+    {
+      "path": "masters/ultra/asphalt_03_rough_8k.exr",
+      "pack": "ultra3",
+      "bytes": 49576450,
+      "sha256": "70fe0c41af441e6e6bde35fe1dc35fa0d70f3f9c9eab0968cee537994cc3a64e",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/asphalt_03/asphalt_03_rough_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "44030c6cebdb3b59938246741bee4f10",
+      "material": "road"
+    },
+    {
+      "path": "masters/ultra/bark_willow_ao_8k.exr",
+      "pack": "ultra4",
+      "bytes": 76835268,
+      "sha256": "a0fa05513de62e30edf9020796a25859d8dbbdd8ac5b35693a2c5983946aeb39",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/bark_willow/bark_willow_ao_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "78c60c726a26f2444dd7e314e670755d",
+      "material": "bark"
+    },
+    {
+      "path": "masters/ultra/bark_willow_diff_8k.exr",
+      "pack": "ultra4",
+      "bytes": 77382154,
+      "sha256": "aa07dde6fd32335acacaf8c373718e574f1eb0c3b2ab0f3aa6f4cb70b5552a56",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "sRGB",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/bark_willow/bark_willow_diff_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "2188d73c24a52bd2658a999dd81ecfbc",
+      "material": "bark"
+    },
+    {
+      "path": "masters/ultra/bark_willow_disp_8k.exr",
+      "pack": "ultra4",
+      "bytes": 36193915,
+      "sha256": "b16b3ad58e5fd1eb0d9bbe1bfa13ea856446968e3c1d8f2755d2540490840a41",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/bark_willow/bark_willow_disp_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "9590cb7ccbab56372a55e90def6b368b",
+      "material": "bark"
+    },
+    {
+      "path": "masters/ultra/bark_willow_nor_gl_8k.exr",
+      "pack": "ultra4",
+      "bytes": 149492008,
+      "sha256": "38be61091550f88dc63666f972ee0694d0cb9df5b49e25312bc17703a18a7ced",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/bark_willow/bark_willow_nor_gl_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "99549d7795a04572a7e06ac242f38e0e",
+      "material": "bark"
+    },
+    {
+      "path": "masters/ultra/bark_willow_rough_8k.exr",
+      "pack": "ultra4",
+      "bytes": 19374659,
+      "sha256": "b0d35c31452aeb3f82fbbbf1359eb764e1613e0612d3f5bbd7327ae56342928a",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/bark_willow/bark_willow_rough_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "d460cd6c5fe9f1e38b42c8f6d441e40e",
+      "material": "bark"
+    },
+    {
+      "path": "masters/ultra/concrete_tiles_02_ao_8k.exr",
+      "pack": "ultra2",
+      "bytes": 29604084,
+      "sha256": "a887fea03bc19982e9ee93f607cfced878d310d4bcc95927d6057ae8059c0bd9",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/concrete_tiles_02/concrete_tiles_02_ao_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "ad01536c0d9cf3299ef23c4ef2a365fc",
+      "material": "slab"
+    },
+    {
+      "path": "masters/ultra/concrete_tiles_02_diff_8k.exr",
+      "pack": "ultra2",
+      "bytes": 68164668,
+      "sha256": "6efbcd5cd1ada7935aca87db62650c801a4082534f70b06be0550298e069ec01",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "sRGB",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/concrete_tiles_02/concrete_tiles_02_diff_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "a0b68eeea49f4ccd2d2650cc79f5095f",
+      "material": "slab"
+    },
+    {
+      "path": "masters/ultra/concrete_tiles_02_disp_8k.exr",
+      "pack": "ultra2",
+      "bytes": 8499686,
+      "sha256": "332636946fa798d30b273ad6e11b0184528c0e38c6a53677416a849970df9bc8",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/concrete_tiles_02/concrete_tiles_02_disp_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "12827d43844bbb54d9974c64f69d56f3",
+      "material": "slab"
+    },
+    {
+      "path": "masters/ultra/concrete_tiles_02_nor_gl_8k.exr",
+      "pack": "ultra2",
+      "bytes": 98626025,
+      "sha256": "c7198bbc48d8712e4c9bb40681817712dce1ffd0fa49b36bac3945139662e7d9",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/concrete_tiles_02/concrete_tiles_02_nor_gl_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "299de4a863957871e367cc02483d09b1",
+      "material": "slab"
+    },
+    {
+      "path": "masters/ultra/concrete_tiles_02_rough_8k.exr",
+      "pack": "ultra2",
+      "bytes": 9096281,
+      "sha256": "b9e7db67c2b3fa54a4e5b79a1afe237ade96c35e44b53f6d3eb6472769ea2843",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/concrete_tiles_02/concrete_tiles_02_rough_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "e56d55c068370d5320965a65dca7540f",
+      "material": "slab"
+    },
+    {
+      "path": "masters/ultra/grey_roof_tiles_02_ao_8k.exr",
+      "pack": "ultra1",
+      "bytes": 41906759,
+      "sha256": "08a18aa7a3278839ee0bf3c34073cd89e052498040b903effecf50f1e9d5d434",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/grey_roof_tiles_02/grey_roof_tiles_02_ao_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "36af9ff9b6512440a9496cf093e5dd9b",
+      "material": "tile"
+    },
+    {
+      "path": "masters/ultra/grey_roof_tiles_02_diff_8k.exr",
+      "pack": "ultra1",
+      "bytes": 46116739,
+      "sha256": "701df659c9006319dac0a03cbab47d2c95789dc1d0dbcf3e46bc25fb69666210",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "sRGB",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/grey_roof_tiles_02/grey_roof_tiles_02_diff_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "a65c2a2bdb3872880b747f3dd78ad4a0",
+      "material": "tile"
+    },
+    {
+      "path": "masters/ultra/grey_roof_tiles_02_disp_8k.exr",
+      "pack": "ultra1",
+      "bytes": 6724810,
+      "sha256": "b4f511ec3f9364b2f2d28d3c64861670cb13ca12fdf7345156a8fd953c10cfed",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/grey_roof_tiles_02/grey_roof_tiles_02_disp_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "f1e933bc94f061e01c48f255f1b9eaf6",
+      "material": "tile"
+    },
+    {
+      "path": "masters/ultra/grey_roof_tiles_02_nor_gl_8k.exr",
+      "pack": "ultra1",
+      "bytes": 119117755,
+      "sha256": "498a375f0e8b83a90620a7e55b799706ddd98297bb199e847ed840b562de0cd3",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/grey_roof_tiles_02/grey_roof_tiles_02_nor_gl_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "ee52dc77ca9f86e88f7114a9f5b75369",
+      "material": "tile"
+    },
+    {
+      "path": "masters/ultra/grey_roof_tiles_02_rough_8k.exr",
+      "pack": "ultra1",
+      "bytes": 34271754,
+      "sha256": "439270299abc088760a5eda7216555bede5afef75b971400eda4a9bc7bb5d23a",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/grey_roof_tiles_02/grey_roof_tiles_02_rough_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "3525fb03c1709c7aeee3f60c472d35e7",
+      "material": "tile"
+    },
+    {
+      "path": "masters/ultra/grey_stone_path_ao_8k.exr",
+      "pack": "ultra2",
+      "bytes": 45979007,
+      "sha256": "5dc71dc5229ff04c31627d3f28dfed315187a0b8b8f296e5bf1280450755dd5e",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/grey_stone_path/grey_stone_path_ao_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "aa9d66823cba27d8e26df67130bfc366",
+      "material": "cobble"
+    },
+    {
+      "path": "masters/ultra/grey_stone_path_diff_8k.exr",
+      "pack": "ultra2",
+      "bytes": 87656517,
+      "sha256": "fabcd620a0d0db679335bff62f5bf29410c1a9b691d0e35c816d640c1d75f390",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "sRGB",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/grey_stone_path/grey_stone_path_diff_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "ae9a0dfa6a52a6758854c9aeba51d349",
+      "material": "cobble"
+    },
+    {
+      "path": "masters/ultra/grey_stone_path_disp_8k.exr",
+      "pack": "ultra2",
+      "bytes": 37353889,
+      "sha256": "fa2eda3fdab75ba0128f66779699a5aac0fbbb2fdebdaae93124e9af6a070494",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/grey_stone_path/grey_stone_path_disp_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "850a9f14fc9ef93bec08597ceda8a90d",
+      "material": "cobble"
+    },
+    {
+      "path": "masters/ultra/grey_stone_path_nor_gl_8k.exr",
+      "pack": "ultra2",
+      "bytes": 116548511,
+      "sha256": "a7b644f4ac87a09cecb2f1cf432f75263b224ddc89050e08ff501dc881f6c190",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/grey_stone_path/grey_stone_path_nor_gl_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "e1ffcea28f9c65dc720056feaff186c2",
+      "material": "cobble"
+    },
+    {
+      "path": "masters/ultra/grey_stone_path_rough_8k.exr",
+      "pack": "ultra2",
+      "bytes": 75967153,
+      "sha256": "b60fcb6195771e156df8abf5fe73b6da552e6809e1965dffdc405badfb73918c",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/grey_stone_path/grey_stone_path_rough_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "66f0fc19281327ebabdcf346cf054f47",
+      "material": "cobble"
+    },
+    {
+      "path": "masters/ultra/industrial_sunset_02_puresky_16k.hdr",
+      "pack": "ultra5",
+      "bytes": 190281454,
+      "sha256": "d2856339b6d4c0141238f11b447863aa7a619c61d65fb4ac1b97d4746cded8e4",
+      "sizePx": [
+        16384,
+        8192
+      ],
+      "colorSpace": "scene linear",
+      "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/16k%2B/industrial_sunset_02_puresky_16k.hdr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "8952915c5e29985fdfd7f9ee1769a05a",
+      "material": "sky"
+    },
+    {
+      "path": "masters/ultra/kloofendal_38d_partly_cloudy_puresky_16k.hdr",
+      "pack": "ultra5",
+      "bytes": 250313994,
+      "sha256": "63e62843b2055473c52f798c1c44d22f46a3d4cb787823c50d1544290c57a939",
+      "sizePx": [
+        16384,
+        8192
+      ],
+      "colorSpace": "scene linear",
+      "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/16k%2B/kloofendal_38d_partly_cloudy_puresky_16k.hdr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "0cbe06e2c1549ddd87285693e3b25dae",
+      "material": "sky"
+    },
+    {
+      "path": "masters/ultra/leafy_grass_ao_8k.exr",
+      "pack": "ultra4",
+      "bytes": 81423629,
+      "sha256": "71948b6f0eda3951cf1e4f10431f1e6d68baa1ad7630185c95c71861c7e996c7",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/leafy_grass/leafy_grass_ao_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "8b5c1ea95589c6126d411a12fd79be5e",
+      "material": "grass"
+    },
+    {
+      "path": "masters/ultra/leafy_grass_diff_8k.exr",
+      "pack": "ultra4",
+      "bytes": 103101029,
+      "sha256": "f44a6367a4a1f7762f2138cbb9e023159747caac8af98185aafc499e46e482e5",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "sRGB",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/leafy_grass/leafy_grass_diff_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "0e24a1b71c96dfda97eb3b092500b19b",
+      "material": "grass"
+    },
+    {
+      "path": "masters/ultra/leafy_grass_disp_8k.exr",
+      "pack": "ultra4",
+      "bytes": 60993950,
+      "sha256": "376dca3bbe7f226eab05bf0de9000a66ea846b7bb1e0a695418bad72891333ed",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/leafy_grass/leafy_grass_disp_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "9800b449b00555b9ce91d91a98882d35",
+      "material": "grass"
+    },
+    {
+      "path": "masters/ultra/leafy_grass_nor_gl_8k.exr",
+      "pack": "ultra4",
+      "bytes": 153510328,
+      "sha256": "ef1004d10cd3f8c31f2db3f051bbe2c1f7ef0da3dba9b36298f22dfd429efa4a",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/leafy_grass/leafy_grass_nor_gl_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "49399cb123659f0e2854527afc08ec64",
+      "material": "grass"
+    },
+    {
+      "path": "masters/ultra/leafy_grass_rough_8k.exr",
+      "pack": "ultra4",
+      "bytes": 32209568,
+      "sha256": "e5aea5945f17b551d63ba65c7f1730c947b09f01294586988868b925ef00bbaa",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/leafy_grass/leafy_grass_rough_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "066173f94b2a2241e92218766969a2ae",
+      "material": "grass"
+    },
+    {
+      "path": "masters/ultra/qwantani_late_afternoon_puresky_16k.hdr",
+      "pack": "ultra5",
+      "bytes": 217106405,
+      "sha256": "b0df4f961ad3072dee3e4f373faafd13951791f4e0d0cada47b646a4cbd1c38f",
+      "sizePx": [
+        16384,
+        8192
+      ],
+      "colorSpace": "scene linear",
+      "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/16k%2B/qwantani_late_afternoon_puresky_16k.hdr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "304baa7d58aaef97cab373558708962f",
+      "material": "sky"
+    },
+    {
+      "path": "masters/ultra/qwantani_moonrise_puresky_16k.hdr",
+      "pack": "ultra5",
+      "bytes": 261502800,
+      "sha256": "bf049f4bd37b3fe6b4da17430721ea2e48ad01e8e8d22d36464d608da2460325",
+      "sizePx": [
+        16384,
+        8192
+      ],
+      "colorSpace": "scene linear",
+      "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/16k%2B/qwantani_moonrise_puresky_16k.hdr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "a1620fd279a291a6d6a68f49a2018071",
+      "material": "sky"
+    },
+    {
+      "path": "masters/ultra/rock_pitted_mossy_ao_8k.exr",
+      "pack": "ultra3",
+      "bytes": 58407026,
+      "sha256": "69d193c5de317033841848695848e890c700dfdbbd55f4e2a2375c1e131eeffb",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/rock_pitted_mossy/rock_pitted_mossy_ao_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "ba8febdd6740a0f8c8eac988f8d2e043",
+      "material": "rock"
+    },
+    {
+      "path": "masters/ultra/rock_pitted_mossy_diff_8k.exr",
+      "pack": "ultra3",
+      "bytes": 74179245,
+      "sha256": "0e9249d568821f44e7f7cf679234a54c9707314b1baa66208cc7fed0a495e975",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "sRGB",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/rock_pitted_mossy/rock_pitted_mossy_diff_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "c7006b2dbb320e360a539d18a04dfc25",
+      "material": "rock"
+    },
+    {
+      "path": "masters/ultra/rock_pitted_mossy_disp_8k.exr",
+      "pack": "ultra3",
+      "bytes": 5278957,
+      "sha256": "64ea0352a302327d938702c2a184278c8fd44eb7aefaed234071d623b8f7bd07",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/rock_pitted_mossy/rock_pitted_mossy_disp_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "46d55cf6bb8db88b5d66e6db432de453",
+      "material": "rock"
+    },
+    {
+      "path": "masters/ultra/rock_pitted_mossy_nor_gl_8k.exr",
+      "pack": "ultra3",
+      "bytes": 132099536,
+      "sha256": "c4902a08948166d31be34c0bb8067569093227c9bc0426271a2b38ebd45ee8e5",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/rock_pitted_mossy/rock_pitted_mossy_nor_gl_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "7ee0a9245230da364449800106442824",
+      "material": "rock"
+    },
+    {
+      "path": "masters/ultra/rock_pitted_mossy_rough_8k.exr",
+      "pack": "ultra3",
+      "bytes": 31362676,
+      "sha256": "b25b2fa5c85a8bac5a6fffe7ae3da16c626f3c9349baa6b3da560da856b694a7",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/rock_pitted_mossy/rock_pitted_mossy_rough_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "a30a532644f2fcf221d05fe5ada90620",
+      "material": "rock"
+    },
+    {
+      "path": "masters/ultra/rock_wall_08_ao_8k.exr",
+      "pack": "ultra3",
+      "bytes": 50910572,
+      "sha256": "df5199bef4da8fadbd97696c4ba7e2dc99f5266633f21b8d7c172aa9ac9066a3",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/rock_wall_08/rock_wall_08_ao_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "95f43a5b229c8ad3e8edece6c9e6401d",
+      "material": "wall"
+    },
+    {
+      "path": "masters/ultra/rock_wall_08_diff_8k.exr",
+      "pack": "ultra3",
+      "bytes": 64231223,
+      "sha256": "f91e49e80c9e76e99c1d5205e9f934b5c02258974207b7c5bb19a343a1f49674",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "sRGB",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/rock_wall_08/rock_wall_08_diff_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "4a640ab21e67058667ea817acb2d7a76",
+      "material": "wall"
+    },
+    {
+      "path": "masters/ultra/rock_wall_08_disp_8k.exr",
+      "pack": "ultra3",
+      "bytes": 27755809,
+      "sha256": "a2d6e9f22af4192ca860973b83efc0d5d12dda5dd164d7c9904ace534d702902",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/rock_wall_08/rock_wall_08_disp_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "d064b3be99bd26443422e423e95b3cc4",
+      "material": "wall"
+    },
+    {
+      "path": "masters/ultra/rock_wall_08_nor_gl_8k.exr",
+      "pack": "ultra3",
+      "bytes": 143086435,
+      "sha256": "8d1f8e3b3088ad09c5342a4053a60bf686b2b18015cad6c9a0805843339cde00",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/rock_wall_08/rock_wall_08_nor_gl_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "fc77bbc7c89e90865db79694d52ac8c3",
+      "material": "wall"
+    },
+    {
+      "path": "masters/ultra/rock_wall_08_rough_8k.exr",
+      "pack": "ultra3",
+      "bytes": 49605847,
+      "sha256": "d1e17e4ed693e17d3315910f8c9c64061078f96e3a0da0f62630405a427e17d5",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/rock_wall_08/rock_wall_08_rough_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "6221c05b518edf5a31318eb402e85c20",
+      "material": "wall"
+    },
+    {
+      "path": "masters/ultra/rough_wood_ao_8k.exr",
+      "pack": "ultra1",
+      "bytes": 44526681,
+      "sha256": "d76430afc9660dae226431e2bde24a7aab4af8a142acc778a2b866d0b0f63505",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/rough_wood/rough_wood_ao_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "d8fb4084b3c486d16f02d96e60d531ab",
+      "material": "beam"
+    },
+    {
+      "path": "masters/ultra/rough_wood_diff_8k.exr",
+      "pack": "ultra1",
+      "bytes": 98612602,
+      "sha256": "bf7e9d32dad6b8343c5deebfd0c0a7ca0cd0f41ac33a123a92a071c952d6f729",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "sRGB",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/rough_wood/rough_wood_diff_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "a54ae359cf31c13dcf7bcb96c3ba9c28",
+      "material": "beam"
+    },
+    {
+      "path": "masters/ultra/rough_wood_disp_8k.exr",
+      "pack": "ultra1",
+      "bytes": 23792115,
+      "sha256": "679e3768aec52a022a695d3224a8321c467c28e028595af05dd3df69593bb741",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/rough_wood/rough_wood_disp_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "15be5b3f2a55f420e4b6672a8393df6e",
+      "material": "beam"
+    },
+    {
+      "path": "masters/ultra/rough_wood_nor_gl_8k.exr",
+      "pack": "ultra1",
+      "bytes": 53944622,
+      "sha256": "1bb87636e4c38878357747f8833d47299ae26686ab92d4aa079f07ca4384962b",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/rough_wood/rough_wood_nor_gl_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "e49d73f64b35b394e208d832b65a714e",
+      "material": "beam"
+    },
+    {
+      "path": "masters/ultra/rough_wood_rough_8k.exr",
+      "pack": "ultra1",
+      "bytes": 78477518,
+      "sha256": "67b00df1e0c8e3a01e220973539049505dd7c8b66b3db6fa489fc48a1cad9364",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/rough_wood/rough_wood_rough_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "0d26f4eaff89862418ee5bdf72199997",
+      "material": "beam"
+    },
+    {
+      "path": "masters/ultra/stone_pavers_ao_8k.exr",
+      "pack": "ultra2",
+      "bytes": 32354004,
+      "sha256": "ed3f01513caa4e51cd096fa9360d8e70d9909b262cc774cf18a6eda9e368179f",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/stone_pavers/stone_pavers_ao_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "d87895b461aadd21b8f8ca60604e1bd6",
+      "material": "stone"
+    },
+    {
+      "path": "masters/ultra/stone_pavers_diff_8k.exr",
+      "pack": "ultra2",
+      "bytes": 76107682,
+      "sha256": "de5a91792835fb8cc2a4c86f8cb1c99ef1cc38315a6babb644c92811085e7ad1",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "sRGB",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/stone_pavers/stone_pavers_diff_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "725c911c480b0ec05c99f138385a2b3f",
+      "material": "stone"
+    },
+    {
+      "path": "masters/ultra/stone_pavers_disp_8k.exr",
+      "pack": "ultra2",
+      "bytes": 8312527,
+      "sha256": "ce49b58197f0bb6a472aba70e68832320da1949c53d8539e1651bde9e5a3b24f",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/stone_pavers/stone_pavers_disp_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "dc7061c3bb76ccea8e90a6af9aa5eb95",
+      "material": "stone"
+    },
+    {
+      "path": "masters/ultra/stone_pavers_nor_gl_8k.exr",
+      "pack": "ultra2",
+      "bytes": 71219970,
+      "sha256": "6d0e5e7695409fd30de06a00ea43b695b384300dca49dc6b9ad5a8930305224a",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/stone_pavers/stone_pavers_nor_gl_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "63734d19d38247a78ebc4c3cf8d34bb4",
+      "material": "stone"
+    },
+    {
+      "path": "masters/ultra/stone_pavers_rough_8k.exr",
+      "pack": "ultra2",
+      "bytes": 20280213,
+      "sha256": "3047f629cfbe894c2837a1dd5696ecdf5745731d4c48bd2cb39d3806879529f9",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/stone_pavers/stone_pavers_rough_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "b27dd8d3a4a44c5ab2c2ac027782d318",
+      "material": "stone"
+    },
+    {
+      "path": "masters/ultra/wood_floor_deck_ao_8k.exr",
+      "pack": "ultra1",
+      "bytes": 73333166,
+      "sha256": "049714a6b5dd4f4e6f08c225cd979d4bf6fbe903258e894d70b60e508b0c70e5",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/wood_floor_deck/wood_floor_deck_ao_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "fa6da5c2d7f5a0fa9a653a84bdadabbf",
+      "material": "wood"
+    },
+    {
+      "path": "masters/ultra/wood_floor_deck_diff_8k.exr",
+      "pack": "ultra1",
+      "bytes": 109299212,
+      "sha256": "afd2b1aa596a559010df2dddd0baa80d03dfd84fc18ca1412f2239d9f02c1b82",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "sRGB",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/wood_floor_deck/wood_floor_deck_diff_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "30b0ae54be1aa2f02bcb9e9e60d7a9ae",
+      "material": "wood"
+    },
+    {
+      "path": "masters/ultra/wood_floor_deck_disp_8k.exr",
+      "pack": "ultra1",
+      "bytes": 27077693,
+      "sha256": "ec59ca79bebad2e93af4a265b5d7d1bbd6fe09f04ea7246321890657e549ed08",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/wood_floor_deck/wood_floor_deck_disp_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "14804adc3996b090acaea12bbec3f95f",
+      "material": "wood"
+    },
+    {
+      "path": "masters/ultra/wood_floor_deck_nor_gl_8k.exr",
+      "pack": "ultra1",
+      "bytes": 94132410,
+      "sha256": "ba7479aca4600a18cccce624c129270c860285e62b8a2c318669ed3eda3bdccd",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/wood_floor_deck/wood_floor_deck_nor_gl_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "b3f252874652b7122fef0635cf7e743d",
+      "material": "wood"
+    },
+    {
+      "path": "masters/ultra/wood_floor_deck_rough_8k.exr",
+      "pack": "ultra1",
+      "bytes": 43616564,
+      "sha256": "b036286d67a19af3d0ca302c6728baf6ac384eccf04b87098046251147c8a62c",
+      "sizePx": [
+        8192,
+        8192
+      ],
+      "colorSpace": "Non-Color",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/8k/wood_floor_deck/wood_floor_deck_rough_8k.exr",
+      "license": "CC0-1.0",
+      "upstreamMD5": "0871f006a3a681d9b9d2172d3d394995",
+      "material": "wood"
+    },
+    {
+      "path": "masters/wgs84/nodes.geojson.gz",
+      "pack": "source",
+      "bytes": 299500,
+      "sha256": "50bb86c2d15a7b6492c340d662a92d0bd233b223798abc14e3122ee6a8f2b032",
+      "source": "masters/geo/zhejiang.osm.pbf",
+      "script": "scripts/extract.py --native",
+      "type": "filtered GeoJSON (gzip)",
+      "crs": "EPSG:4326",
+      "license": "ODbL-1.0"
+    },
+    {
+      "path": "masters/wgs84/relations.geojson.gz",
+      "pack": "source",
+      "bytes": 668647,
+      "sha256": "61c4c31debb58015f2fe2d5b4cdeb94bdd7afb5104b18e03274fbdf00ba5ffdf",
+      "source": "masters/geo/zhejiang.osm.pbf",
+      "script": "scripts/extract.py --native",
+      "type": "filtered GeoJSON (gzip)",
+      "crs": "EPSG:4326",
+      "license": "ODbL-1.0"
+    },
+    {
+      "path": "masters/wgs84/ways.geojson.gz",
+      "pack": "source",
+      "bytes": 3483335,
+      "sha256": "28f8e2858c441914bc06c4da16b5a321fc0e611dbf4ac3ffe21d407a5258a280",
+      "source": "masters/geo/zhejiang.osm.pbf",
+      "script": "scripts/extract.py --native",
+      "type": "filtered GeoJSON (gzip)",
+      "crs": "EPSG:4326",
+      "license": "ODbL-1.0"
+    }
+  ]
+}

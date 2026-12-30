@@ -1,0 +1,53 @@
+// Authored scene cues in the model's metre system. These are fictional
+// visitors and local stories, not factual claims about present-day staffing.
+export const districts=[
+ {key:'gate',at:[-1079.15,1872.9],yaw:.143,spread:23,walk:6,
+  host:{key:'rain',x:-1077.66,z:1870.69,look:1,prop:'book',title:'阿岚 · 写生的人',part:'瓦沿',suffix:'第一笔',
+   line:'先别急着过牌坊。瓦沿上那一点金，等会儿到了霁虹桥，就会变成水里一条颤着的线。',
+   reply:'阿岚把速写本翻开，空白的那一页画了一道桥影。'},
+  pair:[5.6,2.5]},
+ {key:'court',at:[-1085.19,1764.27],yaw:1.36,spread:27,walk:5,
+  host:{key:'shadow',x:-1083.43,z:1765.08,look:2,prop:'book',title:'小许 · 记窗格的人',part:'漏窗',suffix:'一扇窗',
+   line:'花窗最好的一面是背面。人过去了，竹子的影子还留在窗格里。你站这边看，换一阵风就是另外一幅画。',
+   reply:'他把手里的纸向着窗格转了一下，让你看见纸边一串竹影。'},
+  pair:[7.4,1.9]},
+ {key:'chang',at:[792.35,1020.83],yaw:-2.217,spread:28,walk:6,
+  host:{key:'paddle',x:792.50,z:1023.60,look:6,prop:'camera',title:'陈叔 · 拍船的人',part:'摇橹',suffix:'一折水',
+   line:'船快到岸时，不必再猛划。让船头慢慢贴向那两块踏步，脚比木头先听见岸。',
+   reply:'他用手比了个缓慢转向的动作，旁边一叶小船正把尾纹收住。'},
+  pair:[8.6,-2.22]},
+ {key:'su',at:[-824.95,-125.8],yaw:-.2487,spread:33,walk:7,
+  host:{key:'willow',x:-826.98,z:-126.88,look:3,prop:'book',title:'小乔 · 慢跑歇脚的人',part:'堤风',suffix:'一阵风',
+   line:'跑到桥边我会慢下来。湖风先过老柳，再从桥面跑过去；站在人少的那一侧，脚步就听得格外清楚。',
+   reply:'她侧身让开堤心，把跑步表按了暂停。'},
+  pair:[8.1,2.43]},
+ {key:'lotus',at:[-1441.44,-743.3],yaw:1.274,spread:32,walk:7,
+  host:{key:'lotus',x:-1440.30,z:-744.86,look:5,prop:'glass',title:'林姨 · 看荷的人',part:'叶脉',suffix:'一滴露',
+   line:'你注意荷叶边缘没？风一吹就卷起一小角，像有人翻书。离岸那一层我喜欢空着，不必每一笔都画满。',
+   reply:'她把镜片放回掌心，指给你看离水面最低的一张叶子。'},
+  pair:[6.8,2.7]},
+ {key:'ping',at:[-48.3,-1030.92],yaw:2.443,spread:29,walk:6,
+  host:{key:'moonmark',x:-46.42,z:-1030.48,look:1,prop:'book',title:'阿棠 · 候月的人',part:'水月',suffix:'一轮月',
+   line:'晚一点再看水。月亮出来前，湖面还有山的颜色；月亮一来，只带走了最亮的那一小段。',
+   reply:'她合上本子，留下纸巾上压着的一枚小月印。'},
+  pair:[6.9,2.54]},
+ {key:'fish',at:[-602.65,1298.15],yaw:-1.431,spread:24,walk:5,pair:[8.6,-2.9]},
+ {key:'ji',at:[1447,-874],yaw:-.436,spread:34,walk:8,
+  host:{key:'evening',x:1445.29,z:-874.91,look:5,prop:'camera',title:'贺姐 · 等光的人',part:'檐光',suffix:'一束斜阳',
+   line:'等天色暗一点，亭子下面的水反而亮。拍一张别急着走，过半分钟，站在原地还能拍到另一个颜色。',
+   reply:'她把镜头放下，提醒你留一点画面给水。'},
+  pair:[8.8,-2.6]},
+ {key:'bell',at:[180.09,1518.9],yaw:.471,spread:21,walk:5,
+  host:{key:'bell',x:179.76,z:1516.99,look:2,prop:'book',title:'老周 · 听钟的邻人',part:'钟尾',suffix:'一声余响',
+   line:'钟声刚响时最容易听见，难听见的是最后那一尾。站一会儿，等它把身边的脚步也放轻。',
+   reply:'他说完就安静下来，看向开着的山门。'},
+  pair:[6.3,2.12]},
+ {key:'island',at:[-84.42,363.2],yaw:-.209,spread:27,walk:5,pair:[7.9,-2.44]},
+ {key:'fountain',at:[1374.1,-1263.4],yaw:-2.157,spread:35,walk:7,pair:[9.1,-2.9]},
+ {key:'duan',at:[516.42,-1805.58],yaw:-2.50,spread:32,walk:7,pair:[8.5,-3.1]}
+]
+export const colorInk={
+ '瓦沿':'#9c643e','漏窗':'#817c58','摇橹':'#816342','堤风':'#54785a','叶脉':'#4f7a69',
+ '水月':'#506580','檐光':'#a37343','钟尾':'#754e46'
+}
+export const byClue=Object.fromEntries(districts.filter(d=>d.host).map(d=>[d.host.key,d.host]))

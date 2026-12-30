@@ -1,0 +1,93 @@
+/* 电脑版沿用西湖的墨绿、宣纸、小印与暖色主按钮。 */
+/* The viewport is a shortcut return target. Keep focus rings on controls. */
+#simple25.hsExplore:focus{outline:none}
+#simple25 #simpleAtlasFrame{position:relative}
+#simple25 .hAtlas[open]:not([data-frame-loaded]):not([data-atlas-ready]) #simpleAtlasFrame::after{
+  content:"正在载入全山地图";position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;
+  font:600 22px/1.5 "Songti SC",SimSun,serif;letter-spacing:.12em;color:#fffdf0;text-shadow:0 1px 5px #092f29;
+  background:linear-gradient(#163a3259,#153c36a3),url("./public-relief.webp") center/cover #315c4c;
+}
+#simple25.hsExplore {
+  --hs-paper:#fffcf1ed;--hs-ink:#193d36;--hs-deep:#235749;
+  --hs-shade:0 4px 20px #11281930,0 1px 4px #18342a20;
+}
+#simple25.hsExplore .hsInset{position:absolute;bottom:30px;left:32px;background:var(--hs-paper);color:#284b42;z-index:3;box-shadow:var(--hs-shade);border-radius:17px;padding:4px 9px 9px;pointer-events:auto}
+#simple25.hsExplore .hsInset div{display:flex;align-items:center;justify-content:space-between;padding:0 4px;gap:12px}
+#simple25.hsExplore .hsInset b{font:700 14px SimSun,serif;letter-spacing:3px}
+#simple25.hsExplore .hsInset button{font:12px system-ui;color:inherit;padding:0;display:block;min-height:30px;background:none;cursor:pointer}
+#simple25.hsExplore .hsInset canvas{border-radius:10px;width:204px;height:144px;display:block;position:static;pointer-events:none}
+#simple25.hsExplore .hsInset button[hidden],#simple25.hsExplore[data-stage=overlook] :is(.hsInset,#hsSky){display:none}
+#simple25.hsExplore #hsSky{color:#855827;font:600 14px system-ui;background:#f5e4c8;border:0;border-radius:24px;padding:9px;cursor:pointer}
+#simple25.hsExplore #hsAuto,#simple25.hsExplore #simplePrimary {background:#efc07a;color:#40321f;border-radius:26px;font-weight:700}
+#simple25.hsExplore #hsAuto{margin-left:auto;min-width:78px}
+#simple25.hsExplore #hsQuiet{display:grid;place-items:center;padding:0 9px}
+#simple25.hsExplore .hsWheel{border-left:1px solid #fff4;padding-left:8px;margin-left:5px}
+#simple25.hsExplore[data-quiet]::before{display:none}
+#simple25.hsExplore[data-quiet]>:not(.hCredit,#hsReveal,#simpleMsg){display:none!important}
+#simple25.hsExplore #hsReveal{position:absolute;top:22px;right:28px;pointer-events:auto;border-radius:22px;color:#153e35;background:#fffcf1e6;box-shadow:var(--hs-shade);padding:4px 14px}
+#simple25.hsExplore:not([data-quiet]) #hsReveal{display:none}
+#simple25.hsExplore[data-quiet] #hsReveal:not(:hover,:focus-visible){opacity:0;transition:opacity .35s 1.35s}
+#simple25.hsExplore .hWaymark span{background:#1b433bd9;color:#fff6df;font-size:12px;padding:3px 8px;border-radius:12px}
+@media(max-width:1250px){#simple25.hsExplore .hsWheel{display:none}}
+@media(max-width:960px){#simple25.hsExplore .hMenu #hsQuiet{display:none}}
+#simple25.hsExplore .hAvatarMark.behind{width:auto;white-space:nowrap;padding:3px 9px;height:25px;color:#fff5d8;background:#224137;font-size:13px}
+#simple25.hsExplore #hsVista{color:#fff8ea;background:#205144;margin-right:5px}
+#simple25.hsExplore[data-stage=overlook] #hsVista,#simple25.hsExplore[data-horizon=yes]>:not(#hsPanorama,.hCredit){display:none!important}
+#simple25.hsExplore[data-horizon=yes]::before{display:none}
+#simple25.hsExplore[data-horizon=yes] .hCredit{display:none}
+#simple25.hsExplore #hsBackToPath:not([hidden]){background:#205146;color:#fff8dc;max-width:200px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#simple25.hsExplore #hsKeys{transition:opacity .42s}
+#simple25.hsExplore[data-started] #hsKeys{opacity:0}
+#simple25.hsExplore #hsKeys:focus-within{opacity:1}
+#simple25.hsExplore[data-stage=walk] #hsJourney{display:none}
+#simple25.hsExplore .hZoom{transition:opacity .26s}
+@media(pointer:fine){
+  #simple25.hsExplore[data-started] .hZoom:not(:hover,:focus-within){opacity:.58}
+}
+@media(prefers-reduced-motion:reduce){
+  #simple25.hsExplore :is(#hsKeys,.hZoom,#hsReveal){transition:none!important}
+}
+#simple25.hsExplore .hsQuality{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:9px 16px;padding:14px 0}
+#simple25.hsExplore .hsQuality :is(h3,p){margin:0}
+#simple25.hsExplore .hsQuality h3{font-size:14px}
+#simple25.hsExplore .hsQuality p{font-size:12px;line-height:1.6;grid-column:1/-1;color:#54685e}
+#simple25.hsExplore .hsQuality .qualityMode{display:flex;gap:6px}
+#simple25.hsExplore .hsQuality button{padding:0 14px;border-radius:22px;color:var(--hs-ink);background:#e6ebdf}
+#simple25.hsExplore .hsQuality button[aria-pressed=true]{background:#205146;color:#fff}
+#simple25.hsExplore .hSegmentButtons button[aria-pressed=true],#simple25.hsExplore #hsAuto[aria-pressed=true]{background:#1b5146;color:white}
+@media(min-width:960px) and (min-height:560px){
+ /* Keep the original arrival notice and its preview actions clear of the title. */
+ html[data-simple] body #landing:not([hidden]){
+   top:auto;left:auto;right:32px;bottom:176px;max-width:399px;
+   border-radius:16px;background:#fffdf2f5;box-shadow:0 4px 20px #11281930
+ }
+ #simple25.hsExplore{--hs-x:32px;--hs-y:26px;--hs-r:32px;--hs-b:24px}
+ #simple25.hsExplore::before{background:radial-gradient(ellipse 370px 210px at 55px 42px,#fff6d9da,transparent 100%),linear-gradient(0deg,#14292540,transparent 26%)}
+ #simple25.hsExplore .hTop{align-items:center}
+ #simple25.hsExplore .hBrand{padding:8px 16px 8px 8px;background:#fff9e6b8;backdrop-filter:blur(10px);border:0;border-radius:18px;box-shadow:none;gap:12px}
+ #simple25.hsExplore .hBrand>a{color:#28493c;font-size:23px;border-radius:50%;background:#fffcf1d6}
+ #simple25.hsExplore .hBrand strong{font:900 34px/1.1 KaiTi,STKaiti,serif;letter-spacing:4px;text-shadow:0 1px 5px #fff4d8}
+ #simple25.hsExplore .hBrand strong:after{content:"皖";display:inline-block;background:#aa4532;color:white;border:2px double #fff3d3;padding:4px 2px;font:14px SimSun;vertical-align:middle;letter-spacing:0}
+ #simple25.hsExplore .hBrand small{font-size:14px;color:#153e37;text-shadow:0 0 6px #fffde7}
+ #simple25.hsExplore .hMenu{padding:5px 9px 5px 5px;border-radius:32px}
+ #simple25.hsExplore .hMenu button{border-radius:22px;font-size:14px;min-height:39px}
+ #simple25.hsExplore .hRegion{top:115px;gap:9px}
+ #simple25.hsExplore .hRegion header{display:flex;align-items:center;gap:10px;border-radius:28px;padding:8px 13px;background:#143c34cc}
+ #simple25.hsExplore .hShort button{border-radius:22px;min-height:34px;background:var(--hs-paper);font-weight:600}
+ #simple25.hsExplore #hsJourney{background:#173a33c9;border:0;border-radius:14px;color:white;padding:11px 16px}
+ #simple25.hsExplore #hsJourney li,#simple25.hsExplore #hsJourneyNote{font-size:12px;color:#fff9e7}
+ #simple25.hsExplore #hsJourney li[aria-current]{color:#ffd690}
+ #simple25.hsExplore .hDock{left:auto;right:var(--hs-r);align-items:flex-end;bottom:36px;width:399px}
+ #simple25.hsExplore .hKeys{position:fixed;bottom:31px;left:50%;transform:translateX(-50%);background:#142c27bb;padding:7px 13px;border-radius:22px}
+ #simple25.hsExplore .hTask,#simple25.hsExplore .hSegment{border-radius:19px;padding:12px 14px;background:#fffdf2ed}
+ #simple25.hsExplore .hTask p{font-size:13px}
+ #simple25.hsExplore .hTask button{font-size:14px;min-width:112px}
+ #simple25.hsExplore .hZoom{border-radius:28px}
+ #simple25.hsExplore .hSegmentButtons button{border-radius:22px;min-height:36px}
+ #simple25.hsExplore .hAvatarMark{scale:.8;transform-origin:0 0;opacity:.9}
+ #simple25.hsExplore .hWorldMark{translate:0 -18px}
+}
+@media(max-width:1220px) and (min-width:960px){#simple25.hsExplore .hKeys{left:calc(50% - 90px)}}
+@media(max-width:1020px) and (min-width:960px){#simple25.hsExplore .hKeys{display:none}}
+@media(max-width:959px),(max-height:559px){#simple25.hsExplore .hsInset{right:12px;left:auto;bottom:135px;scale:.7;transform-origin:right bottom}}
+@media(max-width:640px){#simple25.hsExplore .hsInset{display:none}#simple25.hsExplore #hsSky{position:absolute;top:55px;right:0}}

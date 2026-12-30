@@ -1,0 +1,7 @@
+{
+  "reference": 42593508,
+  "candidate": 42619560,
+  "addedBytes": 26052,
+  "addedPercentage": 0.06116425066466924,
+  "basis": "Same portable builder and esbuild 0.25.12. No new image or DEM files, only program and material changes."
+}

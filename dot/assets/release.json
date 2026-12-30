@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "version": "R2",
+  "base": "R2",
+  "studio": "R2HD",
+  "geometry": "Lake02",
+  "assembly": "Walk-02",
+  "studioAssembly": "Studio-02",
+  "webMaterialPacks": [
+    "hi2k"
+  ],
+  "variants": {
+    "su-stele": [
+      "seed",
+      "main"
+    ],
+    "yuhu-jihong": [
+      "main",
+      "craft"
+    ]
+  },
+  "parts": {
+    "windows": "西湖工程-Windows.zip",
+    "core": "西湖工程-核心.zip",
+    "source": "西湖工程-原始地理与素材.zip",
+    "studio": "西湖工程-高清材质与总装.zip",
+    "ultra1": "西湖超清-01-木作与瓦.zip",
+    "ultra2": "西湖超清-02-石材与铺地.zip",
+    "ultra3": "西湖超清-03-墙面与山石.zip",
+    "ultra4": "西湖超清-04-树皮与草地.zip",
+    "ultra5": "西湖超清-05-天空.zip",
+    "film": "西湖漫游-初版原始帧.zip",
+    "filmHD": "西湖漫游-高清原始帧.zip",
+    "renders": "西湖影集-4K母版.zip",
+    "history": "西湖工程-早期底模与版本记录.zip",
+    "win-cache": "西湖工程-Windows离线依赖.zip",
+    "web4k": "西湖网页-4K材质.zip"
+  },
+  "tour": "WalkTour-02",
+  "studioTour": "Tour-02"
+}

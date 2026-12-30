@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "world": "westlake-enu-v1",
+  "assets": {
+    "su-stele": "main",
+    "yuhu-jihong": "craft"
+  }
+}

@@ -1,0 +1,12 @@
+import {Flower2,Snowflake,Trees,Music2,Layers,Footprints,Bird,MapPin,Map as MapIcon,Compass,Route,Sunset,Sun,CloudSun,MoonStar,VolumeX,Volume2,Camera,Maximize,Minimize,CircleHelp,ChevronDown,ChevronRight,Check,X,ArrowRight,Plus,Minus,Play,Pause,UserRound,Eye,EyeOff,Mouse,Download,LocateFixed,Bell,Undo2,Leaf,Flag,Navigation,Focus,Scan,Settings2,ChevronsUp,RotateCcw,Mountain,Ship,CameraOff,SwitchCamera,Move,MapPinned,ArrowUpRight,BookOpen,Landmark} from 'lucide'
+const shapes={flower:Flower2,snow:Snowflake,maple:Trees,music:Music2,layers:Layers,walk:Footprints,air:Bird,pin:MapPin,map:MapIcon,compass:Compass,route:Route,sunset:Sunset,sun:Sun,cloud:CloudSun,moon:MoonStar,muted:VolumeX,audio:Volume2,camera:Camera,fullscreen:Maximize,shrink:Minimize,help:CircleHelp,down:ChevronDown,right:ChevronRight,check:Check,close:X,arrow:ArrowRight,plus:Plus,minus:Minus,play:Play,pause:Pause,person:UserRound,eye:Eye,hide:EyeOff,mouse:Mouse,download:Download,locate:LocateFixed,bell:Bell,return:Undo2,leaf:Leaf,flag:Flag,nav:Navigation,focus:Focus,scan:Scan,settings:Settings2,fast:ChevronsUp,reset:RotateCcw,mountain:Mountain,ship:Ship,noCamera:CameraOff,turn:SwitchCamera,move:Move,chart:MapPinned,jump:ArrowUpRight,book:BookOpen,place:Landmark}
+const special={
+ boat:'<path d="M2 13.5c6 1.6 14 1.6 20-.2-1.3 3-2.7 4.8-5 5.7H7c-2-1-3.8-2.8-5-5.5ZM6 14.2V9m12 5V9M4.1 9c1.8-.6 2.7-3.8 4.4-3.8h7c1.8 0 2.7 3.2 4.4 3.8zM10 14.5V9m4 5.5V9M2 21.7c2.5-1.1 5.3-1.1 7.8-.2 1.3.4 2.8.4 4.2 0 2.7-.9 5.4-.9 8 .2"/>',
+ walk:'<circle cx="13" cy="4" r="1.75"/><path d="M6 13l1.2-4 4.2-2 3 1.4 1.2 3.7 3.8 1.2M11.7 7.5l-1.3 6.2 4 3 1.3 5M10.4 13.7l-1.7 4.2L5 21"/>',
+ pagoda:'<path d="M3 21h18M5 16h14M6 11h12M7 6h10M12 2v2m-6 2q4 0 6-2 2 2 6 2M4.5 11c3 0 5-1 7.5-3 2.7 2 4.5 3 7.5 3M3 16c3 0 6-1 9-3 3 2 6 3 9 3M6 17v4m12-4v4M8 12v2m8-2v2M9.5 7v2m5-2v2M10 21v-2a2 2 0 0 1 4 0v2"/>',
+ bridge:'<path d="M2 12Q12 3.4 22 12M3 8Q12 1 21 8M2 18h5c0-7 10-7 10 0h5M5 7v3m14-3v3M12 4v3M2 21q3-1.4 6 0t6 0 8 0"/>'
+}
+export function icon(name,size=22){
+ const paths=special[name]||(shapes[name]||MapPin).map(([tag,attrs])=>'<'+tag+' '+Object.entries(attrs).map(([k,v])=>k+'="'+v+'"').join(' ')+'/>').join('')
+ return '<svg class="icon i-'+name+'" width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.78" aria-hidden="true">'+paths+'</svg>'
+}

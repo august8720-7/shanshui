@@ -1,0 +1,641 @@
+{
+  "file": "西湖 03#漫游.html",
+  "engine": "143.0.7499.0",
+  "SHA256": "a95f0a383b15a0713eeb98b8a5cd60fbf742698a09b3614c3f001b2ba909f827",
+  "mode": "large",
+  "off": true,
+  "queryString": "",
+  "errors": [],
+  "network": [],
+  "frames": [
+    {
+      "window": [
+        1366,
+        768
+      ],
+      "canvas": [
+        1188,
+        668
+      ],
+      "size": [
+        1366,
+        768
+      ],
+      "gpu": 0,
+      "area": "武状元坊",
+      "mode": "high",
+      "button": "近看门楼\nV",
+      "notice": "",
+      "menu": false,
+      "rects": [
+        {
+          "key": "map",
+          "name": "武状元坊",
+          "seen": true,
+          "box": [
+            43,
+            83,
+            148,
+            110
+          ]
+        },
+        {
+          "key": "sky",
+          "name": "午后",
+          "seen": true,
+          "box": [
+            990,
+            25,
+            1106,
+            69
+          ]
+        },
+        {
+          "key": "sound",
+          "name": "开启环境音",
+          "seen": true,
+          "box": [
+            1117,
+            25,
+            1161,
+            69
+          ]
+        },
+        {
+          "key": "photo",
+          "name": "拍摄照片 (C)",
+          "seen": true,
+          "box": [
+            1172,
+            25,
+            1216,
+            69
+          ]
+        },
+        {
+          "key": "full",
+          "name": "全屏 (F)",
+          "seen": true,
+          "box": [
+            1227,
+            25,
+            1271,
+            69
+          ]
+        },
+        {
+          "key": "help",
+          "name": "操作与设置 (H)",
+          "seen": true,
+          "box": [
+            1282,
+            25,
+            1326,
+            69
+          ]
+        },
+        {
+          "key": "map",
+          "name": "N",
+          "seen": true,
+          "box": [
+            40,
+            595,
+            186,
+            742
+          ]
+        },
+        {
+          "key": "mode",
+          "name": "漫步",
+          "seen": true,
+          "box": [
+            525,
+            659,
+            628,
+            702
+          ]
+        },
+        {
+          "key": "mode",
+          "name": "游船",
+          "seen": true,
+          "box": [
+            631,
+            659,
+            735,
+            702
+          ]
+        },
+        {
+          "key": "mode",
+          "name": "鸟瞰",
+          "seen": true,
+          "box": [
+            738,
+            659,
+            841,
+            702
+          ]
+        },
+        {
+          "key": "follow25",
+          "name": "2.5D",
+          "seen": true,
+          "box": [
+            917,
+            695,
+            964,
+            731
+          ]
+        },
+        {
+          "key": "projection25",
+          "name": "正交",
+          "seen": true,
+          "box": [
+            974,
+            695,
+            1018,
+            731
+          ]
+        },
+        {
+          "key": "view",
+          "name": "近看门楼\nV",
+          "seen": true,
+          "box": [
+            1028,
+            691,
+            1159,
+            735
+          ]
+        },
+        {
+          "key": "map",
+          "name": "景点导览\nM",
+          "seen": true,
+          "box": [
+            1169,
+            690,
+            1326,
+            737
+          ]
+        },
+        {
+          "key": "pearl secondary trail-open",
+          "name": "浴鹄湾导览图\nG",
+          "seen": true,
+          "box": [
+            1160,
+            596,
+            1326,
+            634
+          ]
+        },
+        {
+          "key": "miniRoute",
+          "name": "走到霁虹桥",
+          "seen": true,
+          "box": [
+            1204,
+            640,
+            1326,
+            678
+          ]
+        }
+      ],
+      "over": [],
+      "bytes": 302014,
+      "capture": "0ea667d2d4587900420505d25a524214349820741ab6712f7b66a472d0e2f831",
+      "elapsedMs": 20672,
+      "name": "01-first"
+    },
+    {
+      "window": [
+        1366,
+        768
+      ],
+      "canvas": [
+        1188,
+        668
+      ],
+      "size": [
+        1366,
+        768
+      ],
+      "gpu": 0,
+      "area": "武状元坊",
+      "mode": "shoulder",
+      "button": "平视",
+      "notice": "近身跟随 · 再按 V 看平视",
+      "menu": false,
+      "rects": [
+        {
+          "key": "map",
+          "name": "武状元坊",
+          "seen": true,
+          "box": [
+            43,
+            83,
+            148,
+            110
+          ]
+        },
+        {
+          "key": "sky",
+          "name": "午后",
+          "seen": true,
+          "box": [
+            990,
+            25,
+            1106,
+            69
+          ]
+        },
+        {
+          "key": "sound",
+          "name": "开启环境音",
+          "seen": true,
+          "box": [
+            1117,
+            25,
+            1161,
+            69
+          ]
+        },
+        {
+          "key": "photo",
+          "name": "拍摄照片 (C)",
+          "seen": true,
+          "box": [
+            1172,
+            25,
+            1216,
+            69
+          ]
+        },
+        {
+          "key": "full",
+          "name": "全屏 (F)",
+          "seen": true,
+          "box": [
+            1227,
+            25,
+            1271,
+            69
+          ]
+        },
+        {
+          "key": "help",
+          "name": "操作与设置 (H)",
+          "seen": true,
+          "box": [
+            1282,
+            25,
+            1326,
+            69
+          ]
+        },
+        {
+          "key": "map",
+          "name": "N",
+          "seen": true,
+          "box": [
+            40,
+            595,
+            186,
+            742
+          ]
+        },
+        {
+          "key": "mode",
+          "name": "漫步",
+          "seen": true,
+          "box": [
+            525,
+            659,
+            628,
+            702
+          ]
+        },
+        {
+          "key": "mode",
+          "name": "游船",
+          "seen": true,
+          "box": [
+            631,
+            659,
+            735,
+            702
+          ]
+        },
+        {
+          "key": "mode",
+          "name": "鸟瞰",
+          "seen": true,
+          "box": [
+            738,
+            659,
+            841,
+            702
+          ]
+        },
+        {
+          "key": "follow25",
+          "name": "2.5D",
+          "seen": true,
+          "box": [
+            1024,
+            695,
+            1069,
+            731
+          ]
+        },
+        {
+          "key": "view",
+          "name": "平视",
+          "seen": true,
+          "box": [
+            1079,
+            691,
+            1159,
+            735
+          ]
+        },
+        {
+          "key": "map",
+          "name": "景点导览\nM",
+          "seen": true,
+          "box": [
+            1169,
+            690,
+            1326,
+            737
+          ]
+        },
+        {
+          "key": "pearl secondary trail-open",
+          "name": "浴鹄湾导览图\nG",
+          "seen": true,
+          "box": [
+            1160,
+            596,
+            1326,
+            634
+          ]
+        },
+        {
+          "key": "miniRoute",
+          "name": "走到霁虹桥",
+          "seen": true,
+          "box": [
+            1204,
+            640,
+            1326,
+            678
+          ]
+        }
+      ],
+      "over": [],
+      "bytes": 299919,
+      "capture": "1d1bb468191bbdd1c37075c4c698e1dedc7de89ae80aecdb3e4f5de50c9dea8a",
+      "elapsedMs": 26372,
+      "name": "02-shoulder"
+    },
+    {
+      "window": [
+        1366,
+        768
+      ],
+      "canvas": [
+        1188,
+        668
+      ],
+      "size": [
+        1366,
+        768
+      ],
+      "gpu": 0,
+      "area": "武状元坊",
+      "mode": "eye",
+      "button": "跟随",
+      "notice": "第一人称视角",
+      "menu": false,
+      "rects": [
+        {
+          "key": "map",
+          "name": "武状元坊",
+          "seen": true,
+          "box": [
+            43,
+            83,
+            148,
+            110
+          ]
+        },
+        {
+          "key": "sky",
+          "name": "午后",
+          "seen": true,
+          "box": [
+            990,
+            25,
+            1106,
+            69
+          ]
+        },
+        {
+          "key": "sound",
+          "name": "开启环境音",
+          "seen": true,
+          "box": [
+            1117,
+            25,
+            1161,
+            69
+          ]
+        },
+        {
+          "key": "photo",
+          "name": "拍摄照片 (C)",
+          "seen": true,
+          "box": [
+            1172,
+            25,
+            1216,
+            69
+          ]
+        },
+        {
+          "key": "full",
+          "name": "全屏 (F)",
+          "seen": true,
+          "box": [
+            1227,
+            25,
+            1271,
+            69
+          ]
+        },
+        {
+          "key": "help",
+          "name": "操作与设置 (H)",
+          "seen": true,
+          "box": [
+            1282,
+            25,
+            1326,
+            69
+          ]
+        },
+        {
+          "key": "map",
+          "name": "N",
+          "seen": true,
+          "box": [
+            40,
+            595,
+            186,
+            742
+          ]
+        },
+        {
+          "key": "mode",
+          "name": "漫步",
+          "seen": true,
+          "box": [
+            525,
+            659,
+            628,
+            702
+          ]
+        },
+        {
+          "key": "mode",
+          "name": "游船",
+          "seen": true,
+          "box": [
+            631,
+            659,
+            735,
+            702
+          ]
+        },
+        {
+          "key": "mode",
+          "name": "鸟瞰",
+          "seen": true,
+          "box": [
+            738,
+            659,
+            841,
+            702
+          ]
+        },
+        {
+          "key": "follow25",
+          "name": "2.5D",
+          "seen": true,
+          "box": [
+            1024,
+            695,
+            1069,
+            731
+          ]
+        },
+        {
+          "key": "view",
+          "name": "跟随",
+          "seen": true,
+          "box": [
+            1079,
+            691,
+            1159,
+            735
+          ]
+        },
+        {
+          "key": "map",
+          "name": "景点导览\nM",
+          "seen": true,
+          "box": [
+            1169,
+            690,
+            1326,
+            737
+          ]
+        },
+        {
+          "key": "pearl secondary trail-open",
+          "name": "浴鹄湾导览图\nG",
+          "seen": true,
+          "box": [
+            1160,
+            596,
+            1326,
+            634
+          ]
+        },
+        {
+          "key": "miniRoute",
+          "name": "走到霁虹桥",
+          "seen": true,
+          "box": [
+            1204,
+            640,
+            1326,
+            678
+          ]
+        }
+      ],
+      "over": [],
+      "bytes": 288154,
+      "capture": "267a0d923ee3ec5001e3ac1f672c6d1bc01b635a670c55f26b558f2465631319",
+      "elapsedMs": 31319,
+      "name": "03-human"
+    }
+  ],
+  "checks": [
+    [
+      "01-first actual WebGL2",
+      true
+    ],
+    [
+      "01-first nonempty image",
+      true
+    ],
+    [
+      "direct first screen",
+      true
+    ],
+    [
+      "02-shoulder actual WebGL2",
+      true
+    ],
+    [
+      "02-shoulder nonempty image",
+      true
+    ],
+    [
+      "03-human actual WebGL2",
+      true
+    ],
+    [
+      "03-human nonempty image",
+      true
+    ],
+    [
+      "screen changed at each mode",
+      true
+    ],
+    [
+      "zero errors",
+      true
+    ],
+    [
+      "no network",
+      true
+    ]
+  ]
+}

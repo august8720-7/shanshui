@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,">
+<title>本机绘制间隔 · 西湖漫游</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;overflow:hidden;background:#e3e8dc;color:#173b32}
+body{height:100vh;height:100dvh;display:grid;grid-template-rows:minmax(0,1fr) auto;font:14px/1.55 "Microsoft YaHei","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+main{position:relative;overflow:hidden;background:radial-gradient(ellipse at 60% 83%,#507568,#234c43 56%,#153731);display:grid;place-items:center;color:#fffcef}
+main:before,main:after{content:"";position:absolute;border:1px solid #d2e8d23b;width:120%;height:90%;bottom:-57%;border-radius:50%;transform:rotate(-5deg);pointer-events:none}
+main:after{height:70%;bottom:-45%;transform:rotate(7deg)}
+header{width:min(570px,88%);z-index:1;max-height:100%;overflow:auto;padding:18px 0}
+header b{letter-spacing:.16em;font-size:12px;color:#f5d9a2}h1{font:600 clamp(24px,4vw,44px)/1.18 serif;letter-spacing:.04em;margin:.42em 0}
+header p{color:#dbe6db;margin:.7em 0;font-size:15px}
+#bars{width:100%;height:5px;background:#d7dfcf;grid-column:1/-1;overflow:hidden}
+#bar{display:block;width:100%;height:100%;background:#b87d3e;transform-origin:left;transform:scaleX(0)}
+#scene{width:100%;height:100%;display:block;border:0;z-index:2;position:absolute;inset:0;background:#e3e8dc}
+#scene[hidden],header[hidden]{display:none}
+footer{background:#faf9f0}
+.wrap{padding:12px clamp(12px,2vw,35px) 13px}
+.flex,.run,.score{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.flex{justify-content:space-between;gap:12px}.run{gap:7px}
+strong{font:600 19px/1.16 serif;letter-spacing:.025em;white-space:nowrap}
+button,select{background:#f8f8ee;color:inherit;border:1px solid #aebbad;border-radius:6px;font:inherit;padding:7px 9px;min-height:37px}
+button{cursor:pointer;font-weight:600}button:hover{background:#e0e9de}
+button:disabled,select:disabled{opacity:.56;cursor:default}
+button:focus-visible,select:focus-visible{outline:2px solid #b06e29;outline-offset:2px}
+#run{background:#1b5241;color:white;border-color:#174334;padding-inline:15px}
+#run:hover{background:#296e54}
+.score{border-bottom:1px solid #d7dfd1;padding:9px 0 7px;gap:6px 16px}
+.score div{white-space:nowrap;color:#536559;font-size:12px}
+.score i{font:600 17px/1.15 system-ui;color:#173b32;margin-left:6px}
+#scope{font-size:12px;color:#506256;max-width:100%;margin:6px 0 0}
+#state{font-weight:600;color:#8d5b27}
+@media(max-width:950px){strong{display:none}.flex{gap:6px}.score{gap:4px 12px}}
+@media(max-width:620px),(max-height:620px){.wrap{padding:6px 10px 8px}.score{padding:5px 0}.score i{font-size:14px}select,button{padding:4px;min-height:30px;font-size:13px}.score div{font-size:12px}#scope{margin-top:4px}#intro p{font-size:13px}}
+@media(max-height:440px){#explainer{display:none}.score{border:0}#scope{display:none}}
+/* x-monitor: never change the game's viewport when the numbers grow. */
+.score{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px 10px;padding:6px 0}
+.score div{min-width:0;font-size:12px}
+.score i{display:block;margin:0;line-height:1.22;min-height:1.22em;letter-spacing:-.015em;font-size:16px}
+#state{min-width:141px;text-align:right;white-space:nowrap}
+#scope{min-height:1.55em}
+@media(max-width:960px){.score i{font-size:14px}#state{text-align:left}}
+@media(max-width:800px){.score i{font-size:13px}.score{gap:3px 6px}}
+@media(max-width:697px){.score{grid-template-columns:repeat(3,minmax(0,1fr))}#scope{min-height:3.1em}}
+@media(max-width:367px){.score i{font-size:12px}#scope{min-height:4.65em}.score div{letter-spacing:-.03em}}
+@media(max-height:440px){.score{padding:3px 0}}
+</style></head>
+<body>
+<main><header id="intro">
+<b>西湖漫游　/　DOT 03</b><h1>这台电脑，适合哪档画质？</h1>
+<p>选同一条路线，先测「自动」，再用「高」对照。点击开始后，画面会自动前进。准备 3 秒后再开始计时。请保持窗口在前台，别打开地图或切换窗口。</p>
+<p id="explainer">优先比较 95 分位间隔，越低越稳。只读取原版主循环的绘制时刻，不测显卡耗时或屏幕实际刷新。记录只留在本页，按需保存。</p></header>
+<iframe id="scene" title="西湖漫游原版" allow="fullscreen" hidden></iframe></main>
+<footer><div id="bars"><span id="bar"></span></div><div class="wrap">
+<div class="flex"><strong>西湖 · 本机检查</strong>
+<div class="run"><select id="path" aria-label="游线"><option value="yuhu">浴鹄湾步行</option><option value="su">苏堤步行</option><option value="bridges">六桥水路</option><option value="gate">门楼自由操作</option></select>
+<select id="quality" aria-label="画质"><option value="auto">自动</option><option value="high">高</option><option value="eco">节能</option></select>
+<select id="span" aria-label="采样时长"><option value="10">10 秒</option><option value="30" selected>30 秒</option><option value="60">60 秒</option></select>
+<button id="run">开始测量</button><button id="save" disabled>保存 JSON</button></div>
+<span id="state" role="status">等待开始</span></div>
+<div class="score"><div>中位间隔<i id="mid">—</i></div><div>95 分位<i id="slow">—</i></div><div>超过 50 ms<i id="long">—</i></div><div>绘制提交 / 秒<i id="rate">—</i></div><div>缓冲区<i id="buffer">—</i></div><div>分辨率限制样本<i id="adapt">—</i></div></div>
+<p id="scope">原版文件逐字节校验通过。10 秒适合试跑，30 秒以上便于比较。ESC 可结束当前测量。</p>
+</div></footer>
+<script type="module">
+import {summary,sample} from './metrics.mjs'
+const $=id=>document.getElementById(id)
+const show=(id,v)=>{$(id).textContent=v}
+let busy=false,rows=[],report=null,warmup,begin,deadline,lastDisplay=0,previousSize,token=0,firstWindow=null
+function status(text,why){show('state',text);show('scope',why)}
+function progress(f){$('bar').style.transform='scaleX('+Math.min(1,Math.max(0,f))+')'}
+function stop(text,why){
+ token++;busy=false;status(text,why)
+ $('run').textContent='再测一次'
+ for(const k of ['path','quality','span'])$(k).disabled=false
+ $('save').disabled=!report
+}
+function cancel(){if(busy){report=null;stop('已中止','这次数据不纳入对照。请保持窗口大小与画质不变，再测一次。')}}
+function view(data){
+ if(!data)return
+ const v=(n,s='')=>n===null?'样本少':n+s
+ show('mid',v(data.medianMs,' ms'));show('slow',v(data.p95Ms,' ms'));show('rate',data.drawsPerSecond)
+ show('long',data.over50+' / '+data.validIntervals)
+ show('buffer',Object.keys(data.renderSizes).at(-1)+(Object.keys(data.renderSizes).length>1?' 等':''))
+ show('adapt',data.limitedSamples+' / '+data.observations)
+}
+let domWidth,domHeight
+function start(){
+ if(busy){cancel();return}
+ const stamp=++token,duration=Number($('span').value)*1000,path=$('path').value,quality=$('quality').value
+ const frame=$('scene')
+ const state=new URLSearchParams({studio:'live',quality,season:'autumn',time:'afternoon',camera:'25d'})
+ if(path==='gate')state.set('view',path);else state.set('tour',path)
+ rows=[];report=null;lastDisplay=0;firstWindow=null
+ busy=true;progress(0)
+ for(const k of ['path','quality','span','save'])$(k).disabled=true
+ for(const k of ['mid','slow','long','rate','buffer','adapt'])show(k,'—')
+ $('run').textContent='中止测量'
+ status('正在装入西湖','开场解包、编译和预热不计入间隔样本。实时游线沿用原项目的快览步速。')
+ $('intro').hidden=true;frame.hidden=false
+ const target='/lake?'+state
+ const boot=performance.now()
+ const watch=()=>{
+  if(stamp!==token)return
+  if(performance.now()-boot>120000){stop('启动超时','请先确认浏览器启用了硬件加速和 WebGL 2，然后重试。');return}
+  const w=frame.contentWindow
+  if(w?.dev&&w.dev.framePacer&&w.document.body.dataset.ready==='true'&&w.location.pathname==='/lake'){
+   frame.focus()
+   const app=w.dev
+   firstWindow=app
+   warmup=performance.now()
+   previousSize=null
+   w.addEventListener('keydown',e=>{if(stamp===token&&e.key==='Escape')cancel()})
+   w.requestAnimationFrame(collect)
+  }else requestAnimationFrame(watch)
+ }
+ function collect(){
+  if(stamp!==token)return
+  const w=frame.contentWindow
+  if(!w||w.dev!==firstWindow||w.dev.ui?.modal||w.dev.ui?.taking||document.hidden){cancel();return}
+  const game=w.dev
+  const fragment=sample(game)
+  const age=performance.now()-warmup
+  if(!fragment||age<3000){
+   show('state','准备中 · '+Math.max(1,Math.ceil((3000-age)/1000))+' 秒')
+   if(age>45000){stop('没有可用画面','当前没有可用的绘制事件，检查 WebGL 2。');return}
+   w.requestAnimationFrame(collect);return
+  }
+  if(!previousSize){
+   domWidth=w.innerWidth;domHeight=w.innerHeight
+   previousSize=domWidth+'x'+domHeight
+   begin=fragment.t;deadline=begin+duration
+   status('采样中',game.R.soft?'检测到软件渲染，只能作为功能检查。':'取主循环实际绘制请求间隔，未测显卡完成时间或显示器刷新。')
+  }
+  if(previousSize!==w.innerWidth+'x'+w.innerHeight||game.R.quality!==quality){cancel();return}
+  const last=rows.at(-1)
+  if(!last||last.frame!==fragment.frame){
+   if(last&&fragment.t<=last.t){cancel();return}
+   rows.push(fragment)
+   if(!lastDisplay||fragment.t-lastDisplay>500){
+    lastDisplay=fragment.t
+    progress((fragment.t-begin)/duration)
+    show('state','采样中 · 剩 '+Math.max(0,Math.ceil((deadline-fragment.t)/1000))+' 秒')
+    view(summary(rows))
+   }
+  }
+  if(age>duration+90000){stop('渲染未推进','没有足够的绘制间隔，检查图形加速与浏览器状态。');return}
+  if(fragment.t<deadline){w.requestAnimationFrame(collect);return}
+  const data=summary(rows)
+  progress(1);view(data)
+  report={schema:1,release:'WestLake-Dot03',route:path,query:state.toString(),requestedSeconds:duration/1000,softwareDetected:!!game.R.soft,
+   note:'Render request cadence, not GPU duration or screen-presented FPS. First 3 seconds excluded. Default authored tour speed. No names or device identifiers.',
+   cssViewport:[domWidth,domHeight],summary:data,
+   samples:rows.map(({t,...f})=>({elapsedMs:Math.round((t-begin)*1000)/1000,...f}))}
+  const tags=[game.R.soft?'软件渲染，仅作功能复核。':'未检测到软件标识。',domWidth+'×'+domHeight+' 视口。']
+  if(data.validIntervals<20)tags.push('少于 20 个连续间隔，不列 95 分位。')
+  if(data.unobserved)tags.push('漏观 '+data.unobserved+' 次绘制，不插值。')
+  tags.push('中位数和 95 分位只算连续观测。不是 GPU 耗时或实显帧率。')
+  stop('已测 '+(data.elapsedMs/1000).toFixed(1)+' 秒',tags.join(''))
+ }
+ frame.onload=()=>{
+  if(stamp!==token)return
+  if(firstWindow){cancel();return}
+  requestAnimationFrame(watch)
+ }
+ frame.src=target
+}
+$('run').onclick=start
+$('save').onclick=()=>{
+ if(!report)return
+ const url=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:'application/json'}))
+ const a=document.createElement('a');a.href=url;a.download='WestLake-Dot03-'+report.route+'-'+report.summary.qualities[0]+'.json';a.click()
+ setTimeout(()=>URL.revokeObjectURL(url),4000)
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)cancel()})
+document.addEventListener('keydown',e=>{if(e.key==='Escape')cancel()})
+</script></body></html>

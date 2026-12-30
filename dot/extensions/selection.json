@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "world": "westlake-enu-v1",
+  "assets": {
+    "yuhu-jihong": {"variant": "WebSplit01", "near": 152, "far": 650},
+    "su-stele": {"variant": "WebSplit01", "near": 106, "far": 490},
+    "su-yingbo": {"variant": "Letter01", "near": 85, "far": 420},
+    "su-suolan": {"variant": "Letter01", "near": 85, "far": 420},
+    "su-wangshan": {"variant": "Letter01", "near": 85, "far": 420},
+    "su-yadi": {"variant": "Letter01", "near": 85, "far": 420},
+    "su-dongpu": {"variant": "Letter01", "near": 85, "far": 420},
+    "su-kuahong": {"variant": "Letter01", "near": 85, "far": 420}
+  }
+}

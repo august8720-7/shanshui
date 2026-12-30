@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fcfcf9">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <title>山水之间 · 黄山与西湖｜3D 漫游作品集</title>
+  <meta name="description" content="从黄山的松间石阶到西湖的水岸柳荫。选一处风景，在浏览器里开始一段 3D 漫游。">
+  <meta property="og:title" content="山水之间 · 3D 漫游作品集">
+  <meta property="og:description" content="走进黄山与西湖，选一个起点，沿山路和湖岸慢慢走。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <style>@font-face{font-family:Landscape;src:url("./media/landscape.woff") format("woff");font-style:normal;font-weight:700;font-display:swap}
+:root{
+  color-scheme:light;
+  --ivory:#fcfcf9;--ink:#10342e;--text:#24443b;--subtle:#4c635b;
+  --edge:clamp(1.5rem,4.65vw,6.5rem);
+  --display:Landscape,"Songti SC","Noto Serif CJK SC","Source Han Serif SC",SimSun,serif;
+  font:100%/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  color:var(--ink);background:var(--ivory);-webkit-text-size-adjust:100%;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+*{box-sizing:border-box}
+body,h1,h2,p,form{margin:0}
+html:has(dialog[open]){overflow:hidden}
+body{
+  min-height:100vh;min-height:100svh;
+  display:grid;grid-template-rows:auto 1fr auto;
+  padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom);
+}
+button,input{font:inherit;color:inherit}
+button{min-width:44px;min-height:44px;background:none;cursor:pointer;padding:0;border:0;appearance:none;touch-action:manipulation}
+button[hidden]{display:none!important}
+a{color:inherit;text-underline-offset:.22em}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #b54d39;outline-offset:3px}
+::selection{background:#bbd6cb;color:#112f25}
+.masthead,.identity,nav,#share,footer,.sources,.copy-row,.naming,.cta,.solid{display:flex;align-items:center}
+.masthead,footer{
+  padding-left:max(env(safe-area-inset-left),var(--edge));
+  padding-right:max(env(safe-area-inset-right),var(--edge));justify-content:space-between;
+}
+.masthead{column-gap:1.125rem;min-height:clamp(4.875rem,10svh,6.25rem);padding-block:.75rem}
+.identity{column-gap:.8rem}
+.identity img{width:2.4rem;height:2.4rem}
+h1,h2{font-family:var(--display);font-weight:700}
+h1{font-size:clamp(1.5rem,1.9vw,1.925rem);line-height:1.14;letter-spacing:.075em;white-space:nowrap}
+.subtitle{color:var(--subtle);font-size:.875rem;letter-spacing:.1em;padding:.25em 0 0 .55rem}
+nav{column-gap:clamp(1.35rem,2.2vw,2.75rem);font-size:.9375rem;font-weight:500}
+#share{gap:.45rem;justify-content:center}
+#share svg{width:1.27em;height:1.27em}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px}
+.scene{
+  position:relative;isolation:isolate;overflow:hidden;
+  display:flex;align-items:flex-end;justify-content:flex-start;
+  min-height:30rem;min-width:0;
+  text-decoration:none;color:white;background:#2d5146;
+  padding:clamp(3rem,8svh,7.25rem) var(--edge);
+  -webkit-tap-highlight-color:transparent;
+}
+.scene picture,.scene picture img,.scene::after{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.scene picture{z-index:-2}
+.scene picture img{display:block;object-fit:cover;object-position:var(--focus,50% 50%);transform:scale(1.001);transition:transform 1s cubic-bezier(.2,.66,.24,1)}
+.summit{--focus:37% 45%;background:#40677c}
+.water{--focus:57% 5%}
+.water picture{overflow:hidden}
+.water picture img{left:-4.5%;right:auto;width:112%}
+@media(min-width:761px) and (max-aspect-ratio:1/1){.water{--focus:64% 5%}}
+.scene::after{content:"";z-index:-1;
+  background:
+    radial-gradient(ellipse 95% 60% at 0% 95%,rgba(5,23,24,.36),rgba(7,20,18,0) 93%),
+    linear-gradient(0deg,rgba(6,24,21,.76),rgba(7,23,22,.51) 22%,rgba(6,23,21,.14) 52%,transparent 74%);
+}
+.scene:focus-visible{outline:3px solid white;outline-offset:-8px}
+.caption{max-width:100%}
+.naming{flex-wrap:wrap;align-items:baseline;gap:.625rem 1.45rem}
+.naming h2{margin-left:-.042em;font-size:clamp(4.1rem,min(6.6vw,10.25svh),8rem);line-height:1.16;letter-spacing:.066em}
+.naming span{font-family:Georgia,"Times New Roman","Noto Serif",serif;font-weight:400;font-size:clamp(.9375rem,1.24vw,1.1875rem);letter-spacing:.17em;text-transform:uppercase}
+.caption p{font-size:clamp(1rem,1.18vw,1.25rem);margin-top:1rem;letter-spacing:.05em;line-height:1.75;text-wrap:pretty}
+.naming,.caption p{text-shadow:0 1px 14px #0218125e}
+.cta,.solid{
+  display:inline-flex;justify-content:center;gap:.625rem;line-height:1.2;
+  min-height:3.1875rem;padding:.75rem 1.45rem;border-radius:3rem;
+  font-size:1rem;font-weight:600;letter-spacing:.065em;
+}
+.cta{
+  background:var(--ivory);color:var(--ink);margin-top:clamp(1.4rem,3.5svh,2.25rem);
+  transition:background .23s,color .23s,box-shadow .3s,transform .25s;
+}
+.cta svg{width:1.4rem;height:1.4rem;flex-shrink:0}
+.scene:active .cta{transform:scale(.975)}
+footer{min-height:3.375rem;font-size:.8125rem;line-height:1.45;color:var(--subtle);column-gap:1rem;padding-block:.25rem}
+.invitation{letter-spacing:.045em}
+.sources{gap:clamp(1rem,2vw,2rem)}
+.sources a{text-decoration:none}
+.sources button{color:var(--ink);font-weight:500}
+dialog{
+  width:min(32rem,calc(100% - 2rem));margin:auto;padding:0;
+  max-height:calc(100vh - 3rem);max-height:calc(100dvh - 3rem - env(safe-area-inset-bottom) - env(safe-area-inset-top));
+  border:none;border-radius:1.4rem;background:var(--ivory);color:var(--text);
+  box-shadow:0 1.5rem 6rem #061e1a38;overscroll-behavior:contain;
+}
+dialog::backdrop{background:rgba(4,20,18,.64);backdrop-filter:blur(5px)}
+.sheet{position:relative;padding:clamp(1.5rem,4vw,2.55rem)}
+.sheet h2{color:var(--ink);font-size:1.875rem;letter-spacing:.05em;line-height:1.4;margin-bottom:1.25rem;padding-right:2.25rem}
+.sheet p{line-height:1.85}
+.sheet p+p,.sheet .legal{margin-top:1rem}
+.sheet a{color:#045d50}
+.sheet .quiet{font-size:.9375rem;color:var(--subtle);line-height:1.73}
+.sheet .legal{font-size:.8125rem;line-height:1.68;color:var(--subtle)}
+.legal p{line-height:1.56}
+.close{position:absolute;right:1rem;top:1rem;border-radius:50%}
+.close::before,.close::after{content:"";position:absolute;top:calc(50% - 1px);left:calc(50% - 10px);width:20px;height:2px;background:currentColor;border-radius:1px;transform:rotate(45deg)}
+.close::after{transform:rotate(-45deg)}
+.solid{background:var(--ink);color:#fff;min-height:2.875rem;padding:.8rem 1.15rem;white-space:nowrap}
+.sheet form .solid{margin-top:1.625rem}
+.copy-row{gap:.6rem;margin:1rem 0}
+input{width:100%;min-width:0;flex:1 1 auto;border:1px solid #a3b0a9;border-radius:.55rem;background:white;padding:.65rem .75rem;line-height:1.35}
+#result{min-height:3.3em}
+@media (hover:hover) and (pointer:fine){
+  nav button:hover,.sources a:hover,.sources button:hover{color:#9e3b2c}
+  .sources a:hover,.sources button:hover{text-decoration:underline;text-underline-offset:.22em}
+  .scene:hover picture img{transform:scale(1.042)}
+  .scene:hover .cta,.scene:focus-visible .cta{background:white;box-shadow:0 .4rem 2rem #0e281c38;transform:translateY(-2px)}
+  .solid:hover{background:#235448}
+  .close:hover{background:#ecf0ec}
+}
+@media (min-width:761px) and (max-width:940px){
+  .naming{column-gap:1rem}
+  .naming span{font-size:.875rem}
+  .caption p{letter-spacing:0}
+}
+@media (max-height:650px) and (min-width:761px){
+  .scene{min-height:21.5rem;padding-block:2.15rem}
+  .masthead{min-height:4rem;padding-block:.45rem}
+  .naming h2{font-size:3.7rem}
+  .caption p{margin-top:.65rem}
+  .cta{min-height:2.875rem;margin-top:1.15rem}
+  footer{min-height:2.875rem;padding-block:0}
+}
+@media (max-width:760px){
+  :root{--edge:clamp(1.1875rem,5.8vw,2.45rem)}
+  .masthead{min-height:4.4rem;gap:.5rem;padding-block:.625rem}
+  .identity{display:grid;grid-template-columns:auto auto;align-content:center;gap:.24rem .55rem}
+  .identity img{width:2.22rem;height:2.22rem;grid-row:1/3}
+  h1{font-size:1.35rem}
+  .subtitle{font-size:.75rem;line-height:1;letter-spacing:.07em;padding:0}
+  nav{font-size:.875rem;gap:1rem}
+  #share svg{width:1.28rem;height:1.28rem}
+  main{grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(2,1fr)}
+  .scene{min-height:17.25rem;padding-block:clamp(1.4rem,3.85svh,2.55rem)}
+  .summit{--focus:42% 52%}
+  .water{--focus:56% 5%}
+  .scene::after{
+    background:
+      radial-gradient(ellipse 102% 52% at 2% 92%,rgba(4,21,17,.37),transparent 91%),
+      linear-gradient(0deg,rgba(4,24,18,.8),rgba(4,26,19,.5) 26%,rgba(5,22,19,.25) 49%,transparent 80%);
+  }
+  .naming{gap:.3rem .925rem}
+  .naming h2{font-size:clamp(2.85rem,6.75svh,3.875rem);letter-spacing:.05em}
+  .naming span{font-size:.875rem;letter-spacing:.145em}
+  .caption p{font-size:1rem;letter-spacing:.015em;margin-top:.55rem;line-height:1.5}
+  .cta{min-height:2.75rem;margin-top:1.1rem;gap:.51rem;font-size:.9375rem;padding:.6rem 1.05rem}
+  .cta svg{width:1.26rem;height:1.26rem}
+  footer{min-height:3rem;padding-block:0;font-size:.75rem}
+  .invitation{display:none}
+  .sources{width:100%;justify-content:space-between;gap:.5rem}
+  .sources button{flex-shrink:0}
+  .sheet .close{top:.9rem;right:.75rem}
+  .sheet h2{font-size:1.6rem}
+}
+@media (max-width:480px){
+  nav{gap:.6rem}
+  #share{justify-content:flex-end}
+  #share span{display:none}
+}
+@media (max-width:360px){
+  :root{--edge:1rem}
+  .identity img{width:1.86rem;height:1.86rem}
+  h1{font-size:1.2rem}
+  .scene{min-height:15.75rem}
+  .naming h2{font-size:2.7rem}
+  .caption p{letter-spacing:0}
+  .sources>span{max-width:14rem}
+  .sheet{padding:1.3rem}
+  .copy-row{flex-direction:column;align-items:stretch}
+}
+@media (max-width:760px) and (orientation:landscape) and (min-width:610px){
+  .masthead{min-height:3.5rem;padding-block:.25rem}
+  main{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:1fr}
+  .scene{min-height:16.5rem;padding:1.25rem}
+  .naming h2{font-size:2.5rem}
+  .naming span{font-size:.8125rem}
+  .caption p{letter-spacing:0}
+  .cta{margin-top:.8rem}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;scroll-behavior:auto!important;animation:none!important}
+  .scene:hover picture img,.scene:hover .cta,.scene:active .cta{transform:none}
+}
+@media(forced-colors:active){
+  .scene,.cta,.solid{border:1px solid ButtonText}
+  .scene::after{display:none}
+  .caption{background:Canvas;color:CanvasText}
+  .close::before,.close::after{background:ButtonText}
+}
+
+  /* Two full-bleed 4:3 originals. Only the CSS viewport crops them. */
+  .scene.summit{--focus:73% 30%}
+  .scene.water{--focus:68% 28%}
+  .scene.water picture img{left:0;right:0;width:100%}
+  @media(max-width:760px){
+    .scene.summit{--focus:69% 22%}
+    .scene.water{--focus:64% 22%}
+  }
+  @media(min-width:761px) and (max-aspect-ratio:1/1){
+    .scene.summit{--focus:77% 34%}
+    .scene.water{--focus:80% 33%}
+  }
+  @media(max-height:510px) and (min-width:1280px){
+    .scene.summit,.scene.water{--focus:70% 19%}
+  }
+</style>
+  <script defer src="./gallery.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="identity">
+      <img src="./mark.svg" width="38" height="38" alt="">
+      <h1>山水之间</h1>
+      <span class="subtitle">3D 漫游作品集</span>
+    </div>
+    <nav aria-label="作品集">
+      <button class="note-button" data-open="note" aria-haspopup="dialog">创作手记</button>
+      <button id="share" aria-haspopup="dialog" aria-label="分享作品集">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+          <circle cx="5.25" cy="12" r="2.65"/><circle cx="18" cy="5.05" r="2.65"/><circle cx="18" cy="18.95" r="2.65"/>
+          <path d="m7.6 10.7 8.05-4.4M7.6 13.3l8.05 4.4"/>
+        </svg><span>分享</span>
+      </button>
+    </nav>
+  </header>
+  <main aria-label="选择一处风景">
+    <a class="scene summit" data-place="huangshan" href="./huangshan/" aria-labelledby="mount-name mount-action" aria-describedby="mount-text">
+      <picture>
+        <source media="(max-width: 760px)" type="image/avif" srcset="./media/huangshan-compact.avif?v=5036a7a1d9eb">
+        <source media="(max-width: 760px)" type="image/webp" srcset="./media/huangshan-compact.webp?v=543a693e3d21">
+        <source type="image/avif" srcset="./media/huangshan.avif?v=2414ea6c3f17">
+        <img width="1152" height="864" src="./media/huangshan.webp?v=f9f6d31b5c9c" decoding="async" fetchpriority="high" alt="晨光越过黄山的峰脊，苍松从岩壁探向云海。">
+      </picture>
+      <div class="caption">
+        <div class="naming"><h2 id="mount-name">黄山</h2><span lang="en">Huangshan</span></div>
+        <p id="mount-text">拾级而上，回望松林间的层层山脊。</p>
+        <span class="cta">
+          <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true">
+            <path d="M2 22 11.6 5l5.1 9.1M12.7 21.9 20 10l6 12H2M8.8 10.1l2.9 1.6L14 9.6"/>
+            <circle cx="20.5" cy="5.1" r="1.6" fill="currentColor" stroke="none"/>
+          </svg>
+          <span id="mount-action">走进黄山</span>
+        </span>
+      </div>
+    </a>
+    <a class="scene water" data-place="westlake" href="./westlake/" aria-labelledby="lake-name lake-action" aria-describedby="lake-text">
+      <picture>
+        <source media="(max-width: 760px)" type="image/avif" srcset="./media/westlake-compact.avif?v=81248f3d90bb">
+        <source media="(max-width: 760px)" type="image/webp" srcset="./media/westlake-compact.webp?v=9f954e6eceea">
+        <source type="image/avif" srcset="./media/westlake.avif?v=206acba903d7">
+        <img width="1152" height="864" src="./media/westlake.webp?v=660107a91aba" decoding="async" fetchpriority="high" alt="集贤亭临水，斜阳照亮瓦檐和湖边的柳枝。">
+      </picture>
+      <div class="caption">
+        <div class="naming"><h2 id="lake-name">西湖</h2><span lang="en">West Lake</span></div>
+        <p id="lake-text">沿柳荫慢走，去集贤亭看一场日落。</p>
+        <span class="cta">
+          <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true">
+            <path d="M2 14.7q12-15 24 0M2 19q12-14.8 24 0M7 10.1v4M14 7.2v4M21 10.1v4M2 22q3.1-2.4 6 0t6 0 6 0 6 0"/>
+          </svg>
+          <span id="lake-action">走进西湖</span>
+        </span>
+      </div>
+    </a>
+  </main>
+  <footer>
+    <span class="invitation">浏览器内体验，无需登录</span>
+    <div class="sources"><span>© <a href="https://www.openstreetmap.org/copyright" rel="noreferrer">OpenStreetMap contributors</a> · Copernicus</span><button data-open="credits" aria-haspopup="dialog">资料与许可</button></div>
+  </footer>
+  <dialog id="note" aria-labelledby="note-title">
+    <div class="sheet">
+      <form method="dialog"><button class="close" aria-label="关闭创作手记" autofocus></button></form>
+      <h2 id="note-title">创作手记</h2>
+      <p>在地图上，一条细线就能把两个地点连起来。可真正走在路上，要爬一段石阶，穿过一片树荫，有时还想停下来，看看身后。</p>
+      <p>在黄山，沿石阶往上走，看看身后的云谷有多深。到了西湖，沿石堤散步，看柳枝和它在水里的倒影。</p>
+      <p class="quiet">两段作品都在浏览器里实时渲染。封面为 AI 创作的意境图。地形和景物经过艺术处理，不能用作实地导航。</p>
+      <p class="quiet">3D 需要支持 WebGL 2 的浏览器，轻量内容无需图形加速。</p>
+      <form method="dialog"><button class="solid">回到作品集</button></form>
+    </div>
+  </dialog>
+  <dialog id="share-card" aria-labelledby="share-title">
+    <div class="sheet">
+      <form method="dialog"><button class="close" autofocus aria-label="关闭分享"></button></form>
+      <h2 id="share-title">分享作品集</h2>
+      <label for="public-url">黄山与西湖的共同入口</label>
+      <div class="copy-row"><input id="public-url" type="url" readonly spellcheck="false"><button id="copy" class="solid">复制链接</button></div>
+      <p id="result" role="status" class="quiet">复制后就可以把网址发给朋友。</p>
+    </div>
+  </dialog>
+  <dialog id="credits" aria-labelledby="credits-title">
+    <div class="sheet">
+      <form method="dialog"><button class="close" autofocus aria-label="关闭资料与许可"></button></form>
+      <h2 id="credits-title">资料与许可</h2>
+      <p>两张封面为 AI 生成的风景意境图，并非实景照片或游玩截图。进入作品后看到的是浏览器实时渲染的 3D 场景。</p>
+      <p><a href="./huangshan/sources.html">黄山地景与许可</a> · <a href="./westlake/LICENSES.html">西湖漫游运行画面与许可</a></p>
+      <p>地理数据 © <a href="https://www.openstreetmap.org/copyright" rel="noreferrer">OpenStreetMap contributors</a>，按 <a href="https://opendatacommons.org/licenses/odbl/1-0/" rel="noreferrer">ODbL 1.0</a> 提供。两处场景的部分地表纹理及西湖的天空来自 <a href="https://polyhaven.com/license" rel="noreferrer">Poly Haven</a>（CC0）。标题使用 <a href="./media/OFL.txt">Noto Serif CJK SC 字形子集（OFL 1.1）</a>。</p>
+      <p class="quiet">黄山地形参考 Copernicus DEM，西湖地形和卫星影像参考 Copernicus DEM 与 Sentinel-2。原始数据提供方不为应用效果负责，也未为本作品背书。</p>
+      <div class="legal" lang="en">
+        <p>Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>
+        <p>Produced using Copernicus WorldDEM-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>
+        <p>Contains modified Copernicus Sentinel data (2026).</p>
+      </div>
+      <form method="dialog"><button class="solid">回到作品集</button></form>
+    </div>
+  </dialog>
+</body>
+</html>

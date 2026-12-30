@@ -1,0 +1,709 @@
+{
+  "file": "西湖 03#漫游.html",
+  "engine": "143.0.7499.0",
+  "SHA256": "a95f0a383b15a0713eeb98b8a5cd60fbf742698a09b3614c3f001b2ba909f827",
+  "mode": "touchtour",
+  "off": true,
+  "queryString": "",
+  "errors": [],
+  "network": [],
+  "frames": [
+    {
+      "window": [
+        390,
+        844
+      ],
+      "canvas": [
+        339,
+        734
+      ],
+      "size": [
+        390,
+        844
+      ],
+      "gpu": 0,
+      "area": "武状元坊",
+      "mode": "high",
+      "button": "近看门楼",
+      "notice": "",
+      "menu": false,
+      "rects": [
+        {
+          "key": "map",
+          "name": "武状元坊",
+          "seen": true,
+          "box": [
+            17,
+            52,
+            105,
+            76
+          ]
+        },
+        {
+          "key": "sky",
+          "name": "午后",
+          "seen": true,
+          "box": [
+            187,
+            15,
+            259,
+            49
+          ]
+        },
+        {
+          "key": "sound",
+          "name": "开启环境音",
+          "seen": true,
+          "box": [
+            264,
+            15,
+            298,
+            49
+          ]
+        },
+        {
+          "key": "photo",
+          "name": "拍摄照片 (C)",
+          "seen": true,
+          "box": [
+            303,
+            15,
+            337,
+            49
+          ]
+        },
+        {
+          "key": "help",
+          "name": "操作与设置 (H)",
+          "seen": true,
+          "box": [
+            342,
+            15,
+            376,
+            49
+          ]
+        },
+        {
+          "key": "map",
+          "name": "N",
+          "seen": true,
+          "box": [
+            14,
+            96,
+            98,
+            180
+          ]
+        },
+        {
+          "key": "mode",
+          "name": "漫步",
+          "seen": true,
+          "box": [
+            74,
+            778,
+            155,
+            818
+          ]
+        },
+        {
+          "key": "mode",
+          "name": "游船",
+          "seen": true,
+          "box": [
+            155,
+            778,
+            235,
+            818
+          ]
+        },
+        {
+          "key": "mode",
+          "name": "鸟瞰",
+          "seen": true,
+          "box": [
+            235,
+            778,
+            316,
+            818
+          ]
+        },
+        {
+          "key": "follow25",
+          "name": "2.5D",
+          "seen": true,
+          "box": [
+            225,
+            707,
+            271,
+            750
+          ]
+        },
+        {
+          "key": "projection25",
+          "name": "正交",
+          "seen": true,
+          "box": [
+            279,
+            707,
+            325,
+            750
+          ]
+        },
+        {
+          "key": "view",
+          "name": "近看门楼",
+          "seen": true,
+          "box": [
+            225,
+            656,
+            325,
+            699
+          ]
+        },
+        {
+          "key": "map",
+          "name": "景点导览 (M)",
+          "seen": true,
+          "box": [
+            333,
+            656,
+            376,
+            699
+          ]
+        },
+        {
+          "key": "pearl secondary trail-open",
+          "name": "浴鹄湾导览图",
+          "seen": true,
+          "box": [
+            255,
+            561,
+            376,
+            599
+          ]
+        },
+        {
+          "key": "miniRoute",
+          "name": "走到霁虹桥",
+          "seen": true,
+          "box": [
+            271,
+            606,
+            376,
+            644
+          ]
+        },
+        {
+          "key": "boost",
+          "name": "快走",
+          "seen": true,
+          "box": [
+            333,
+            707,
+            376,
+            750
+          ]
+        }
+      ],
+      "over": [],
+      "bytes": 104614,
+      "capture": "288306c7d58c0297b3364f55af8c14e5d4dc8badea37db1bb8826bf17942b1d1",
+      "elapsedMs": 21166,
+      "name": "01-first"
+    },
+    {
+      "window": [
+        390,
+        844
+      ],
+      "canvas": [
+        339,
+        734
+      ],
+      "size": [
+        390,
+        844
+      ],
+      "gpu": 0,
+      "area": "武状元坊",
+      "mode": "high",
+      "button": "近看门楼",
+      "notice": "",
+      "menu": true,
+      "rects": [
+        {
+          "key": "basemap",
+          "name": "卫星图",
+          "seen": true,
+          "box": [
+            47,
+            33,
+            122,
+            62
+          ]
+        },
+        {
+          "key": "center",
+          "name": "定位到当前位置",
+          "seen": true,
+          "box": [
+            336,
+            277,
+            366,
+            307
+          ]
+        },
+        {
+          "key": "expandMap",
+          "name": "放大地图",
+          "seen": true,
+          "box": [
+            336,
+            312,
+            366,
+            342
+          ]
+        },
+        {
+          "key": "contractMap",
+          "name": "缩小地图",
+          "seen": true,
+          "box": [
+            336,
+            347,
+            366,
+            377
+          ]
+        },
+        {
+          "key": "fit",
+          "name": "显示全湖",
+          "seen": true,
+          "box": [
+            336,
+            382,
+            366,
+            412
+          ]
+        },
+        {
+          "key": "visited",
+          "name": "十景印记 0 / 10",
+          "seen": true,
+          "box": [
+            249,
+            453,
+            360,
+            482
+          ]
+        },
+        {
+          "key": "chosen",
+          "name": "景点直达",
+          "seen": true,
+          "box": [
+            30,
+            497,
+            195,
+            529
+          ]
+        },
+        {
+          "key": "",
+          "name": "自动游览",
+          "seen": true,
+          "box": [
+            195,
+            497,
+            360,
+            529
+          ]
+        },
+        {
+          "key": "close",
+          "name": "关闭地图",
+          "seen": true,
+          "box": [
+            335,
+            32,
+            369,
+            66
+          ]
+        }
+      ],
+      "over": [],
+      "bytes": 93063,
+      "capture": "0a16273739f86b65b0923d5bb7a7af9f145bc28d4b81efd2bee2c3536acfae6b",
+      "elapsedMs": 22242,
+      "name": "02-map"
+    },
+    {
+      "window": [
+        390,
+        844
+      ],
+      "canvas": [
+        339,
+        734
+      ],
+      "size": [
+        390,
+        844
+      ],
+      "gpu": 0,
+      "area": "集贤亭",
+      "mode": "high",
+      "button": "看集贤亭",
+      "notice": "",
+      "menu": false,
+      "rects": [
+        {
+          "key": "map",
+          "name": "集贤亭",
+          "seen": true,
+          "box": [
+            17,
+            52,
+            91,
+            76
+          ]
+        },
+        {
+          "key": "sky",
+          "name": "午后",
+          "seen": true,
+          "box": [
+            187,
+            15,
+            259,
+            49
+          ]
+        },
+        {
+          "key": "sound",
+          "name": "开启环境音",
+          "seen": true,
+          "box": [
+            264,
+            15,
+            298,
+            49
+          ]
+        },
+        {
+          "key": "photo",
+          "name": "拍摄照片 (C)",
+          "seen": true,
+          "box": [
+            303,
+            15,
+            337,
+            49
+          ]
+        },
+        {
+          "key": "help",
+          "name": "操作与设置 (H)",
+          "seen": true,
+          "box": [
+            342,
+            15,
+            376,
+            49
+          ]
+        },
+        {
+          "key": "north",
+          "name": "朝北",
+          "seen": true,
+          "box": [
+            14,
+            217,
+            54,
+            257
+          ]
+        },
+        {
+          "key": "map",
+          "name": "N",
+          "seen": true,
+          "box": [
+            14,
+            96,
+            98,
+            180
+          ]
+        },
+        {
+          "key": "mode",
+          "name": "漫步",
+          "seen": true,
+          "box": [
+            74,
+            778,
+            155,
+            818
+          ]
+        },
+        {
+          "key": "mode",
+          "name": "游船",
+          "seen": true,
+          "box": [
+            155,
+            778,
+            235,
+            818
+          ]
+        },
+        {
+          "key": "mode",
+          "name": "鸟瞰",
+          "seen": true,
+          "box": [
+            235,
+            778,
+            316,
+            818
+          ]
+        },
+        {
+          "key": "follow25",
+          "name": "2.5D",
+          "seen": true,
+          "box": [
+            225,
+            707,
+            271,
+            750
+          ]
+        },
+        {
+          "key": "projection25",
+          "name": "正交",
+          "seen": true,
+          "box": [
+            279,
+            707,
+            325,
+            750
+          ]
+        },
+        {
+          "key": "view",
+          "name": "看集贤亭",
+          "seen": true,
+          "box": [
+            225,
+            656,
+            325,
+            699
+          ]
+        },
+        {
+          "key": "map",
+          "name": "景点导览 (M)",
+          "seen": true,
+          "box": [
+            333,
+            656,
+            376,
+            699
+          ]
+        },
+        {
+          "key": "boost",
+          "name": "快走",
+          "seen": true,
+          "box": [
+            333,
+            707,
+            376,
+            750
+          ]
+        }
+      ],
+      "over": [],
+      "bytes": 81624,
+      "capture": "72e7c9fc3a7a2055a56b1807da5de845294907766345992ffc15a052f1575b33",
+      "elapsedMs": 24192,
+      "name": "03-Ji"
+    }
+  ],
+  "checks": [
+    [
+      "01-first actual WebGL2",
+      true
+    ],
+    [
+      "01-first nonempty image",
+      true
+    ],
+    [
+      "direct first screen",
+      true
+    ],
+    [
+      "31 destinations",
+      true
+    ],
+    [
+      "Jixian available",
+      true
+    ],
+    [
+      "02-map actual WebGL2",
+      true
+    ],
+    [
+      "02-map nonempty image",
+      true
+    ],
+    [
+      "03-Ji actual WebGL2",
+      true
+    ],
+    [
+      "03-Ji nonempty image",
+      true
+    ],
+    [
+      "selected location",
+      true
+    ],
+    [
+      "zero errors",
+      true
+    ],
+    [
+      "no network",
+      true
+    ]
+  ],
+  "choices": [
+    {
+      "n": "chang",
+      "title": "长桥公园\n双投桥畔，隔湖望雷峰塔"
+    },
+    {
+      "n": "yuhu",
+      "title": "浴鹄湾\n从南岸回望霁虹桥与临水长廊"
+    },
+    {
+      "n": "su",
+      "title": "苏堤 · 苏堤春晓\n穿过堤畔垂柳，登上压堤桥"
+    },
+    {
+      "n": "baybridge",
+      "title": "霁虹桥\n在浴鹄湾的折桥上慢走"
+    },
+    {
+      "n": "duan",
+      "title": "断桥残雪\n沿白堤向孤山方向散步"
+    },
+    {
+      "n": "lei",
+      "title": "雷峰夕照\n在夕照山近看八面五层的雷峰塔"
+    },
+    {
+      "n": "moon",
+      "title": "三潭印月\n乘船到三座石塔之间，切换月夜赏灯"
+    },
+    {
+      "n": "lotus",
+      "title": "曲院风荷\n贴着荷塘的岸线看花与水榭"
+    },
+    {
+      "n": "fish",
+      "title": "花港观鱼\n从红鱼池畔的曲桥看游鱼"
+    },
+    {
+      "n": "willow",
+      "title": "柳浪闻莺\n穿过临水的柳林，远望湖中三岛"
+    },
+    {
+      "n": "ping",
+      "title": "平湖秋月\n从孤山东南角望向外西湖"
+    },
+    {
+      "n": "bell",
+      "title": "南屏晚钟\n在南屏山下听一声晚钟"
+    },
+    {
+      "n": "peaks",
+      "title": "双峰插云\n在洪春桥寻碑，再从湖上远眺南北高峰"
+    },
+    {
+      "n": "bai",
+      "title": "白堤\n经过锦带桥，向断桥方向看湖"
+    },
+    {
+      "n": "bao",
+      "title": "保俶塔\n在宝石山上看细长的砖塔"
+    },
+    {
+      "n": "hu",
+      "title": "湖心亭\n登岛寻亭，四面环水"
+    },
+    {
+      "n": "island",
+      "title": "小瀛洲\n在湖中之湖走九曲桥"
+    },
+    {
+      "n": "ruan",
+      "title": "阮公墩\n去林木掩映的小岛看湖"
+    },
+    {
+      "n": "ji",
+      "title": "集贤亭\n在湖滨看水上亭与远山"
+    },
+    {
+      "n": "west",
+      "title": "杨公堤\n到西里湖岸看看两侧水景"
+    },
+    {
+      "n": "wushan",
+      "title": "城隍阁\n从吴山登阁，看老城和西湖交界"
+    },
+    {
+      "n": "yue",
+      "title": "岳王庙\n从北山街走进山门前的院落"
+    },
+    {
+      "n": "xiling",
+      "title": "西泠桥\n从慕才亭旁过桥，前往孤山"
+    },
+    {
+      "n": "fountain",
+      "title": "湖滨音乐喷泉\n到三公园，点亮虚拟夜场，打开环境音听配乐"
+    },
+    {
+      "n": "stele",
+      "title": "御碑亭\n走到压堤桥边，近看苏堤春晓题字"
+    },
+    {
+      "n": "renfeng",
+      "title": "仁风亭\n跨虹桥与东浦桥之间的临湖小亭"
+    },
+    {
+      "n": "lang",
+      "title": "霁虹桥西廊\n从西廊进桥，在转折处看水"
+    },
+    {
+      "n": "wuzhuang",
+      "title": "武状元坊\n沿南岸走到牌坊下\n当前位置"
+    },
+    {
+      "n": "court",
+      "title": "子久草堂\n从西岸的竹林小径走向花窗"
+    },
+    {
+      "n": "field-gate",
+      "title": "武状元坊站\n经过公交站，去浴鹄湾的长廊\n已游"
+    },
+    {
+      "n": "field-map",
+      "title": "苏堤导览图\n从北端看全程六桥的位置与次序"
+    }
+  ]
+}

@@ -1,0 +1,1175 @@
+{
+  "errors": [],
+  "alerts": [],
+  "steps": [
+    {
+      "layer": "yuhu",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/marina.js",
+        "../field/dot03-heritage/pavilions.js"
+      ],
+      "flag": "\"yuhu\":false"
+    },
+    {
+      "layer": "yuhu",
+      "fitting": "fixtures:yuhu",
+      "src": [
+        "../field/dot03-heritage/furniture.js",
+        "../field/dot03-heritage/cedar.js"
+      ],
+      "flag": "fittings:{\"fixtures:yuhu\":false}"
+    },
+    {
+      "layer": "lang",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/marina.js"
+      ],
+      "flag": "\"lang\":false"
+    },
+    {
+      "layer": "baybridge",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/bridges.js",
+        "../field/dot03-heritage/rail.js",
+        "../field/dot03-heritage/course.js"
+      ],
+      "flag": "\"baybridge\":false"
+    },
+    {
+      "layer": "field-gate",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/stops.js"
+      ],
+      "flag": "\"field-gate\":false"
+    },
+    {
+      "layer": "field-gate",
+      "fitting": "field-gate",
+      "src": [
+        "../field/dot03-heritage/stops.js"
+      ],
+      "flag": "fittings:{\"field-gate\":false}"
+    },
+    {
+      "layer": "field-gate",
+      "fitting": "field-opposite",
+      "src": [
+        "../field/dot03-heritage/stops.js"
+      ],
+      "flag": "fittings:{\"field-opposite\":false}"
+    },
+    {
+      "layer": "wuzhuang",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/gateway.js"
+      ],
+      "flag": "\"wuzhuang\":false"
+    },
+    {
+      "layer": "wuzhuang",
+      "fitting": "wuzhuang-eave",
+      "src": [
+        "../field/dot03-heritage/gateway.js",
+        "../field/dot03-heritage/porch.js"
+      ],
+      "flag": "fittings:{\"wuzhuang-eave\":false}"
+    },
+    {
+      "layer": "wuzhuang",
+      "fitting": "stone:wuzhuang",
+      "src": [
+        "../field/dot03-heritage/inlays.js",
+        "../field/dot03-heritage/course.js",
+        "../field/dot03-heritage/stone.js"
+      ],
+      "flag": "fittings:{\"stone:wuzhuang\":false}"
+    },
+    {
+      "layer": "court",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/gateway.js"
+      ],
+      "flag": "\"court\":false"
+    },
+    {
+      "layer": "court",
+      "fitting": "vault:315",
+      "src": [
+        "../field/dot03-heritage/vaults.js",
+        "../field/dot03-heritage/stone.js"
+      ],
+      "flag": "fittings:{\"vault:315\":false}"
+    },
+    {
+      "layer": "court",
+      "fitting": "walkway:315",
+      "src": [
+        "../field/dot03-heritage/vaults.js",
+        "../field/dot03-heritage/rail.js",
+        "../field/dot03-heritage/course.js"
+      ],
+      "flag": "fittings:{\"walkway:315\":false}"
+    },
+    {
+      "layer": "su",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/bridges.js",
+        "../field/dot03-heritage/rail.js",
+        "../field/dot03-heritage/course.js"
+      ],
+      "flag": "\"su\":false"
+    },
+    {
+      "layer": "su",
+      "fitting": "su-yingbo",
+      "src": [
+        "../field/dot03-heritage/bridges.js",
+        "../field/dot03-heritage/rail.js",
+        "../field/dot03-heritage/course.js"
+      ],
+      "flag": "fittings:{\"su-yingbo\":false}"
+    },
+    {
+      "layer": "su",
+      "fitting": "su-suolan",
+      "src": [
+        "../field/dot03-heritage/bridges.js",
+        "../field/dot03-heritage/rail.js",
+        "../field/dot03-heritage/course.js"
+      ],
+      "flag": "fittings:{\"su-suolan\":false}"
+    },
+    {
+      "layer": "su",
+      "fitting": "su-wangshan",
+      "src": [
+        "../field/dot03-heritage/bridges.js",
+        "../field/dot03-heritage/rail.js",
+        "../field/dot03-heritage/course.js"
+      ],
+      "flag": "fittings:{\"su-wangshan\":false}"
+    },
+    {
+      "layer": "su",
+      "fitting": "su-yadi",
+      "src": [
+        "../field/dot03-heritage/bridges.js",
+        "../field/dot03-heritage/rail.js",
+        "../field/dot03-heritage/course.js"
+      ],
+      "flag": "fittings:{\"su-yadi\":false}"
+    },
+    {
+      "layer": "su",
+      "fitting": "su-dongpu",
+      "src": [
+        "../field/dot03-heritage/bridges.js",
+        "../field/dot03-heritage/rail.js",
+        "../field/dot03-heritage/course.js"
+      ],
+      "flag": "fittings:{\"su-dongpu\":false}"
+    },
+    {
+      "layer": "su",
+      "fitting": "su-kuahong",
+      "src": [
+        "../field/dot03-heritage/bridges.js",
+        "../field/dot03-heritage/rail.js",
+        "../field/dot03-heritage/course.js"
+      ],
+      "flag": "fittings:{\"su-kuahong\":false}"
+    },
+    {
+      "layer": "su",
+      "fitting": "side:酿叶亭",
+      "src": [
+        "../field/dot03-heritage/secondary.js",
+        "../field/dot03-heritage/pavilions.js"
+      ],
+      "flag": "fittings:{\"side:酿叶亭\":false}"
+    },
+    {
+      "layer": "su",
+      "fitting": "field-record",
+      "src": [
+        "../field/dot03-heritage/stops.js"
+      ],
+      "flag": "fittings:{\"field-record\":false}"
+    },
+    {
+      "layer": "su",
+      "fitting": "field-dawn",
+      "src": [
+        "../field/dot03-heritage/stops.js"
+      ],
+      "flag": "fittings:{\"field-dawn\":false}"
+    },
+    {
+      "layer": "su",
+      "fitting": "field-lotus",
+      "src": [
+        "../field/dot03-heritage/stops.js"
+      ],
+      "flag": "fittings:{\"field-lotus\":false}"
+    },
+    {
+      "layer": "su",
+      "fitting": "fixtures:11",
+      "src": [
+        "../field/dot03-heritage/furniture.js",
+        "../field/dot03-heritage/cedar.js"
+      ],
+      "flag": "fittings:{\"fixtures:11\":false}"
+    },
+    {
+      "layer": "su",
+      "fitting": "fixtures:136",
+      "src": [
+        "../field/dot03-heritage/furniture.js",
+        "../field/dot03-heritage/cedar.js"
+      ],
+      "flag": "fittings:{\"fixtures:136\":false}"
+    },
+    {
+      "layer": "su",
+      "fitting": "fixtures:138",
+      "src": [
+        "../field/dot03-heritage/furniture.js",
+        "../field/dot03-heritage/cedar.js"
+      ],
+      "flag": "fittings:{\"fixtures:138\":false}"
+    },
+    {
+      "layer": "su",
+      "fitting": "fixtures:139",
+      "src": [
+        "../field/dot03-heritage/furniture.js",
+        "../field/dot03-heritage/cedar.js"
+      ],
+      "flag": "fittings:{\"fixtures:139\":false}"
+    },
+    {
+      "layer": "su",
+      "fitting": "fixtures:142",
+      "src": [
+        "../field/dot03-heritage/furniture.js",
+        "../field/dot03-heritage/cedar.js"
+      ],
+      "flag": "fittings:{\"fixtures:142\":false}"
+    },
+    {
+      "layer": "su",
+      "fitting": "fixtures:144",
+      "src": [
+        "../field/dot03-heritage/furniture.js",
+        "../field/dot03-heritage/cedar.js"
+      ],
+      "flag": "fittings:{\"fixtures:144\":false}"
+    },
+    {
+      "layer": "su",
+      "fitting": "fixtures:150",
+      "src": [
+        "../field/dot03-heritage/furniture.js",
+        "../field/dot03-heritage/cedar.js"
+      ],
+      "flag": "fittings:{\"fixtures:150\":false}"
+    },
+    {
+      "layer": "su",
+      "fitting": "fixtures:2137",
+      "src": [
+        "../field/dot03-heritage/furniture.js",
+        "../field/dot03-heritage/cedar.js"
+      ],
+      "flag": "fittings:{\"fixtures:2137\":false}"
+    },
+    {
+      "layer": "su",
+      "fitting": "edging:138",
+      "src": [
+        "../field/dot03-heritage/edging.js"
+      ],
+      "flag": "fittings:{\"edging:138\":false}"
+    },
+    {
+      "layer": "stele",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/pavilions.js",
+        "../field/dot03-heritage/paint.js"
+      ],
+      "flag": "\"stele\":false"
+    },
+    {
+      "layer": "stele",
+      "fitting": "stone:stele",
+      "src": [
+        "../field/dot03-heritage/inlays.js",
+        "../field/dot03-heritage/course.js",
+        "../field/dot03-heritage/stone.js"
+      ],
+      "flag": "fittings:{\"stone:stele\":false}"
+    },
+    {
+      "layer": "renfeng",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/pavilions.js",
+        "../field/dot03-heritage/paint.js"
+      ],
+      "flag": "\"renfeng\":false"
+    },
+    {
+      "layer": "field-map",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/stops.js"
+      ],
+      "flag": "\"field-map\":false"
+    },
+    {
+      "layer": "lotus",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/shore.js",
+        "../field/dot03-heritage/pavilions.js",
+        "../field/dot03-heritage/paint.js",
+        "../field/dot03-heritage/cane.js"
+      ],
+      "flag": "\"lotus\":false"
+    },
+    {
+      "layer": "lotus",
+      "fitting": "vault:1399",
+      "src": [
+        "../field/dot03-heritage/vaults.js",
+        "../field/dot03-heritage/stone.js"
+      ],
+      "flag": "fittings:{\"vault:1399\":false}"
+    },
+    {
+      "layer": "lotus",
+      "fitting": "walkway:1399",
+      "src": [
+        "../field/dot03-heritage/vaults.js",
+        "../field/dot03-heritage/rail.js",
+        "../field/dot03-heritage/course.js"
+      ],
+      "flag": "fittings:{\"walkway:1399\":false}"
+    },
+    {
+      "layer": "west",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/bridges.js",
+        "../field/dot03-heritage/rail.js",
+        "../field/dot03-heritage/course.js"
+      ],
+      "flag": "\"west\":false"
+    },
+    {
+      "layer": "west",
+      "fitting": "side:三台阁",
+      "src": [
+        "../field/dot03-heritage/secondary.js",
+        "../field/dot03-heritage/pavilions.js"
+      ],
+      "flag": "fittings:{\"side:三台阁\":false}"
+    },
+    {
+      "layer": "west",
+      "fitting": "vault:278",
+      "src": [
+        "../field/dot03-heritage/vaults.js",
+        "../field/dot03-heritage/stone.js"
+      ],
+      "flag": "fittings:{\"vault:278\":false}"
+    },
+    {
+      "layer": "west",
+      "fitting": "vault:279",
+      "src": [
+        "../field/dot03-heritage/vaults.js",
+        "../field/dot03-heritage/stone.js"
+      ],
+      "flag": "fittings:{\"vault:279\":false}"
+    },
+    {
+      "layer": "west",
+      "fitting": "vault:282",
+      "src": [
+        "../field/dot03-heritage/vaults.js",
+        "../field/dot03-heritage/stone.js"
+      ],
+      "flag": "fittings:{\"vault:282\":false}"
+    },
+    {
+      "layer": "west",
+      "fitting": "vault:283",
+      "src": [
+        "../field/dot03-heritage/vaults.js",
+        "../field/dot03-heritage/stone.js"
+      ],
+      "flag": "fittings:{\"vault:283\":false}"
+    },
+    {
+      "layer": "fish",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/bridges.js",
+        "../field/dot03-heritage/rail.js",
+        "../field/dot03-heritage/course.js",
+        "../field/dot03-heritage/pavilions.js"
+      ],
+      "flag": "\"fish\":false"
+    },
+    {
+      "layer": "fish",
+      "fitting": "side:藏山阁",
+      "src": [
+        "../field/dot03-heritage/secondary.js",
+        "../field/dot03-heritage/pavilions.js"
+      ],
+      "flag": "fittings:{\"side:藏山阁\":false}"
+    },
+    {
+      "layer": "duan",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/bridges.js",
+        "../field/dot03-heritage/rail.js",
+        "../field/dot03-heritage/course.js"
+      ],
+      "flag": "\"duan\":false"
+    },
+    {
+      "layer": "duan",
+      "fitting": "side:圣塘闸亭",
+      "src": [
+        "../field/dot03-heritage/secondary.js",
+        "../field/dot03-heritage/pavilions.js"
+      ],
+      "flag": "fittings:{\"side:圣塘闸亭\":false}"
+    },
+    {
+      "layer": "duan",
+      "fitting": "vault:121",
+      "src": [
+        "../field/dot03-heritage/vaults.js",
+        "../field/dot03-heritage/stone.js"
+      ],
+      "flag": "fittings:{\"vault:121\":false}"
+    },
+    {
+      "layer": "bai",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/bridges.js",
+        "../field/dot03-heritage/rail.js",
+        "../field/dot03-heritage/course.js"
+      ],
+      "flag": "\"bai\":false"
+    },
+    {
+      "layer": "bai",
+      "fitting": "fixtures:10",
+      "src": [
+        "../field/dot03-heritage/furniture.js",
+        "../field/dot03-heritage/cedar.js"
+      ],
+      "flag": "fittings:{\"fixtures:10\":false}"
+    },
+    {
+      "layer": "bai",
+      "fitting": "fixtures:120",
+      "src": [
+        "../field/dot03-heritage/furniture.js",
+        "../field/dot03-heritage/cedar.js"
+      ],
+      "flag": "fittings:{\"fixtures:120\":false}"
+    },
+    {
+      "layer": "bai",
+      "fitting": "fixtures:122",
+      "src": [
+        "../field/dot03-heritage/furniture.js",
+        "../field/dot03-heritage/cedar.js"
+      ],
+      "flag": "fittings:{\"fixtures:122\":false}"
+    },
+    {
+      "layer": "bai",
+      "fitting": "fixtures:133",
+      "src": [
+        "../field/dot03-heritage/furniture.js",
+        "../field/dot03-heritage/cedar.js"
+      ],
+      "flag": "fittings:{\"fixtures:133\":false}"
+    },
+    {
+      "layer": "bai",
+      "fitting": "edging:133",
+      "src": [
+        "../field/dot03-heritage/edging.js"
+      ],
+      "flag": "fittings:{\"edging:133\":false}"
+    },
+    {
+      "layer": "bai",
+      "fitting": "vault:119",
+      "src": [
+        "../field/dot03-heritage/vaults.js",
+        "../field/dot03-heritage/stone.js"
+      ],
+      "flag": "fittings:{\"vault:119\":false}"
+    },
+    {
+      "layer": "ping",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/shore.js",
+        "../field/dot03-heritage/pavilions.js"
+      ],
+      "flag": "\"ping\":false"
+    },
+    {
+      "layer": "bao",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/towers.js",
+        "../field/dot03-heritage/ashlar.js"
+      ],
+      "flag": "\"bao\":false"
+    },
+    {
+      "layer": "bao",
+      "fitting": "stone:bao",
+      "src": [
+        "../field/dot03-heritage/inlays.js",
+        "../field/dot03-heritage/course.js",
+        "../field/dot03-heritage/stone.js"
+      ],
+      "flag": "fittings:{\"stone:bao\":false}"
+    },
+    {
+      "layer": "yue",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/towers.js"
+      ],
+      "flag": "\"yue\":false"
+    },
+    {
+      "layer": "yue",
+      "fitting": "stone:yue",
+      "src": [
+        "../field/dot03-heritage/inlays.js",
+        "../field/dot03-heritage/course.js",
+        "../field/dot03-heritage/stone.js"
+      ],
+      "flag": "fittings:{\"stone:yue\":false}"
+    },
+    {
+      "layer": "yue",
+      "fitting": "side:风雨亭",
+      "src": [
+        "../field/dot03-heritage/secondary.js",
+        "../field/dot03-heritage/pavilions.js"
+      ],
+      "flag": "fittings:{\"side:风雨亭\":false}"
+    },
+    {
+      "layer": "yue",
+      "fitting": "transition:610",
+      "src": [
+        "../field/dot03-heritage/edging.js"
+      ],
+      "flag": "fittings:{\"transition:610\":false}"
+    },
+    {
+      "layer": "xiling",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/bridges.js",
+        "../field/dot03-heritage/rail.js",
+        "../field/dot03-heritage/course.js",
+        "../field/dot03-heritage/pavilions.js"
+      ],
+      "flag": "\"xiling\":false"
+    },
+    {
+      "layer": "xiling",
+      "fitting": "side:观乐楼",
+      "src": [
+        "../field/dot03-heritage/secondary.js",
+        "../field/dot03-heritage/pavilions.js"
+      ],
+      "flag": "fittings:{\"side:观乐楼\":false}"
+    },
+    {
+      "layer": "xiling",
+      "fitting": "edging:9",
+      "src": [
+        "../field/dot03-heritage/edging.js"
+      ],
+      "flag": "fittings:{\"edging:9\":false}"
+    },
+    {
+      "layer": "xiling",
+      "fitting": "vault:118",
+      "src": [
+        "../field/dot03-heritage/vaults.js",
+        "../field/dot03-heritage/stone.js"
+      ],
+      "flag": "fittings:{\"vault:118\":false}"
+    },
+    {
+      "layer": "moon",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/pavilions.js"
+      ],
+      "flag": "\"moon\":false"
+    },
+    {
+      "layer": "moon",
+      "fitting": "side:我心相印亭",
+      "src": [
+        "../field/dot03-heritage/secondary.js",
+        "../field/dot03-heritage/pavilions.js"
+      ],
+      "flag": "fittings:{\"side:我心相印亭\":false}"
+    },
+    {
+      "layer": "hu",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/pavilions.js",
+        "../field/dot03-heritage/paint.js"
+      ],
+      "flag": "\"hu\":false"
+    },
+    {
+      "layer": "hu",
+      "fitting": "stone:hu",
+      "src": [
+        "../field/dot03-heritage/inlays.js",
+        "../field/dot03-heritage/course.js",
+        "../field/dot03-heritage/stone.js"
+      ],
+      "flag": "fittings:{\"stone:hu\":false}"
+    },
+    {
+      "layer": "island",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/marina.js",
+        "../field/dot03-heritage/pavilions.js"
+      ],
+      "flag": "\"island\":false"
+    },
+    {
+      "layer": "island",
+      "fitting": "side:南舒亭",
+      "src": [
+        "../field/dot03-heritage/secondary.js",
+        "../field/dot03-heritage/pavilions.js"
+      ],
+      "flag": "fittings:{\"side:南舒亭\":false}"
+    },
+    {
+      "layer": "ruan",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/cane.js"
+      ],
+      "flag": "\"ruan\":false"
+    },
+    {
+      "layer": "chang",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/bridges.js",
+        "../field/dot03-heritage/rail.js",
+        "../field/dot03-heritage/course.js"
+      ],
+      "flag": "\"chang\":false"
+    },
+    {
+      "layer": "chang",
+      "fitting": "fixtures:chang",
+      "src": [
+        "../field/dot03-heritage/furniture.js",
+        "../field/dot03-heritage/cedar.js"
+      ],
+      "flag": "fittings:{\"fixtures:chang\":false}"
+    },
+    {
+      "layer": "lei",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/towers.js",
+        "../field/dot03-heritage/ashlar.js"
+      ],
+      "flag": "\"lei\":false"
+    },
+    {
+      "layer": "lei",
+      "fitting": "stone:lei",
+      "src": [
+        "../field/dot03-heritage/inlays.js",
+        "../field/dot03-heritage/course.js",
+        "../field/dot03-heritage/stone.js"
+      ],
+      "flag": "fittings:{\"stone:lei\":false}"
+    },
+    {
+      "layer": "lei",
+      "fitting": "side:四望亭",
+      "src": [
+        "../field/dot03-heritage/secondary.js",
+        "../field/dot03-heritage/pavilions.js"
+      ],
+      "flag": "fittings:{\"side:四望亭\":false}"
+    },
+    {
+      "layer": "lei",
+      "fitting": "fixtures:lei",
+      "src": [
+        "../field/dot03-heritage/furniture.js",
+        "../field/dot03-heritage/cedar.js"
+      ],
+      "flag": "fittings:{\"fixtures:lei\":false}"
+    },
+    {
+      "layer": "bell",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/pavilions.js",
+        "../field/dot03-heritage/towers.js"
+      ],
+      "flag": "\"bell\":false"
+    },
+    {
+      "layer": "bell",
+      "fitting": "stone:bell",
+      "src": [
+        "../field/dot03-heritage/inlays.js",
+        "../field/dot03-heritage/course.js",
+        "../field/dot03-heritage/stone.js"
+      ],
+      "flag": "fittings:{\"stone:bell\":false}"
+    },
+    {
+      "layer": "bell",
+      "fitting": "fixtures:bell",
+      "src": [
+        "../field/dot03-heritage/furniture.js",
+        "../field/dot03-heritage/cedar.js"
+      ],
+      "flag": "fittings:{\"fixtures:bell\":false}"
+    },
+    {
+      "layer": "peaks",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/pavilions.js"
+      ],
+      "flag": "\"peaks\":false"
+    },
+    {
+      "layer": "peaks",
+      "fitting": "stone:peaks",
+      "src": [
+        "../field/dot03-heritage/inlays.js",
+        "../field/dot03-heritage/course.js",
+        "../field/dot03-heritage/stone.js"
+      ],
+      "flag": "fittings:{\"stone:peaks\":false}"
+    },
+    {
+      "layer": "peaks",
+      "fitting": "fixtures:peaks",
+      "src": [
+        "../field/dot03-heritage/furniture.js",
+        "../field/dot03-heritage/cedar.js"
+      ],
+      "flag": "fittings:{\"fixtures:peaks\":false}"
+    },
+    {
+      "layer": "willow",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/cane.js"
+      ],
+      "flag": "\"willow\":false"
+    },
+    {
+      "layer": "ji",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/marina.js",
+        "../field/dot03-heritage/pavilions.js"
+      ],
+      "flag": "\"ji\":false"
+    },
+    {
+      "layer": "wushan",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/towers.js",
+        "../field/dot03-heritage/ashlar.js"
+      ],
+      "flag": "\"wushan\":false"
+    },
+    {
+      "layer": "wushan",
+      "fitting": "stone:wushan",
+      "src": [
+        "../field/dot03-heritage/inlays.js",
+        "../field/dot03-heritage/course.js",
+        "../field/dot03-heritage/stone.js"
+      ],
+      "flag": "fittings:{\"stone:wushan\":false}"
+    },
+    {
+      "layer": "fountain",
+      "fitting": null,
+      "src": [
+        "../field/dot03-heritage/shore.js"
+      ],
+      "flag": "\"fountain\":false"
+    },
+    {
+      "layer": "fountain",
+      "fitting": "stone:fountain",
+      "src": [
+        "../field/dot03-heritage/inlays.js",
+        "../field/dot03-heritage/course.js",
+        "../field/dot03-heritage/stone.js"
+      ],
+      "flag": "fittings:{\"stone:fountain\":false}"
+    },
+    {
+      "layer": "fountain",
+      "fitting": "fixtures:fountain",
+      "src": [
+        "../field/dot03-heritage/furniture.js",
+        "../field/dot03-heritage/cedar.js"
+      ],
+      "flag": "fittings:{\"fixtures:fountain\":false}"
+    },
+    {
+      "layer": "fountain",
+      "fitting": "quay:0",
+      "src": [
+        "../field/dot03-heritage/platform.js",
+        "../field/dot03-heritage/cedar.js"
+      ],
+      "flag": "fittings:{\"quay:0\":false}"
+    }
+  ],
+  "links": [
+    "../DOT03.md",
+    "DOT03-WORKSHOP.md",
+    "../field/dot03-heritage/README.md",
+    "../field/dot03-heritage/marina.js",
+    "../field/dot03-heritage/pavilions.js",
+    "../src/main.js",
+    "../field/dot03-heritage/furniture.js",
+    "../field/dot03-heritage/cedar.js",
+    "../field/dot03-heritage/bridges.js",
+    "../field/dot03-heritage/rail.js",
+    "../field/dot03-heritage/course.js",
+    "../field/dot03-heritage/stops.js",
+    "../field/dot03-heritage/gateway.js",
+    "../field/dot03-heritage/porch.js",
+    "../field/dot03-heritage/inlays.js",
+    "../field/dot03-heritage/stone.js",
+    "../field/dot03-heritage/vaults.js",
+    "../field/dot03-heritage/secondary.js",
+    "../field/dot03-heritage/edging.js",
+    "../field/dot03-heritage/paint.js",
+    "../field/dot03-heritage/shore.js",
+    "../field/dot03-heritage/cane.js",
+    "../field/dot03-heritage/towers.js",
+    "../field/dot03-heritage/ashlar.js",
+    "../field/dot03-heritage/platform.js"
+  ],
+  "views": [
+    {
+      "tag": "start",
+      "vw": 1440,
+      "vh": 900,
+      "width": 1440,
+      "o": [],
+      "selected": "整层\nwuzhuang"
+    },
+    {
+      "tag": "gate-all",
+      "vw": 1440,
+      "vh": 900,
+      "width": 1440,
+      "o": [],
+      "selected": "整层\nwuzhuang"
+    },
+    {
+      "tag": "pavilion",
+      "vw": 1440,
+      "vh": 900,
+      "width": 1440,
+      "o": [],
+      "selected": "整层\nhu"
+    },
+    {
+      "tag": "arch",
+      "vw": 1440,
+      "vh": 900,
+      "width": 1440,
+      "o": [],
+      "selected": "桥拱侧石 · 315\nvault:315"
+    },
+    {
+      "tag": "back",
+      "vw": 1440,
+      "vh": 900,
+      "width": 1440,
+      "o": [],
+      "selected": "桥拱侧石 · 315\nvault:315"
+    },
+    {
+      "tag": "su-1280",
+      "vw": 1280,
+      "vh": 720,
+      "width": 1280,
+      "o": [],
+      "selected": "灯椅 · 2137\nfixtures:2137"
+    },
+    {
+      "tag": "contact-1280",
+      "vw": 1280,
+      "vh": 720,
+      "width": 1280,
+      "o": [],
+      "selected": "整层\nruan"
+    },
+    {
+      "tag": "same-1280",
+      "vw": 1280,
+      "vh": 720,
+      "width": 1280,
+      "o": [],
+      "selected": "武状元坊站\nfield-gate"
+    },
+    {
+      "tag": "su-1081",
+      "vw": 1081,
+      "vh": 720,
+      "width": 1081,
+      "o": [],
+      "selected": "灯椅 · 2137\nfixtures:2137"
+    },
+    {
+      "tag": "contact-1081",
+      "vw": 1081,
+      "vh": 720,
+      "width": 1081,
+      "o": [],
+      "selected": "整层\nruan"
+    },
+    {
+      "tag": "same-1081",
+      "vw": 1081,
+      "vh": 720,
+      "width": 1081,
+      "o": [],
+      "selected": "武状元坊站\nfield-gate"
+    },
+    {
+      "tag": "su-960",
+      "vw": 960,
+      "vh": 690,
+      "width": 960,
+      "o": [],
+      "selected": "灯椅 · 2137\nfixtures:2137"
+    },
+    {
+      "tag": "contact-960",
+      "vw": 960,
+      "vh": 690,
+      "width": 960,
+      "o": [],
+      "selected": "整层\nruan"
+    },
+    {
+      "tag": "same-960",
+      "vw": 960,
+      "vh": 690,
+      "width": 960,
+      "o": [],
+      "selected": "武状元坊站\nfield-gate"
+    },
+    {
+      "tag": "su-768",
+      "vw": 768,
+      "vh": 1024,
+      "width": 768,
+      "o": [],
+      "selected": "灯椅 · 2137\nfixtures:2137"
+    },
+    {
+      "tag": "contact-768",
+      "vw": 768,
+      "vh": 1024,
+      "width": 768,
+      "o": [],
+      "selected": "整层\nruan"
+    },
+    {
+      "tag": "same-768",
+      "vw": 768,
+      "vh": 1024,
+      "width": 768,
+      "o": [],
+      "selected": "武状元坊站\nfield-gate"
+    },
+    {
+      "tag": "su-740",
+      "vw": 740,
+      "vh": 520,
+      "width": 740,
+      "o": [],
+      "selected": "灯椅 · 2137\nfixtures:2137"
+    },
+    {
+      "tag": "contact-740",
+      "vw": 740,
+      "vh": 520,
+      "width": 740,
+      "o": [],
+      "selected": "整层\nruan"
+    },
+    {
+      "tag": "same-740",
+      "vw": 740,
+      "vh": 520,
+      "width": 740,
+      "o": [],
+      "selected": "武状元坊站\nfield-gate"
+    },
+    {
+      "tag": "su-690",
+      "vw": 690,
+      "vh": 390,
+      "width": 690,
+      "o": [],
+      "selected": "灯椅 · 2137\nfixtures:2137"
+    },
+    {
+      "tag": "contact-690",
+      "vw": 690,
+      "vh": 390,
+      "width": 690,
+      "o": [],
+      "selected": "整层\nruan"
+    },
+    {
+      "tag": "same-690",
+      "vw": 690,
+      "vh": 390,
+      "width": 690,
+      "o": [],
+      "selected": "武状元坊站\nfield-gate"
+    },
+    {
+      "tag": "su-430",
+      "vw": 430,
+      "vh": 835,
+      "width": 430,
+      "o": [],
+      "selected": "灯椅 · 2137\nfixtures:2137"
+    },
+    {
+      "tag": "contact-430",
+      "vw": 430,
+      "vh": 835,
+      "width": 430,
+      "o": [],
+      "selected": "整层\nruan"
+    },
+    {
+      "tag": "same-430",
+      "vw": 430,
+      "vh": 835,
+      "width": 430,
+      "o": [],
+      "selected": "武状元坊站\nfield-gate"
+    },
+    {
+      "tag": "su-390",
+      "vw": 390,
+      "vh": 844,
+      "width": 390,
+      "o": [],
+      "selected": "灯椅 · 2137\nfixtures:2137"
+    },
+    {
+      "tag": "contact-390",
+      "vw": 390,
+      "vh": 844,
+      "width": 390,
+      "o": [],
+      "selected": "整层\nruan"
+    },
+    {
+      "tag": "same-390",
+      "vw": 390,
+      "vh": 844,
+      "width": 390,
+      "o": [],
+      "selected": "武状元坊站\nfield-gate"
+    },
+    {
+      "tag": "su-320",
+      "vw": 320,
+      "vh": 568,
+      "width": 320,
+      "o": [],
+      "selected": "灯椅 · 2137\nfixtures:2137"
+    },
+    {
+      "tag": "contact-320",
+      "vw": 320,
+      "vh": 568,
+      "width": 320,
+      "o": [],
+      "selected": "整层\nruan"
+    },
+    {
+      "tag": "same-320",
+      "vw": 320,
+      "vh": 568,
+      "width": 320,
+      "o": [],
+      "selected": "武状元坊站\nfield-gate"
+    }
+  ],
+  "hints": [
+    {
+      "states": 96,
+      "near": 33,
+      "panes": 354,
+      "total": 8464512,
+      "invalid": []
+    }
+  ],
+  "summary": "Supplementary static workshop only: CPU-generated drawing index, local file in Chromium with WebGL disabled, not a WebGL game test."
+}

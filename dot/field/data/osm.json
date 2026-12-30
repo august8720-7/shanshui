@@ -1,0 +1,194 @@
+{
+  "license": "© OpenStreetMap contributors, ODbL 1.0 · https://www.openstreetmap.org/copyright",
+  "source": "masters/geo/zhejiang.osm.pbf",
+  "sha256": "7b6e6957fa61beecff3f473d7c237590dd4b4d15643859ae23fe96dbb98a4f83",
+  "nodes": [
+    {
+      "id": 4427428624,
+      "pos": [
+        120.1317871,
+        30.2504698
+      ],
+      "grid": [
+        -982.9916249999116,
+        606.3546790000212
+      ],
+      "tags": {
+        "information": "board",
+        "name": "曲院风荷",
+        "name:en": "Wind and Lotus at the Crooked Courtyard",
+        "name:zh": "曲院风荷",
+        "name:zh-Hans-CN": "曲院风荷",
+        "name:zh-Hant-CN": "曲院風荷",
+        "note": "西湖十景",
+        "note:en": "Ten Scenes of West Lake",
+        "tourism": "information"
+      }
+    },
+    {
+      "id": 4427429072,
+      "pos": [
+        120.1312293,
+        30.2524482
+      ],
+      "grid": [
+        -1036.6798749994998,
+        825.6702109998787
+      ],
+      "tags": {
+        "information": "map",
+        "name": "苏堤",
+        "name:zh": "苏堤",
+        "name:zh-Hans-CN": "苏堤",
+        "name:zh-Hant-CN": "蘇堤",
+        "tourism": "information"
+      }
+    },
+    {
+      "id": 4427429073,
+      "pos": [
+        120.138808,
+        30.2328108
+      ],
+      "grid": [
+        -307.2299999998585,
+        -1351.2337660001858
+      ],
+      "tags": {
+        "information": "board",
+        "name": "苏堤六桥修缮记",
+        "name:zh": "苏堤六桥修缮记",
+        "name:zh-Hans-CN": "苏堤六桥修缮记",
+        "name:zh-Hant-CN": "蘇堤六橋修繕記",
+        "tourism": "information"
+      }
+    },
+    {
+      "id": 4427429074,
+      "pos": [
+        120.1332642,
+        30.2461187
+      ],
+      "grid": [
+        -840.8207499996756,
+        124.01348849991695
+      ],
+      "tags": {
+        "check_date": "2021-07-04",
+        "information": "board",
+        "name": "苏堤春晓",
+        "name:en": "Spring Dawn at Su Causeway",
+        "name:zh": "苏堤春晓",
+        "name:zh-Hans-CN": "苏堤春晓",
+        "name:zh-Hant-CN": "蘇堤春曉",
+        "note": "西湖十景",
+        "note:en": "Ten Scenes of West Lake",
+        "tourism": "information"
+      }
+    },
+    {
+      "id": 4427429089,
+      "pos": [
+        120.1315611,
+        30.2536522
+      ],
+      "grid": [
+        -1004.7441249997036,
+        959.1396310000245
+      ],
+      "tags": {
+        "information": "board",
+        "name": "风雨亭",
+        "name:zh": "风雨亭",
+        "name:zh-Hans-CN": "风雨亭",
+        "name:zh-Hant-CN": "風雨亭",
+        "tourism": "information"
+      }
+    },
+    {
+      "id": 6448047078,
+      "pos": [
+        120.1371265,
+        30.2338014
+      ],
+      "grid": [
+        -469.0743750002113,
+        -1241.4208030000189
+      ],
+      "tags": {
+        "information": "office",
+        "tourism": "information"
+      }
+    },
+    {
+      "id": 12730744380,
+      "pos": [
+        120.1308015,
+        30.2280245
+      ],
+      "grid": [
+        -1077.85562499922,
+        -1881.819052500102
+      ],
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "武状元坊",
+        "name:zh": "武状元坊",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "id": 12730744381,
+      "pos": [
+        120.1309517,
+        30.2281033
+      ],
+      "grid": [
+        -1063.3988749998834,
+        -1873.083678500023
+      ],
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "武状元坊",
+        "name:zh": "武状元坊",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "id": 12730744382,
+      "pos": [
+        120.130954,
+        30.2280613
+      ],
+      "grid": [
+        -1063.1774999993481,
+        -1877.739588500083
+      ],
+      "tags": {
+        "bus": "yes",
+        "name": "武状元坊",
+        "name:zh": "武状元坊",
+        "public_transport": "stop_position"
+      }
+    },
+    {
+      "id": 12730744383,
+      "pos": [
+        120.1308036,
+        30.2280553
+      ],
+      "grid": [
+        -1077.6535000002773,
+        -1878.4047184999793
+      ],
+      "tags": {
+        "bus": "yes",
+        "name": "武状元坊",
+        "name:zh": "武状元坊",
+        "public_transport": "stop_position"
+      }
+    }
+  ]
+}

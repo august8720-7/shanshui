@@ -1,0 +1,566 @@
+{
+  "type": "FeatureCollection",
+  "name": "westlake-enu-v1",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "su-yingbo",
+      "properties": {
+        "slot": "su-yingbo",
+        "title": "映波桥",
+        "layer": "su",
+        "east_m": -319.245,
+        "north_m": -1335.24,
+        "up_from_lake_m": 0,
+        "radius_m": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.13868316883116,
+          30.232955076451223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "su-suolan",
+      "properties": {
+        "slot": "su-suolan",
+        "title": "锁澜桥",
+        "layer": "su",
+        "east_m": -543.135,
+        "north_m": -895.795,
+        "up_from_lake_m": 0,
+        "radius_m": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.13635703896104,
+          30.236919218799333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "su-wangshan",
+      "properties": {
+        "slot": "su-wangshan",
+        "title": "望山桥",
+        "layer": "su",
+        "east_m": -692.525,
+        "north_m": -399.3,
+        "up_from_lake_m": 0,
+        "radius_m": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.13480493506493,
+          30.24139799738397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "su-yadi",
+      "properties": {
+        "slot": "su-yadi",
+        "title": "压堤桥",
+        "layer": "su",
+        "east_m": -831.78,
+        "north_m": 152.58,
+        "up_from_lake_m": 0,
+        "radius_m": 33
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.13335812987013,
+          30.24637639258491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "su-dongpu",
+      "properties": {
+        "slot": "su-dongpu",
+        "title": "东浦桥",
+        "layer": "su",
+        "east_m": -970.365,
+        "north_m": 622.13,
+        "up_from_lake_m": 0,
+        "radius_m": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.13191828571428,
+          30.25061210590411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "su-kuahong",
+      "properties": {
+        "slot": "su-kuahong",
+        "title": "跨虹桥",
+        "layer": "su",
+        "east_m": -1032.595,
+        "north_m": 862.6,
+        "up_from_lake_m": 0,
+        "radius_m": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.13127174025973,
+          30.252781335979435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "su-stele",
+      "properties": {
+        "slot": "su-stele",
+        "title": "苏堤春晓御碑亭",
+        "layer": "su",
+        "east_m": -845,
+        "north_m": 128,
+        "up_from_lake_m": 1.12,
+        "radius_m": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.13322077922078,
+          30.246154661494746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "su-renfeng",
+      "properties": {
+        "slot": "su-renfeng",
+        "title": "仁风亭",
+        "layer": "su",
+        "east_m": -994.8,
+        "north_m": 758.8,
+        "up_from_lake_m": 1.12,
+        "radius_m": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.13166441558441,
+          30.25184497767354
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "su-niangye",
+      "properties": {
+        "slot": "su-niangye",
+        "title": "酿叶亭",
+        "layer": "su",
+        "east_m": -657.34,
+        "north_m": -504.2,
+        "up_from_lake_m": 1.12,
+        "radius_m": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.1351704935065,
+          30.240451716205854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yuhu-jihong",
+      "properties": {
+        "slot": "yuhu-jihong",
+        "title": "霁虹桥与廊架",
+        "layer": "bay",
+        "east_m": -994.128,
+        "north_m": -1739.27,
+        "up_from_lake_m": 0,
+        "radius_m": 80
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.1316713974026,
+          30.229310405484643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yuhu-west",
+      "properties": {
+        "slot": "yuhu-west",
+        "title": "霁虹桥西亭",
+        "layer": "bay",
+        "east_m": -1031.94,
+        "north_m": -1771.97,
+        "up_from_lake_m": 1.15,
+        "radius_m": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.13127854545453,
+          30.229015425555907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yuhu-east",
+      "properties": {
+        "slot": "yuhu-east",
+        "title": "霁虹桥东亭",
+        "layer": "bay",
+        "east_m": -943.85,
+        "north_m": -1737.42,
+        "up_from_lake_m": 1.13,
+        "radius_m": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.13219376623377,
+          30.22932709395156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yuhu-arch",
+      "properties": {
+        "slot": "yuhu-arch",
+        "title": "武状元坊",
+        "layer": "bay",
+        "east_m": -1078.72,
+        "north_m": -1870.03,
+        "up_from_lake_m": 1.12,
+        "radius_m": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.13079251948052,
+          30.228130846601417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yuhu-court",
+      "properties": {
+        "slot": "yuhu-court",
+        "title": "子久草堂与竹园",
+        "layer": "bay",
+        "east_m": -1077.39,
+        "north_m": -1759.9,
+        "up_from_lake_m": 1.12,
+        "radius_m": 65
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.13080633766234,
+          30.229124306526543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bai-duan",
+      "properties": {
+        "slot": "bai-duan",
+        "title": "断桥",
+        "layer": "bai",
+        "east_m": 484.17,
+        "north_m": 1762.69,
+        "up_from_lake_m": 0,
+        "radius_m": 78
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.14703033766233,
+          30.260900861485727
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bai-jindai",
+      "properties": {
+        "slot": "bai-jindai",
+        "title": "锦带桥",
+        "layer": "bai",
+        "east_m": 159.79,
+        "north_m": 1331.815,
+        "up_from_lake_m": 0,
+        "radius_m": 78
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.14366015584415,
+          30.257014027333003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "xiling",
+      "properties": {
+        "slot": "xiling",
+        "title": "西泠桥",
+        "layer": "bai",
+        "east_m": -774.93,
+        "north_m": 1003.08,
+        "up_from_lake_m": 0,
+        "radius_m": 40
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.13394877922077,
+          30.254048576969918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shuangtou",
+      "properties": {
+        "slot": "shuangtou",
+        "title": "长桥公园双投桥",
+        "layer": "places",
+        "east_m": 790.024,
+        "north_m": -1074.312,
+        "up_from_lake_m": 0,
+        "radius_m": 119
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.15020804155844,
+          30.23530885390826
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leifeng",
+      "properties": {
+        "slot": "leifeng",
+        "title": "雷峰塔",
+        "layer": "places",
+        "east_m": 290.6,
+        "north_m": -1232.2,
+        "up_from_lake_m": 28.6,
+        "radius_m": 94
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.14501922077922,
+          30.23388457895449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "baochu",
+      "properties": {
+        "slot": "baochu",
+        "title": "保俶塔",
+        "layer": "places",
+        "east_m": 132.32,
+        "north_m": 2033.27,
+        "up_from_lake_m": 63.4,
+        "radius_m": 60
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.14337475324675,
+          30.2633417076361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moon-towers",
+      "properties": {
+        "slot": "moon-towers",
+        "title": "三潭印月石塔",
+        "layer": "places",
+        "east_m": -208.28,
+        "north_m": -613.57,
+        "up_from_lake_m": 0,
+        "radius_m": 62
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.13983605194805,
+          30.23946511208335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "huxin",
+      "properties": {
+        "slot": "huxin",
+        "title": "湖心亭",
+        "layer": "places",
+        "east_m": -224.502,
+        "north_m": 397.2,
+        "up_from_lake_m": 1.12,
+        "radius_m": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.1396675116883,
+          30.24858305895088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jixian",
+      "properties": {
+        "slot": "jixian",
+        "title": "集贤亭",
+        "layer": "places",
+        "east_m": 1437.289,
+        "north_m": 895.19,
+        "up_from_lake_m": 1.12,
+        "radius_m": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.15693287272727,
+          30.253075323620948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mucai",
+      "properties": {
+        "slot": "mucai",
+        "title": "慕才亭",
+        "layer": "places",
+        "east_m": -797.598,
+        "north_m": 1018.6,
+        "up_from_lake_m": 1.12,
+        "radius_m": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.13371326753246,
+          30.254188579676153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "quyuan",
+      "properties": {
+        "slot": "quyuan",
+        "title": "曲院风荷水榭",
+        "layer": "places",
+        "east_m": -1402.002,
+        "north_m": 808,
+        "up_from_lake_m": 1.12,
+        "radius_m": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.12743374545454,
+          30.25228880068558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wushan",
+      "properties": {
+        "slot": "wushan",
+        "title": "城隍阁",
+        "layer": "places",
+        "east_m": 1725.954,
+        "north_m": -677.862,
+        "up_from_lake_m": 34.437,
+        "radius_m": 78
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.15993198961039,
+          30.238885147264444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yue-gate",
+      "properties": {
+        "slot": "yue-gate",
+        "title": "岳庙门庭",
+        "layer": "places",
+        "east_m": -1168.24,
+        "north_m": 1032.08,
+        "up_from_lake_m": 1.12,
+        "radius_m": 60
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.12986244155844,
+          30.25431017996482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yue-hall",
+      "properties": {
+        "slot": "yue-hall",
+        "title": "岳庙殿堂",
+        "layer": "places",
+        "east_m": -1174.593,
+        "north_m": 1123.398,
+        "up_from_lake_m": 1.12,
+        "radius_m": 74
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.12979643636363,
+          30.25513394073339
+        ]
+      }
+    }
+  ]
+}

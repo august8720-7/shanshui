@@ -1,0 +1,221 @@
+/* 2D 探索与步道预演沿用同一个地图画布。窄屏时先保住地图。 */
+#openRoam,#returnTrip{font-weight:650;background:#e4ecdf;font-size:13px;gap:5px;white-space:nowrap}
+#returnTrip{color:#fffef2;background:var(--jade)}
+#openRoam:hover{background:#cedfcd}
+#returnTrip:hover{background:#16483f}
+#roamBar{background:var(--bg);border-top:1px solid var(--stroke);padding:14px max(19px,env(safe-area-inset-left)) max(14px,env(safe-area-inset-bottom));display:grid;gap:12px}
+.app.roaming #side,.app.roaming #dock,.app.roaming .date,.app.roaming #prefsOpen,.app.roaming #openRoam,.app.roaming #side.open{display:none!important}
+.app.roaming #returnTrip{display:inline-flex}.app.roaming .mast h1 span{font-weight:650}
+.app.roaming #board{width:100%}
+.app.roaming #key .legSun{display:none}
+.app.roaming.compare #key .legSun{display:flex}
+.app.roaming.explore #key .legSat{display:none}
+.app.roaming #credits{max-width:calc(100% - 112px);text-align:right}
+.r-home{display:flex;gap:14px;align-items:center;justify-content:space-between;max-width:1240px;width:100%;margin:auto}
+.r-heading{font:700 20px/1.3 var(--serif);letter-spacing:.01em}
+.r-help{font-weight:470;font-size:12.4px;color:#5c6960;margin-top:5px;line-height:1.5}
+#roamBar button:not(.solid),#planner button:not(.solid):not([data-close]),#choices button:not(.solid):not([data-close]),#directions button:not(.solid):not([data-close]){background:#e9eee1}
+#roamBar button:hover:not(:disabled,.solid),#planner button:hover:not(:disabled,.solid),#directions button:hover:not(:disabled,.solid){background:#dce6d5}
+#roamBar button[aria-pressed=true],#roamBar button[data-turn=true]{color:#854321!important;background:#f3e4cf!important}
+.r-presets,.r-deck,.r-tools,.r-links,.r-steps,.r-compareActions{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+.r-presets{justify-content:flex-end}
+.r-presets button{flex:auto}
+.r-tools{justify-content:flex-end}
+.r-tools button,.r-tools a{font-size:12.6px;white-space:nowrap}
+.r-tools a{display:flex;align-items:center;justify-content:center;border-radius:7px;min-height:36px;padding:0 12px;background:#e4eee3;font-weight:650;color:#165c4a}
+.r-focus{display:grid;grid-template-columns:minmax(212px,.92fr) minmax(200px,1fr) minmax(212px,.96fr);align-items:center;gap:17px;width:100%;max-width:1580px;margin:auto}
+.r-titleLine{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.r-titleLine h2{font-size:20px;line-height:1.35;letter-spacing:0;overflow-wrap:anywhere;min-width:0}
+.r-titleLine button{font-size:12px;padding:0 9px;min-height:32px}
+#roamStats{color:var(--soft);font-size:13px;line-height:1.4;margin-top:6px;overflow-wrap:break-word}
+#roamGuide{color:#173d32;font-size:13px;line-height:1.46;margin-top:6px;font-weight:620}
+.r-linebox{position:relative;margin:0 9px;width:calc(100% - 18px)}
+#roamProfile{display:block;width:100%;height:59px;background:#f2f2e8;border-radius:8px;pointer-events:none;overflow:hidden}
+#roamRange{position:absolute;left:-9px;top:0;width:calc(100% + 18px);height:100%;margin:0;background:transparent;appearance:none;-webkit-appearance:none;cursor:ew-resize;touch-action:none}
+#roamRange::-webkit-slider-runnable-track{height:1px;background:none}
+#roamRange::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;background:var(--jade);border:3px solid #fffdef;box-shadow:0 1px 5px #102a2670;border-radius:50%;margin-top:-8.5px}
+#roamRange::-moz-range-track{background:none;height:1px}
+#roamRange::-moz-range-thumb{box-sizing:border-box;width:18px;height:18px;background:var(--jade);border:3px solid #fffdef;border-radius:50%}
+#roamRange:focus-visible{outline:2px solid #bd853e;border-radius:4px;outline-offset:2px}
+.r-ticks{display:flex;align-items:center;justify-content:space-between;font-size:11px;font-weight:540;gap:5px;color:var(--soft);padding:4px 1px 0}
+.r-ticks b{font-weight:680;color:var(--jade)}
+.r-deck{display:grid;grid-template-columns:1fr 1.14fr 1fr 1fr;gap:6px;align-items:stretch}
+.r-deck button,.r-deck a{display:flex;align-items:center;justify-content:center;white-space:nowrap;font-size:12.5px;line-height:1.35;min-height:38px;padding:0 7px;font-weight:600;border-radius:7px}
+.r-deck a{background:#e1ebe0;color:var(--jade)}
+#rCompare{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:stretch;width:100%;max-width:1350px;gap:17px;margin:auto}
+.r-compareActions{margin-top:9px}
+.r-compareActions button{font-size:12px;min-height:33px;padding:0 9px}
+#rCompare button.r-option{white-space:normal;display:flex;align-items:stretch;text-align:left;gap:3px;flex-direction:column;justify-content:center;border-radius:5px;padding:9px 14px;background:#edf2e7;border-left:4px solid var(--jade)}
+#rCompare #rB{border-left:4px dashed #b24c27;background:#f6ecdd;color:#884325}
+#rCompare .r-option b{font-size:15px}
+#rCompare .r-option small{font-size:12px;line-height:1.4;font-weight:520}
+#rCompare .r-option span{font-size:13px;font-weight:620}
+.r-picker{display:grid;grid-template-columns:51px minmax(0,1fr) auto;align-items:center;gap:7px;margin-bottom:9px}
+.r-picker label{margin:0;font-size:13px;font-weight:650}
+#planner select,#roamBlock{display:block;background:#fffef7;border-radius:7px;border:1px solid #ced6c9;width:100%;max-width:100%;min-width:0;line-height:1.35;padding:9px 10px;min-height:41px;cursor:pointer;font-size:14px;color:var(--ink)}
+.r-picker select{grid-column:2/-1}
+#planner .r-picker:first-child select{grid-column:2/3}
+#planner #reverseForm{padding:0 10px;min-height:41px;font-size:12px}
+#planner .r-steps{margin:9px 0 12px}
+#planner .r-steps button{padding:0 10px;font-size:12.5px;min-height:35px}
+#planner .r-steps button:first-child{margin-left:0}
+#planner .row input{width:16px;height:16px;margin:0}
+#planner .checks{margin:10px 0;display:flex;flex-wrap:wrap}
+#planner details{padding:8px 0;border-top:1px solid #d8dccc;margin-top:13px}
+#planner summary{cursor:pointer;font-weight:650}
+#planner .row{justify-content:flex-start;gap:9px}
+#planner #restrictionCopy{font-size:13px}
+#planner #choiceResult{display:block;line-height:1.55;padding:12px 13px;border-radius:8px;background:#e7eee2;margin:6px 0;font-weight:570;color:var(--jade);overflow-wrap:break-word}
+#planner #choiceResult.blocked{background:#f7e6d6;color:var(--warn)}
+#optionTime{white-space:nowrap}
+.r-branchHead{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.r-branchHead>div{flex:1}
+#forkCompass{width:162px;height:162px;max-width:42%;flex-shrink:0;aspect-ratio:1/1;border-radius:10px;background:#eff3e9;object-fit:contain}
+.r-branchHead h3{font-size:17px;color:var(--jade)}
+.r-branchHead p{font-size:13px;line-height:1.6}
+.r-roadList{display:grid;gap:5px;margin:8px 0}
+.r-roadList .road{display:grid;gap:8px;grid-template-columns:20px 1fr auto;align-items:center;padding:9px 11px;border-radius:7px;background:#f0f1e8;font-size:13px}
+.r-roadList .road b{font-weight:560}
+.r-roadList .road small{font-size:12px;font-weight:500}
+.r-roadList .road.chosen{color:#fffdf1;background:#155e4a}
+#directionList{display:grid;gap:5px}
+#directionList button{display:grid;grid-template-columns:62px 1fr;text-align:left;min-height:47px;padding:9px 10px;align-items:center;gap:9px;white-space:normal;line-height:1.4}
+#directionList button small{font-size:12px;color:#586b60;display:block;margin-top:2px}
+#directionList button[aria-current]{outline:1.7px solid var(--jade);background:#f4f4da!important}
+.r-links{margin:12px 0 3px}
+.r-links button,.r-links a{flex-shrink:1;min-height:37px;padding:0 12px}
+.r-links a{font-weight:620;color:var(--jade);display:inline-flex;align-items:center}
+#routeIntro{margin:12px 0 10px}
+#roamExplain{color:#6f4424}
+#tripResume[hidden],#pointSwitches[hidden]{display:none!important}
+@media(min-width:1180px){
+ .r-deck button,.r-deck a{font-size:13px;padding:0 11px}
+}
+@media(max-width:1030px){
+ .r-focus{gap:12px;grid-template-columns:minmax(195px,1fr) minmax(150px,.82fr) minmax(271px,1fr)}
+ .r-titleLine h2,.r-heading{font-size:18px}.r-deck{gap:4px}.r-deck button,.r-deck a{font-size:12px;padding:0 4px;min-height:35px}
+ #roamBar{padding:12px 14px}
+ .r-ticks{font-size:10.5px}#roamStats,#roamGuide{font-size:12px}
+ #rCompare{gap:11px}.r-presets{gap:5px}.r-presets button{font-size:12px;padding:0 9px}
+ .r-titleLine{gap:5px}.r-titleLine button{padding:0 7px}
+}
+@media(max-width:780px),(max-height:530px){
+ #roamBar{padding:12px 12px max(11px,env(safe-area-inset-bottom))}
+ #openRoam,#returnTrip{padding:0 9px;min-height:34px;font-size:12px}
+ #openRoam .extra,#returnTrip .extra{display:none}
+ .r-home{display:block}
+ .r-home .r-help{margin:3px 0 9px}.r-presets{display:grid;gap:5px;grid-template-columns:repeat(4,1fr)}
+ .r-presets button{padding:0 5px;min-height:35px}
+ .r-focus{display:grid;grid-template-columns:1fr;gap:8px}
+ .r-titleLine{gap:8px}.r-titleLine h2{font-size:17px}.r-titleLine button{min-height:30px}
+ #roamStats,#roamGuide{font-size:12px;margin-top:3px}
+ #roamProfile{height:39px}
+ .r-deck{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .r-ticks{font-size:11px}
+ .r-deck button,.r-deck a{font-size:12.5px;min-height:34px}
+ #rCompare{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+ #rCompare .r-compareIntro{grid-column:1/-1;display:flex;align-items:center;gap:8px;justify-content:space-between}
+ #rCompare .r-compareActions{margin:0;flex-wrap:nowrap;gap:4px}
+ #rCompare .r-compareActions button{flex:1;font-size:11.8px;padding:1px 7px;min-width:44px;line-height:1.3}
+ #rCompare button.r-option{padding:8px 9px;gap:3px}#rCompare .r-option b{font-size:14px}#rCompare .r-option span,#rCompare .r-option small{font-size:11.8px}
+}
+@media(max-width:439px){#prefsOpen svg{display:none}.mast{gap:7px}#openRoam{padding:0 8px}#prefsOpen{padding:0 8px}#menu{width:30px}.r-branchHead{align-items:start}.r-branchHead p{font-size:12px}.r-branchHead h3{font-size:15px}#forkCompass{height:auto}}
+@media(max-width:362px){.mast{gap:6px}.rule{display:none}.mast{padding:5px 8px}.world{font-size:12px}#prefsOpen,#openRoam{padding:0 6px;font-size:11.6px}.world span{font-size:19px}#rCompare .r-compareIntro{gap:5px}.r-heading{font-size:16px}.r-help{font-size:11.5px}#rCompare .r-compareActions button{font-size:11.5px}#roamBar{padding:8px 9px max(7px,env(safe-area-inset-bottom))}.r-focus{gap:4px}#roamStats,#roamGuide{font-size:11.5px}.r-titleLine h2{font-size:16px}.r-deck button,.r-deck a{font-size:11.6px;min-height:31px}.r-presets button{font-size:11.7px;padding:0 3px}}
+@media(orientation:landscape) and (max-height:530px){
+ .app.roaming #board{width:calc(100% - 278px);height:100%}
+ .app.roaming #roamBar{position:absolute;right:0;width:278px;top:68px;bottom:0;overflow:auto}
+ .r-presets,#rCompare{grid-template-columns:1fr 1fr}
+ #rCompare .r-compareIntro{display:block}
+ #rCompare .r-compareActions{margin-top:6px}
+ .r-deck button,.r-deck a{font-size:11.5px;min-height:32px;padding:0 3px}.r-focus{gap:6px;align-content:start}
+ .r-titleLine h2{font-size:16px}
+ #rCompare button.r-option{padding:7px 6px}
+}
+@media(max-height:600px){#roamProfile{height:28px}.r-focus{gap:5px}.r-home .r-help{margin-bottom:6px}}
+@media print{#roamBar,#openRoam,#returnTrip{display:none!important}}
+
+
+.r-titleLine .r-switch{display:flex;gap:5px;align-items:center;flex-shrink:0}
+.r-titleLine .r-switch button{white-space:nowrap}
+@media(max-width:355px){.r-titleLine .r-switch{gap:3px}.r-titleLine .r-switch button{font-size:11.5px;padding:0 6px}.r-titleLine h2{font-size:16px}}
+
+#transferSteps,#neighbors{margin:10px 0;background:#f0f3e9;padding:10px;border-radius:10px;line-height:1.45}
+#transferSteps strong{font-size:12px;color:#5f7364;display:block}
+#transferSteps div{display:flex;align-items:center;column-gap:5px;row-gap:3px;flex-wrap:wrap;margin-top:5px}
+#transferSteps button{padding:0 7px;font-size:12px;min-height:32px;background:#fffef5;color:#1a5044}
+#transferSteps .near-start{display:flex;width:100%;margin-top:7px;background:#194f44;color:white;padding:0 8px;line-height:1.35}
+#neighbors{padding:0;background:transparent;border:1px solid #d4decd;overflow:hidden}
+#neighbors summary{list-style-position:inside;padding:10px 11px;font-size:13px;font-weight:650;cursor:pointer;color:#1c5146;background:#e9efdf}
+#neighbors summary::marker{color:#617b61}
+#nearbyList{padding:3px 10px}
+#point #nearbyList p{padding:6px 2px;margin:3px 0;line-height:1.45;font-size:12.4px;overflow-wrap:anywhere}
+#point #nearbyList .near-note{color:#5e6f60;font-size:11.7px}
+.near-row{display:grid;grid-template-columns:minmax(100px,.84fr) 1.2fr;gap:6px;border-top:1px solid #d4decd;padding:7px 3px;width:100%;text-align:left;white-space:normal;font-size:12.5px;border-radius:0}
+.near-row:hover{background:#ecf2e5}
+.near-row>span:last-child{text-align:right}.near-row>span{margin:0}
+.near-row small,.near-row b{display:block}
+.near-row small{font-weight:500;font-size:11.5px;line-height:1.5;color:#627062;margin-top:1px}
+.near-row.near-no>span:last-child{color:#994124}
+#point .near-no>span small{font-size:11.3px}
+@media(max-width:920px){#transferSteps{margin:8px 0;padding:7px}#neighbors{margin:8px 0}}
+@media(max-width:360px){#transferSteps button{font-size:11.8px;padding:0 5px}#transferSteps div{column-gap:3px}.near-row{grid-template-columns:1fr 1.15fr;font-size:12px}.near-row small{font-size:11.2px}}
+
+/* 一个视图比较两条步道。同色图例、地图字母和卡片可一眼对应。 */
+.app.roaming.compare #key .legSun:before{border-color:#6853a4}
+#rCompare #rB{border-left:4px dashed #6853a4;background:#f0ecf7;color:#523984}
+#rCompare #rA{background:#e7f0e5;color:#125344}
+#rCompare button:disabled{opacity:.76;color:#6b635c!important;background:#efece4!important;border-color:#999286!important}
+#roamBar #rCompare button.r-option:not(:disabled):hover{filter:brightness(.96)}
+#roamBar #exitHome,#exitPrefs,#exitEdit{min-height:33px;font-size:13px;color:var(--jade);padding:3px 10px}
+#exitMenu a{color:#145844;font-weight:650}
+#exitMenu .r-links{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}
+#exitMenu .r-links button{white-space:normal;padding:5px 8px}
+#exitMenu .r-links button:not(.solid){background:#e6ecdf}
+#rCompare{column-gap:14px;row-gap:9px}
+#rCompare .r-compareIntro{display:grid;align-content:center}
+#rCompare .r-compareActions{margin-top:8px}
+#rCompare #dual{grid-column:1/-1;display:grid;grid-template-columns:max-content minmax(72px,1fr) minmax(112px,.29fr) minmax(112px,.29fr);align-items:center;gap:12px;font-size:13px;font-weight:650}
+#dual label{display:flex;align-items:center;gap:4px;color:#5f7068;font-size:12px}
+#dualClock{font-size:15px;color:#182f29;font-weight:700;min-width:58px;font-variant-numeric:tabular-nums}
+#dualRange{appearance:auto;display:block;width:100%;padding:0;margin:0;height:28px;min-width:0;accent-color:#154b43;touch-action:none;cursor:ew-resize;background:transparent}
+#dual span{display:flex;align-items:center;gap:6px;white-space:nowrap;font-variant-numeric:tabular-nums}
+#dual span:before{content:"A";display:inline-grid;place-items:center;color:var(--bg);background:#006857;border-radius:50%;width:19px;height:19px;font-size:12px}
+#dual #meter0{color:#006857}
+#dual #meter1{color:#574286}
+#dual #meter1:before{content:"B";background:#6853a4}
+@media(max-width:780px),(max-height:530px){
+ #rCompare{row-gap:8px;column-gap:8px}
+ #rCompare .r-compareIntro{display:flex}
+ #rCompare .r-compareIntro .r-help{line-height:1.3;margin-top:3px}
+ #rCompare .r-compareActions{margin-top:0}
+ #rCompare .r-compareActions button.solid{min-width:50px;min-height:36px}
+ #rCompare #dual{grid-template-columns:max-content 1fr;column-gap:6px;row-gap:2px;font-size:12px}
+ #dualClock{font-size:13.5px;min-width:46px}
+ #dual span{display:none}
+ #rCompare:not(:has(#dual[hidden])) .r-option small:nth-child(5){margin-top:1px}
+ #roamBar #exitHome{font-size:12px;min-height:30px;padding:2px 7px}
+}
+@media(max-width:360px){#roamBar #exitHome{font-size:11.6px;padding:2px 6px}#rCompare button.r-option{padding:6px 7px;gap:2px}.r-help{line-height:1.35}.r-compareIntro .r-heading{font-size:15px}}
+@media(max-height:530px) and (orientation:landscape){
+ #rCompare .r-compareIntro{display:block}
+ #rCompare .r-compareActions{margin-top:6px}
+ #rCompare #dual{grid-template-columns:max-content 1fr}
+}
+
+
+#rCompare .r-compareActions button{white-space:nowrap}
+#rCompare .r-compareActions .solid{min-width:max-content;padding-inline:12px}
+#rCompare .r-help{text-wrap:pretty}
+@media(max-width:780px),(max-height:530px){
+ #rCompare .r-compareActions .solid{min-width:max-content;padding-inline:8px}
+ #rCompare .r-option[data-left]:after{display:block;content:attr(data-left);font-size:12px;font-weight:700;line-height:1.28}
+ #rCompare .r-option small{line-height:1.34}
+ #rCompare .r-option:enabled small:nth-child(3){white-space:nowrap}
+ #rCompare .r-compareIntro .r-help{word-break:normal}
+ #rCompare .r-compareIntro .r-heading{font-size:16px}
+ #rCompare .r-compareActions button{min-height:37px}
+}
+@media(max-height:530px) and (orientation:landscape){#rCompare .r-option:enabled small:nth-child(3){font-size:11px;letter-spacing:-.02em}}
+
+#rCompare .r-option{min-width:0;overflow-wrap:break-word}
+#rCompare .r-option:disabled small{white-space:normal;overflow-wrap:anywhere}

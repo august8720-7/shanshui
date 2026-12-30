@@ -1,0 +1,11 @@
+# Optional GIS preprocessing, material preparation and soundtrack. Python 3.12.
+numpy==2.3.5
+scipy==1.17.0
+shapely==2.2.0
+affine==3.0.1
+rasterio==1.5.2
+osmium==4.4.0
+requests==2.34.2
+Pillow==13.0.0
+fonttools==4.61.1
+OpenEXR==3.5.5

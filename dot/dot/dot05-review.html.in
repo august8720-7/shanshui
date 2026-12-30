@@ -1,0 +1,54 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>西湖画质对照 · Dot05</title><style>
+:root{color-scheme:dark;--ink:#e9e8d5;--paper:#0f201c;--accent:#d0af6b;font-family:system-ui,"Microsoft Yahei",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 12% -10%,#203d31,var(--paper) 54%);color:var(--ink)}
+main{max-width:1450px;margin:auto;padding:clamp(16px,3vw,49px)}h1{font-size:clamp(21px,3vw,39px);font-family:Georgia,"Songti SC","STSong",serif;font-weight:500;margin:0 0 5px}
+header{display:flex;align-items:end;justify-content:space-between;gap:14px;margin-bottom:clamp(13px,3vw,25px);flex-wrap:wrap}
+small{font-size:.8rem;color:#b4c1ad}button,select{font:inherit;color:var(--ink);background:#1d332a;border:1px solid #486153;padding:.60rem .9rem;border-radius:9px}
+button:hover,select:focus-visible,button:focus-visible{border-color:var(--accent);outline:2px solid #a58a5144;outline-offset:2px}
+nav{display:flex;gap:.44rem;align-items:center;max-width:100%}select{max-width:min(60vw,20rem);min-width:120px}
+article{position:relative;overflow:hidden;isolation:isolate;aspect-ratio:8/5;touch-action:pan-y;background:#0a1715;border:1px solid #657963;border-radius:12px}
+article img{position:absolute;display:block;inset:0;width:100%;height:100%;object-fit:fill;pointer-events:none;user-select:none}
+#b{clip-path:inset(0 0 0 var(--cut));z-index:1}
+article label{position:absolute;z-index:2;top:14px;padding:.28em .6em;border-radius:6px;background:#102019dc;color:#f2e7c5;letter-spacing:.08em;font-size:.78rem;white-space:nowrap}
+#old{left:14px}#new{right:14px}
+#bar{position:absolute;z-index:2;left:var(--cut);inset-block:0;width:2px;margin-left:-1px;background:#fff4bd;pointer-events:none}
+#bar:after{content:'↔';display:grid;place-items:center;position:absolute;top:50%;translate:-50% -50%;width:42px;height:42px;border-radius:100%;color:#3c412d;background:#eee5bd;box-shadow:0 2px 13px #0c1817}
+input[type=range]{position:absolute;inset:0;z-index:3;width:100%;height:100%;margin:0;cursor:ew-resize;appearance:none;background:transparent;opacity:.001}
+input[type=range]:focus-visible~#bar:after{outline:4px solid #a88446}
+input::-webkit-slider-thumb{appearance:none;width:36px;height:42px;background:#fff}
+aside{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;margin-top:10px;gap:.52rem 1.45rem}
+h2{font-size:clamp(19px,2.5vw,27px);font-family:Georgia,"Songti SC",serif;font-weight:500;margin:3px 0 8px}p{font-size:.9rem;line-height:1.6;margin:.4rem 0;color:#d1ddc9}
+footer{color:#a7b7a7;margin-top:17px;padding:11px 0;border-top:1px solid #435d50;line-height:1.6;font-size:.76rem}
+.images{display:flex;gap:.5rem}
+@media(max-width:480px){main{padding:12px}article {border-radius:8px}article label{top:8px;font-size:.66rem}#old{left:8px}#new{right:8px}#bar:after{width:31px;height:31px}nav select{max-width:68vw}}
+</style>
+<main>
+<header><div><h1>西湖 · 同机位对照</h1><small>原 Dot04 与新版 Dot05 · 实拍自可玩的离线版本</small></div>
+<nav aria-label="选择镜头"><button id="previous" title="上一景" aria-label="上一景">‹</button><select id="where" aria-label="景点和镜头"></select><button id="next" title="下一景" aria-label="下一景">›</button></nav></header>
+<article id="stage" style="--cut:50%"><img id="a" alt="Dot04 原版相同机位"><img id="b" alt="Dot05 新版相同机位"><label id="old" aria-hidden="true">Dot04</label><label id="new" aria-hidden="true">Dot05</label><input id="cut" type="range" min="0" max="100" step="1" value="50" aria-label="原版与新版的分界位置"><div id="bar"></div></article>
+<aside><div><h2 id="caption"></h2><p id="looking"></p></div><div class="images"><button id="base">只看原版</button><button id="both">对半比较</button><button id="after">只看新版</button></div></aside>
+<footer>拖动分界线比较。两边同一实景模型、同一位置、相机、时段、季节和画质等级。无加滤镜的截图，不是航拍或实地扫描。测试环境为 Chromium 软件 WebGL2，不代表你的电脑或手机帧率。</footer>
+</main>
+<script type="application/json" id="evidence">__EVIDENCE__</script>
+<script>
+const items=JSON.parse(document.querySelector('#evidence').textContent)
+const $=id=>document.getElementById(String(id))
+const w=$('where'),c=$('cut'),s=$('stage'),old=$('old'),now=$('new')
+let i=0
+for(const [j,row] of items.entries())w.add(new Option(String(j+1).padStart(2,'0')+'　'+row.title,j))
+const range=()=>{s.style.setProperty('--cut',c.value+'%');old.hidden=+c.value<9;now.hidden=+c.value>92}
+const move=j=>{
+ i=(items.length+j)%items.length;w.value=i;const a=items[i]
+ $('caption').textContent=a.title;$('looking').textContent=a.note
+ $('a').src='data:image/jpeg;base64,'+a.a;$('b').src='data:image/jpeg;base64,'+a.b
+ s.style.aspectRatio=a.w+'/'+a.h
+}
+w.onchange=()=>move(+w.value)
+$('previous').onclick=()=>move(i-1)
+$('next').onclick=()=>move(i+1)
+c.oninput=range
+for(const [a,k] of [['base',100],['both',50],['after',0]])$(a).onclick=()=>{c.value=k;range()}
+move(0);range()
+</script>

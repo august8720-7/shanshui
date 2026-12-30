@@ -1,0 +1,45 @@
+import {start} from './browser.mjs'
+import {readFileSync,mkdirSync} from 'node:fs'
+import assert from 'node:assert/strict'
+const {browser,page}=await start(1260,782)
+const dir=process.env.SHOTS||'../scratch/qa/'
+mkdirSync(dir,{recursive:true})
+const file=process.argv[2]||'../delivery/西湖漫游.html'
+const errors=[],external=[]
+page.on('pageerror',e=>errors.push(e.message.slice(0,200)))
+page.on('request',r=>{if(/^https?:/.test(r.url()))external.push(r.url())})
+const stamp=Date.now()
+try{
+ await page.context().setOffline(true)
+ await page.setContent(readFileSync(file,'utf8'),{waitUntil:'load',timeout:150000})
+ await page.waitForSelector('body[data-ready=true]',{timeout:190000})
+ console.log('Offline startup',Date.now()-stamp)
+ await page.locator('.discover').click({timeout:60000})
+ await page.locator('#list [data-place=yuhu]').click({timeout:60000})
+ await page.screenshot({path:dir+'disc.png',timeout:90000})
+ assert.equal(await page.locator('#area').innerText(),'浴鹄湾')
+ await page.locator('.discover').click()
+ await page.locator('[data-act=basemap]').click()
+ await page.waitForTimeout(290)
+ await page.screenshot({path:dir+'sat.png'})
+ await page.locator('[data-tab=trips]').click()
+ await page.locator('[data-start=su]').click()
+ await page.locator('[data-act=pause]').click()
+ assert.equal(await page.locator('#stops button').count(),6)
+ await page.locator('#stops button').nth(3).click()
+ await page.waitForFunction(()=>document.querySelector('#area').textContent.includes('压堤桥'))
+ await page.screenshot({path:dir+'discroute.png',timeout:90000})
+ await page.locator('[data-act=stop]').click()
+ await page.keyboard.press('v')
+ assert.match(await page.locator('[data-act=view]').getAttribute('aria-label'),/第一人称/)
+ await page.keyboard.press('c')
+ await page.waitForSelector('#photo-layer:not([hidden]) #snap',{timeout:100000})
+ await page.locator('#snap').evaluate(e=>e.decode())
+ assert((await page.locator('#snap').evaluate(e=>e.naturalWidth))>=1260)
+ await page.screenshot({path:dir+'photo.png',timeout:90000})
+ await page.keyboard.press('Escape')
+ assert(await page.locator('#photo-layer').isHidden())
+ assert.deepEqual(errors,[])
+ assert.deepEqual(external,[])
+ console.log('PASS offline · yuhu + satellite + su-six-bridges + photo, no network')
+}finally{await browser.close()}

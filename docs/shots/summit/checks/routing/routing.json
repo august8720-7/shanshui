@@ -1,0 +1,143 @@
+{
+  "modes": [
+    {
+      "onFoot": false,
+      "pairs": 39006,
+      "yes": 26082,
+      "no": 12924,
+      "identity": 198
+    },
+    {
+      "onFoot": true,
+      "pairs": 39006,
+      "yes": 13164,
+      "no": 25842,
+      "identity": 198
+    }
+  ],
+  "probes": 91120,
+  "routable": 62560,
+  "transport": 32383,
+  "sections": 1203214,
+  "declined": 28560,
+  "worstSeam": 3.552713678800501e-15,
+  "worstWeight": 3.637978807091713e-12,
+  "urls": 859,
+  "manual": [
+    {
+      "dt": 0.06666666666666667,
+      "metres": 782.2727957678437,
+      "log": [
+        "court",
+        "arcade",
+        "garden",
+        "forest",
+        "entry",
+        "east-board",
+        "east",
+        "east-board",
+        "entry",
+        "forest",
+        "garden",
+        "arcade",
+        "court"
+      ]
+    },
+    {
+      "dt": 0.041666666666666664,
+      "metres": 782.1304589826199,
+      "log": [
+        "court",
+        "arcade",
+        "garden",
+        "forest",
+        "entry",
+        "east-board",
+        "east",
+        "east-board",
+        "entry",
+        "forest",
+        "garden",
+        "arcade",
+        "court"
+      ]
+    },
+    {
+      "dt": 0.03333333333333333,
+      "metres": 782.0812135414631,
+      "log": [
+        "court",
+        "arcade",
+        "garden",
+        "forest",
+        "entry",
+        "east-board",
+        "east",
+        "east-board",
+        "entry",
+        "forest",
+        "garden",
+        "arcade",
+        "court"
+      ]
+    },
+    {
+      "dt": 0.016666666666666666,
+      "metres": 782.0401496441841,
+      "log": [
+        "court",
+        "arcade",
+        "garden",
+        "forest",
+        "entry",
+        "east-board",
+        "east",
+        "east-board",
+        "entry",
+        "forest",
+        "garden",
+        "arcade",
+        "court"
+      ]
+    },
+    {
+      "dt": 0.008333333333333333,
+      "metres": 782.0189478621643,
+      "log": [
+        "court",
+        "arcade",
+        "garden",
+        "forest",
+        "entry",
+        "east-board",
+        "east",
+        "east-board",
+        "entry",
+        "forest",
+        "garden",
+        "arcade",
+        "court"
+      ]
+    },
+    {
+      "dt": 0.0999,
+      "metres": 782.9395408688788,
+      "log": [
+        "court",
+        "arcade",
+        "garden",
+        "forest",
+        "entry",
+        "east-board",
+        "east",
+        "east-board",
+        "entry",
+        "forest",
+        "garden",
+        "arcade",
+        "court"
+      ]
+    }
+  ],
+  "passed": true
+}

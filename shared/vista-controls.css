@@ -1,0 +1,38 @@
+/* Both maps expose the same low-profile observation controls. */
+:is(#simple25.hsExplore #hsPanorama,#lake-vista){
+  position:fixed;inset:0;margin:0;width:100%;height:100%;
+  max-width:none;max-height:none;background:transparent;border:0;box-shadow:none;
+  padding:0;touch-action:none;pointer-events:auto;color:#17392f;cursor:grab
+}
+:is(#simple25.hsExplore #hsPanorama,#lake-vista):active{cursor:grabbing}
+:is(#simple25.hsExplore #hsPanorama,#lake-vista)::backdrop{background:transparent;backdrop-filter:none}
+:is(#simple25.hsExplore #hsPanorama,#lake-vista) :is(header,footer){
+  position:absolute;display:flex;align-items:center;gap:14px;inset:auto;width:auto;padding:7px;
+  color:#244438;background:#fffbeded;border-radius:34px;cursor:auto;box-shadow:0 4px 18px #132d2529;
+  font:13px system-ui;white-space:nowrap;text-shadow:none
+}
+:is(#simple25.hsExplore #hsPanorama,#lake-vista) header{top:26px;left:26px;gap:5px;padding-right:18px}
+:is(#simple25.hsExplore #hsPanorama,#lake-vista) :is(header,footer) span{margin-inline:4px;text-shadow:none}
+:is(#simple25.hsExplore #hsPanorama,#lake-vista) footer{right:28px;bottom:32px}
+:is(#simple25.hsExplore #hsPanorama,#lake-vista) :is(select,button){
+  height:42px;min-height:0;display:inline-flex;align-items:center;justify-content:center;
+  border:none;border-radius:26px;background:#205146;color:#fffdf3;cursor:pointer;
+  font:600 14px system-ui;min-width:0;padding:0 17px;touch-action:manipulation
+}
+:is(#simple25.hsExplore #hsPanorama,#lake-vista) select{max-width:min(55vw,250px);padding-right:12px}
+:is(#simple25.hsExplore #hsPanorama,#lake-vista) .vista-shift{
+  width:40px;height:40px;color:#205146;background:none;padding:0
+}
+:is(#simple25.hsExplore #hsPanorama,#lake-vista) .vista-shift:hover{background:#dce7da}
+:is(#simple25.hsExplore #hsPanorama,#lake-vista) :is([data-time],#hsGolden){background:#e8b774;color:#402b14}
+:is(#simple25.hsExplore #hsPanorama,#lake-vista) :is(button,select):focus-visible{outline:2px solid #bd572f;outline-offset:2px}
+:is(#simple25.hsExplore #hsPanorama,#lake-vista) small{
+  position:absolute;right:24px;bottom:6px;color:#fff9ea;pointer-events:none;
+  font:10px system-ui;text-shadow:0 1px 4px #142d26,0 0 5px #142d26
+}
+:is(#simple25.hsExplore #hsPanorama,#lake-vista).quiet :is(header,footer){display:none}
+@media(max-width:640px){
+  :is(#simple25.hsExplore #hsPanorama,#lake-vista) :is(header,footer) span{display:none}
+  :is(#simple25.hsExplore #hsPanorama,#lake-vista) header{top:12px;left:12px;padding-right:7px}
+  :is(#simple25.hsExplore #hsPanorama,#lake-vista) footer{right:12px;gap:7px}
+}

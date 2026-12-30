@@ -1,0 +1,5 @@
+v15/** -text
+play/** -text
+source/** text eol=lf
+visual/** text eol=lf
+*.cmd text eol=crlf

@@ -1,0 +1,41 @@
+#lake-person {
+  position:absolute;z-index:2;pointer-events:none;transform:translate(-50%,-100%);
+  border-radius:8px;padding:3px 6px;font:600 12px/1.15 system-ui;
+  color:#fffced;background:#235747ed;border:1px solid #f5f4ddce;
+  box-shadow:0 2px 6px #13281c50
+}
+#lake-person::after {
+  content:'';position:absolute;bottom:-4px;left:50%;width:6px;height:6px;
+  transform:translateX(-50%) rotate(45deg);background:#235747;
+  border-right:1px solid #fff9de;border-bottom:1px solid #fff9de
+}
+#app.clean #lake-person {display:none}
+#app.suite #load {
+  background:linear-gradient(90deg,#0b2728ed,#102d2890 44%,#112b2300 82%),
+    linear-gradient(0deg,#0b2329bc,transparent 55%),
+    #294f45 url('/shared/lake.webp') center/cover no-repeat;
+  justify-items:start;align-items:end
+}
+#app.suite .loading-inner {
+  align-items:flex-start;max-width:min(540px,88vw);margin:0 6vw max(55px,12vh);
+  text-align:left;color:#fdf9ed;gap:16px
+}
+#app.suite .loadbrand{color:#fff9ea;font-size:clamp(48px,6vw,86px);text-shadow:0 4px 18px #10271f70}
+#app.suite .loading-inner::before{content:"山水之间  /  杭州";color:#f8dbaa;font-size:14px;letter-spacing:3px}
+#app.suite .loading-inner::after{content:"从武状元坊出发，沿水边走到霁虹桥。";font-size:15px;line-height:1.6;color:#fff9e8e0}
+#app.suite #load:not(.done)::after{content:"游览画面　长桥 · 雷峰夕照　© OpenStreetMap";font-size:12px;color:#fff8e6;position:absolute;bottom:16px;right:24px}
+#app.suite #status {color:#fff9e8;font-size:14px;letter-spacing:.08em}
+#app.suite .bar{width:min(360px,80vw);height:3px;background:#fffcf03b}
+#app.suite #fill{background:#f4d6a7}
+#app.suite #load:has(#status button) .loading-inner::after {display:none}
+#app.clean ~ #suite-return{display:none}
+#app.clean #restore:not(:focus-visible,:hover){opacity:0;transition:opacity .22s .18s}
+#suite-return{position:fixed;z-index:8;left:3.2vw;top:134px;padding:9px 15px;border-radius:26px;background:#fffcf0e8;color:#23463e;text-decoration:none;font:600 13px system-ui;box-shadow:0 2px 8px #21332126}
+#suite-return:is(:focus-visible,:hover){background:#fffdf2;outline:2px solid #386555}
+body:not([data-ready=true]) #suite-return{left:6vw;top:6vh;color:#fff8e6;background:#193a33a6;border:1px solid #fff5da55}
+@media(max-height:640px),(max-width:900px){#suite-return{top:98px;padding:7px 11px}}
+#hud #lake-view{position:absolute;right:calc(var(--side) + 142px);top:calc(var(--top) + 57px);min-height:42px;display:inline-flex;align-items:center;gap:7px;padding:0 15px;border-radius:26px;color:#fffaf0;background:#205146eb;box-shadow:0 4px 15px #17342526;font-size:13px;pointer-events:auto}
+#hud #lake-view kbd{border-color:#fffa;color:#fff9df}
+#app:is(.wl-overview-active,.clean,.wl-talking) #lake-view,
+body.lake-viewing :is(#hud,#suite-return){visibility:hidden;pointer-events:none}
+@media(max-width:900px){#hud #lake-view{right:calc(var(--side) + 108px);top:calc(var(--top) + 65px)}#hud #lake-view kbd{display:none}}

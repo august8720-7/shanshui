@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#133f38">
+<meta name="description" content="在杭州西湖自由漫步、泛舟或鸟瞰。穿过苏堤六桥，走进浴鹄湾。">
+<title>西湖漫游 · 杭州</title>
+<link rel="icon" href="./mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<main id="app">
+  <canvas id="lake" tabindex="0" aria-label="三维西湖。拖动环顾，WASD 移动，M 打开游览地图，H 查看操作。"></canvas>
+  <div id="hud"></div>
+  <div id="layers"></div>
+  <div id="load" aria-live="polite">
+    <div class="loading-inner">
+     <div class="loadbrand">西湖漫游<span class="seal">杭州</span></div>
+     <div class="bar"><i id="fill"></i></div>
+     <div id="status">正在展开湖山</div>
+    </div>
+  </div>
+</main>
+<noscript>请在浏览器中开启 JavaScript 和 WebGL 2 以漫游西湖。</noscript>
+<script type="module" src="./src/main.js"></script>
+</body></html>

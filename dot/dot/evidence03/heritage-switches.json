@@ -1,0 +1,317 @@
+{
+  "layers": 31,
+  "fittings": 65,
+  "switches": [
+    {
+      "layer": "yuhu",
+      "stored": 11214,
+      "expanded": 47214,
+      "circles": 0,
+      "parts": [
+        "fixtures:yuhu"
+      ]
+    },
+    {
+      "layer": "lang",
+      "stored": 24426,
+      "expanded": 34594,
+      "circles": 0,
+      "parts": []
+    },
+    {
+      "layer": "baybridge",
+      "stored": 4720,
+      "expanded": 20060,
+      "circles": 0,
+      "parts": []
+    },
+    {
+      "layer": "su",
+      "stored": 36518,
+      "expanded": 189776,
+      "circles": 0,
+      "parts": [
+        "edging:138",
+        "field-dawn",
+        "field-lotus",
+        "field-record",
+        "fixtures:11",
+        "fixtures:136",
+        "fixtures:138",
+        "fixtures:139",
+        "fixtures:142",
+        "fixtures:144",
+        "fixtures:150",
+        "fixtures:2137",
+        "side:酿叶亭",
+        "su-dongpu",
+        "su-kuahong",
+        "su-suolan",
+        "su-wangshan",
+        "su-yadi",
+        "su-yingbo"
+      ]
+    },
+    {
+      "layer": "lotus",
+      "stored": 14782,
+      "expanded": 32918,
+      "circles": 7,
+      "parts": [
+        "vault:1399",
+        "walkway:1399"
+      ]
+    },
+    {
+      "layer": "west",
+      "stored": 28418,
+      "expanded": 49158,
+      "circles": 0,
+      "parts": [
+        "side:三台阁",
+        "vault:278",
+        "vault:279",
+        "vault:282",
+        "vault:283"
+      ]
+    },
+    {
+      "layer": "fish",
+      "stored": 28893,
+      "expanded": 50817,
+      "circles": 0,
+      "parts": [
+        "side:藏山阁"
+      ]
+    },
+    {
+      "layer": "duan",
+      "stored": 19680,
+      "expanded": 46732,
+      "circles": 0,
+      "parts": [
+        "side:圣塘闸亭",
+        "vault:121"
+      ]
+    },
+    {
+      "layer": "bai",
+      "stored": 34336,
+      "expanded": 94344,
+      "circles": 0,
+      "parts": [
+        "edging:133",
+        "fixtures:10",
+        "fixtures:120",
+        "fixtures:122",
+        "fixtures:133",
+        "vault:119"
+      ]
+    },
+    {
+      "layer": "ping",
+      "stored": 8127,
+      "expanded": 22656,
+      "circles": 0,
+      "parts": []
+    },
+    {
+      "layer": "xiling",
+      "stored": 20624,
+      "expanded": 48576,
+      "circles": 0,
+      "parts": [
+        "edging:9",
+        "side:观乐楼",
+        "vault:118"
+      ]
+    },
+    {
+      "layer": "willow",
+      "stored": 2018,
+      "expanded": 2018,
+      "circles": 6,
+      "parts": []
+    },
+    {
+      "layer": "fountain",
+      "stored": 39177,
+      "expanded": 43595,
+      "circles": 0,
+      "parts": [
+        "fixtures:fountain",
+        "quay:0",
+        "stone:fountain"
+      ]
+    },
+    {
+      "layer": "ruan",
+      "stored": 12276,
+      "expanded": 12276,
+      "circles": 40,
+      "parts": []
+    },
+    {
+      "layer": "chang",
+      "stored": 12458,
+      "expanded": 34898,
+      "circles": 0,
+      "parts": [
+        "fixtures:chang"
+      ]
+    },
+    {
+      "layer": "wuzhuang",
+      "stored": 21350,
+      "expanded": 28414,
+      "circles": 0,
+      "parts": [
+        "stone:wuzhuang",
+        "wuzhuang-eave"
+      ]
+    },
+    {
+      "layer": "field-gate",
+      "stored": 4308,
+      "expanded": 4308,
+      "circles": 0,
+      "parts": [
+        "field-gate",
+        "field-opposite"
+      ]
+    },
+    {
+      "layer": "court",
+      "stored": 24093,
+      "expanded": 39318,
+      "circles": 0,
+      "parts": [
+        "vault:315",
+        "walkway:315"
+      ]
+    },
+    {
+      "layer": "field-map",
+      "stored": 2547,
+      "expanded": 2547,
+      "circles": 0,
+      "parts": []
+    },
+    {
+      "layer": "lei",
+      "stored": 35075,
+      "expanded": 198028,
+      "circles": 0,
+      "parts": [
+        "fixtures:lei",
+        "side:四望亭",
+        "stone:lei"
+      ]
+    },
+    {
+      "layer": "bao",
+      "stored": 6298,
+      "expanded": 39268,
+      "circles": 0,
+      "parts": [
+        "stone:bao"
+      ]
+    },
+    {
+      "layer": "wushan",
+      "stored": 56198,
+      "expanded": 123138,
+      "circles": 0,
+      "parts": [
+        "stone:wushan"
+      ]
+    },
+    {
+      "layer": "yue",
+      "stored": 40190,
+      "expanded": 64982,
+      "circles": 0,
+      "parts": [
+        "side:风雨亭",
+        "stone:yue",
+        "transition:610"
+      ]
+    },
+    {
+      "layer": "stele",
+      "stored": 6747,
+      "expanded": 23508,
+      "circles": 0,
+      "parts": [
+        "stone:stele"
+      ]
+    },
+    {
+      "layer": "renfeng",
+      "stored": 6372,
+      "expanded": 18184,
+      "circles": 0,
+      "parts": []
+    },
+    {
+      "layer": "hu",
+      "stored": 11976,
+      "expanded": 42102,
+      "circles": 0,
+      "parts": [
+        "stone:hu"
+      ]
+    },
+    {
+      "layer": "ji",
+      "stored": 10406,
+      "expanded": 38360,
+      "circles": 0,
+      "parts": []
+    },
+    {
+      "layer": "peaks",
+      "stored": 8495,
+      "expanded": 25072,
+      "circles": 0,
+      "parts": [
+        "fixtures:peaks",
+        "stone:peaks"
+      ]
+    },
+    {
+      "layer": "moon",
+      "stored": 6564,
+      "expanded": 18760,
+      "circles": 0,
+      "parts": [
+        "side:我心相印亭"
+      ]
+    },
+    {
+      "layer": "bell",
+      "stored": 22034,
+      "expanded": 45282,
+      "circles": 0,
+      "parts": [
+        "fixtures:bell",
+        "stone:bell"
+      ]
+    },
+    {
+      "layer": "island",
+      "stored": 41013,
+      "expanded": 76378,
+      "circles": 0,
+      "parts": [
+        "side:南舒亭"
+      ]
+    }
+  ],
+  "scope": "Single isolated layer vs the corresponding live branch. Disabled sub-part: remaining IDs and face counts, original layer contacts. For component visibility only; no GPU, camera or visual claim.",
+  "restored": {
+    "stored": 601333,
+    "expanded": 1517281,
+    "contacts": 53
+  }
+}

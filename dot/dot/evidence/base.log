@@ -1,0 +1,11 @@
+yuhu 570m [ '南岸@139.0', '西岸@364.5', '廊亭@395.0', '霁虹桥@465.3', '东岸@521.5' ] 0 blocked []
+su 2700m [
+bridges 2465m [
+lake 4757m undefined 0 blocked []
+bai 1148m [ '断桥@96.1', '锦带桥@635.5' ] 0 blocked []
+loop 10696m [
+cove 438m undefined 0 blocked []
+PASS 29 named stops, 10 classic scenes, 7 routes, mode and navigation tests
+PASS adaptive grid coverage and shared-edge continuity
+PASS gait, all seven clothing variants and fountain geometry
+PASS 28 modules / 256734 triangles

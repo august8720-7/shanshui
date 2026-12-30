@@ -1,0 +1,49 @@
+{
+  "release": "Dot05",
+  "build": {
+    "sha256": "a79d016c335ca7bcc344979ce07190c11d08f82e8bb4330350e0dfe61c16fad1",
+    "bytes": 58375975,
+    "repeatedByteForByte": true
+  },
+  "baseline": {
+    "version": "Dot04 I11",
+    "sha256": "0cb881c01caa1cecf77467248ec82f5bd6117fa9de095c16bf65f13160513a38",
+    "bytes": 58320652
+  },
+  "immutableCoreData": {
+    "lake": "5b8f8cfa333114228cb0dd4451de7dff477ca4f2d9f5ed508e866593b2ae8bdc",
+    "handGLBs": 32,
+    "blenderMasters": 2
+  },
+  "sourcePacks": {
+    "architectural": "A01r · authored roof geometry remains the default",
+    "bridge": "B02r · existing named pavements only"
+  },
+  "CPUVerification": {
+    "tests": [
+      "lint",
+      "verify",
+      "slots",
+      "follow25",
+      "passages",
+      "fieldplay",
+      "arrival-zoom",
+      "arrivals",
+      "brightwater",
+      "firmament",
+      "foliage-color",
+      "hills",
+      "koi",
+      "margins",
+      "meadow-stream",
+      "penumbra",
+      "prune",
+      "shore",
+      "stations",
+      "street-stream"
+    ],
+    "waterAndCanopySHA256": "754bc47ba099f88f9272c6557462005fcc2c799132fd5c2a6e2f65a6893fa3d0",
+    "uplandSHA256": "143ab22dddad87fd0e108b23f23b1a24d4710f872c0097cd5e49181b9a057518",
+    "bridgeSHA256": "5aeb4f2567074d878246fcd353839e0ccece077e444c413346ee23604e1c727f"
+  }
+}

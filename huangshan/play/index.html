@@ -1,0 +1,219 @@
+<!doctype html><html data-arrival lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>黄山山径 · 数字漫游</title><link rel="icon" href="data:,">
+<style>html[data-arrival] body{margin:0;background:#0c2524}
+html[data-arrival] body > :not(#arrival):not(script):not(style):not(noscript){visibility:hidden}
+#arrival[hidden]{display:none!important}
+#arrival{position:fixed;inset:0;z-index:100000;display:grid;align-items:end;justify-items:stretch;overflow:auto;isolation:isolate;background:#173b38;color:#fffdf2;font-family:system-ui,"Microsoft YaHei","PingFang SC",sans-serif}
+#arrival::before{position:fixed;inset:0;z-index:-1;content:"";background:linear-gradient(90deg,#0d2324f4 0%,#0e2523a6 48%,transparent 78%),linear-gradient(0deg,#102421 1%,#12302c20 58%)}
+
+#arrival>.arrival-wrap{position:relative;width:min(680px,100%);box-sizing:border-box;padding:clamp(22px,5.7vw,86px) clamp(20px,6vw,96px) calc(clamp(28px,11vh,108px) + env(safe-area-inset-bottom,0px))}
+#arrival .arrival-kicker{font-size:.875rem;letter-spacing:.145em;color:#f7ddb2;font-weight:700;margin:0 0 10px;text-shadow:0 1px 8px #000}
+#arrival .arrival-title{position:static;margin:0;color:#fff8e5;font-size:clamp(42px,8vw,86px);font-weight:700;line-height:1.04;letter-spacing:.035em;font-family:"Songti SC","SimSun",serif;text-shadow:0 3px 18px #0c242a}
+#arrival .arrival-deck{font-size:1rem;margin:18px 0 26px;max-width:38ch;line-height:1.55;color:#f6f2e8}
+#arrival .arrival-stage{font-size:.94rem;margin:4px 0 14px;min-height:1.55em;display:flex;gap:8px;align-items:center}
+#arrival .arrival-spinner{display:inline-block;flex:0 0 14px;width:14px;height:14px;box-sizing:border-box;border:2px solid #e7d5ad5c;border-top-color:#eed39d;border-radius:50%;animation:arrival-spin .9s linear infinite}
+#arrival[data-state="waiting"] .arrival-spinner,#arrival[data-state="failed"] .arrival-spinner,#arrival[data-state="unsupported"] .arrival-spinner{display:none}
+#arrival .arrival-links{position:static;display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:none;box-shadow:none;padding:0;border:none;margin:0;max-width:none;transform:none}
+#arrival .arrival-links a,#arrival .arrival-links button{min-height:44px;min-width:44px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;font:700 .91rem/1.2 system-ui,sans-serif;color:#fff8e6;text-decoration:none;background:#153e39ed;border:1px solid #d3e4d25e;border-radius:10px;padding:0 .9rem;text-shadow:none;margin:0}
+#arrival .arrival-links a.primary,#arrival .arrival-links button{background:#f8e4be;color:#2a3526;border-color:transparent}
+#arrival .arrival-links :focus-visible,.arrival-fine :focus-visible{outline:3px solid #ffc76b;outline-offset:2px}
+#arrival [hidden]{display:none!important}
+.arrival-fine{position:fixed;right:12px;top:calc(env(safe-area-inset-top,0px) + 68px);left:auto;bottom:auto;z-index:20000;background:#173d36ed;color:#fff7df;border:1px solid #e3e7d36f;border-radius:8px;font:650 12px/1.4 system-ui;padding:6px 9px;pointer-events:none}
+.arrival-fine[hidden]{display:none}
+@keyframes arrival-spin{to{transform:rotate(360deg)}}
+@media(max-width:640px){#arrival::before{background:linear-gradient(0deg,#102623 6%,#112d29de 37%,#112d2952 66%,#142c2737 100%)}#arrival .arrival-wrap{padding-bottom:calc(34px + env(safe-area-inset-bottom,0px));padding-top:36vh}}
+@media(max-height:440px){#arrival .arrival-wrap{padding:14px 20px 20px}#arrival .arrival-deck{margin:8px 0 13px}#arrival .arrival-title{font-size:37px}.arrival-fine{top:60px}}
+@media(prefers-reduced-motion:reduce){#arrival .arrival-spinner{animation:none}}
+#arrival{--arrival-ink:11 29 34;--arrival-paper:#142a2b;background:var(--arrival-paper)}
+#arrival>.arrival-visual{position:fixed;inset:0;width:100%;height:100%;display:block;overflow:hidden;pointer-events:none;z-index:-2;background:var(--arrival-paper)}
+#arrival>.arrival-visual::before{content:"";position:absolute;inset:-12px;background: url(data:image/webp;base64,UklGRioBAABXRUJQVlA4IB4BAACQCwCdASpMACsAPxF0sVGsJyS6N3Lt+0AiCWUAxchF/lJVVbQnEID91EW9inlevWTY3vdrKQB4KNNMzk5ml9VHkJ/z6/yho/rb8zYxqNcazA1odFJtAgpc/WWYY6tLgawPiK/gwAD+5qh+5j5GLun4zwZphm93lNuKu5P0lqIrz73EsMNT7Kk6kgQDoNbKmaPmraSFuvNcgiShXZNhT6I93mr6YaFl7QEKTCvO4r+K6OIeioK4pix50MHWdfxRyx78l90FU/1NL2Jf8D5qPJRZ4Ez6WhEkei+KZPkL9GWmDIP3Yfe2MSPXAsaSAeN4MmQgiLFwneDtkfd5ituhIcoJDXdWV3vOJufplx5XmgRZgYHhAkn0jEGRMRctRgAA) 65% 48% / cover;filter:blur(11px);opacity:.92}
+#arrival>.arrival-visual .arrival-art{position:relative;display:block;width:100%;height:100%;object-fit:cover;object-position:65% 48%}
+#arrival::before{background:radial-gradient(ellipse 78% 72% at 0% 100%,rgb(var(--arrival-ink) / .97) 0%,rgb(var(--arrival-ink) / .75) 38%,rgb(var(--arrival-ink) / .22) 66%,transparent 91%),linear-gradient(0deg,rgb(var(--arrival-ink) / .96),rgb(var(--arrival-ink) / .68) 19%,rgb(var(--arrival-ink) / .12) 52%,transparent 72%)}
+#arrival .arrival-credit{font-size:.75rem;letter-spacing:.05em;color:#dfebe6;line-height:1.4;margin:13px 0 0;text-shadow:0 1px 6px #081d1b;opacity:.92}
+@media (max-width: 720px) and (orientation: portrait){#arrival>.arrival-visual{height:72vh;height:72svh}#arrival>.arrival-visual::before{background-image:url(data:image/webp;base64,UklGRmABAABXRUJQVlA4IFQBAADQDQCdASozAEQAPwVwrVGrpySitNse2XAgiWUAygNOEVzE38a6hX+MNk9+bh99z49f6wVANPprnQZGnB43aHeKZIQZ9Dr7xdUKcWU8Vxnrzhj9E0P+Z5E03c1Q9i2NMXg3sOfg5y7Q3sTf37JTMeN5UtQCl1PAAAD+BvPg9Lba4UTtRlwRgHYnWkP1x+mZLHonFW9Wpl9bMB/rwk4jAzmd4tYt2aFPquLGgHYn7Q5EN/XOsFgj8E3DiE+f65FZ5cOntoEjziAVE+NODGHvskYnwLBA3LosfZm2RPXj6k/T1ye2mkDeDrNbWroL5bHPZUc8/jWfbKOB2FJSkcv9XOcRDQqqZ2O0jrQI/ZEpDVjoMvhAN8wo+D9++KWGDCehSGAWue9jYSNckffGlTOqQH/Aw+nNhvSBdEXGS4YXhNViyKd8dIZDGjuoknN3guZBlkzoAAAA);background-position:center 46%}#arrival>.arrival-visual .arrival-art{object-position:center 46%}#arrival::before{background:linear-gradient(0deg,var(--arrival-paper) 24%,rgb(var(--arrival-ink) /.94) 39%,rgb(var(--arrival-ink) /.62) 53%,rgb(var(--arrival-ink) /.13) 67%,transparent 82%)}#arrival>.arrival-wrap{padding-top:min(36vh,270px);padding-bottom:calc(29px + env(safe-area-inset-bottom,0px))}#arrival .arrival-credit{margin-top:11px}}
+@media (max-height:440px){#arrival>.arrival-wrap{padding-top:14px;padding-bottom:calc(17px + env(safe-area-inset-bottom,0px))}#arrival .arrival-credit{margin-top:7px}}
+
+</style><link rel="stylesheet" href="./experience-h-interface-7d4c4410d63a.css"><link id="arrival-css" rel="stylesheet" href="./scene.css" media="print" onload="this.dataset.loaded='yes';this.media='all'"><body><section id="arrival" data-app="huangshan" data-entry="experience-h-37f74c352493.js" data-state="loading" aria-labelledby="arrival-title"><picture class="arrival-visual"><source media="(max-width: 720px) and (orientation: portrait)" type="image/avif" srcset="./arrival-cover-mobile.avif?v=cf77db4865fa"><source media="(max-width: 720px) and (orientation: portrait)" type="image/webp" srcset="./arrival-cover-mobile.webp?v=3682e143f61b"><source type="image/avif" srcset="./arrival-cover.avif?v=704cb53b659c"><img class="arrival-art" width="896" height="504" src="./arrival-cover.webp?v=70d1b53e6b1c" alt="" fetchpriority="high" decoding="async"></picture><div class="arrival-wrap"><p class="arrival-kicker">黄山　／　山水之间</p><h1 class="arrival-title" id="arrival-title">黄山漫游</h1><p class="arrival-deck">沿石阶走进松林与峰谷。也可以先看全山平面图。</p><div class="arrival-stage"><span class="arrival-spinner" aria-hidden="true"></span><span id="arrival-live" role="status">正在准备 3D…</span></div><div class="arrival-links"><a class="primary" data-fallback href="./trip.html#explore">先看平面图</a><a href="../">作品集</a><button data-start hidden>加载 3D</button><button data-retry hidden>重试 3D</button></div><p class="arrival-credit">AI 创作的风景意境图</p></div></section><span class="arrival-fine" hidden>已可游玩 · 正在补齐近景细节</span><main></main><canvas id="guideOverlay" hidden></canvas><div id="labels"></div>
+<div id="shortcuts" hidden><strong>从这里开始</strong><button id="eastTour"><i data-i="lift"></i>东海上山</button><button id="stay"><i data-i="mt"></i>丹霞峰</button><button id="bTour"><i data-i="walk"></i>北海往返</button></div>
+<button id="cue" hidden></button><div id="branch" hidden></div>
+<button id="dawnTour" hidden title="丹霞峰上空 · 云海日出演示，非实时天气" aria-label="进入丹霞峰上空，预演云海日出"><svg viewBox="0 0 25 21" width="19" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M1 15h23m-19 4h15M12.5 1v3M2 6l2.5 2M23 6l-2.5 2M6 15a6.5 6.5 0 1 1 13 0"/></svg>云上日出 <em>›</em></button>
+<button id="keyInfo" title="查看管制与待核实路段" hidden><i></i>冬季管制 <em>›</em></button>
+<div id="railDatum" hidden></div>
+<header><div class="brand"><svg width="44" height="38" viewBox="0 0 52 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><circle cx="38" cy="8" r="5" fill="#d18a4d" stroke="none"/><path d="M1 34L15 12l5 7L26 4l9 20 5-7 11 17M9 34l6-10 2 4 9-15 9 21M25 34l3-6"/></svg><b>黄山漫游<small>HUANGSHAN · V14</small></b></div><div class="search"><i data-i="search"></i><input id="q" role="combobox" aria-label="搜索地点或索道" aria-expanded="false" aria-autocomplete="list" aria-haspopup="listbox" enterkeyhint="search" spellcheck="false" placeholder="搜地点、索道" autocomplete="off"><button id="list" aria-label="地点分类"><i data-i="grid"></i></button></div></header>
+<div id="top"><a class="gallery-back" href="../">作品集</a><button id="planar" aria-label="打开 2D 导览">2D 图</button><button id="trip" title="打开示范步道" aria-label="打开北海示范步道"><i data-i="book"></i>示范路线</button><button id="layers" aria-label="图层"><i data-i="layers"></i></button></div>
+<div id="tools"><button id="north" title="正北"><b>N</b><span>▲</span></button><button id="plus" title="放大">＋</button><button id="minus" title="缩小">−</button><button id="home" title="恢复全景"><i data-i="fit"></i></button></div>
+<div id="quietBar" role="group" aria-label="净景观察" hidden><button id="restore" title="恢复导览面板 · H 或 Esc"><svg viewBox="0 0 20 20"><path d="m11 4-6 6 6 6M5 10h12"/></svg>返回导览</button><button id="quietAngle" title="切换视角 · 方向键">换角度</button><button id="quietHome" title="回到全山俯瞰">全山</button><small id="quietWarn" hidden>仅看位置 · 注意通行限制</small></div>
+<aside hidden><div id="head"><span></span><button id="scenic" title="暂时收起面板和标签 · H" hidden><svg viewBox="0 0 20 20"><path d="M7 3H3v4m10-4h4v4M3 13v4h4m6 0h4v-4M6 13l3-5 2 3 1-2 3 4"/></svg>看景</button><button id="close" aria-label="关闭">×</button></div><section></section></aside>
+<div id="toast" hidden></div><div id="map" hidden><canvas width="260" height="260"></canvas><b>北</b></div>
+<div id="play" hidden></div>
+<div id="sectionHint" hidden><i></i>西海饭店 · 楼廓与步道重叠，剖视示意</div>
+<div id="railHud" hidden></div>
+<nav><button data-mode="all" class="on"><i data-i="mt"></i>全山俯瞰</button><button data-mode="orbit"><i data-i="orbit"></i>3D 环游</button><button data-mode="walk"><i data-i="walk"></i>下去走走</button><button data-mode="plan"><i data-i="path"></i>路线预演</button></nav>
+<footer><a href="./sources.html">资料与限制</a>　<a href="https://www.openstreetmap.org/copyright" target="_blank">© OpenStreetMap</a> · <a href="./sources.html#satellite">Copernicus DEM / S2</a>　<a href="./winter-check.html">景区示意 · 非导航</a></footer>
+<div id="load"><div><span class="miniTitle">安徽 · 黄山　 /　冬季篇</span><b>黄山漫游</b><p role="status" aria-live="polite">正在铺开山脊与步道…</p><progress id="steps" max="1" value=".01" aria-label="三维载入进度"></progress><a id="lightFallback" href="./trip.html#explore">打开轻量导览 ↗</a>　<a href="./sources.html">资料与限制</a>　<a href="../">返回作品集</a></div></div>
+<script>
+const link=new URL('./trip.html',location.href),params=new URLSearchParams(location.search)
+function retainChoices(params){
+ const v=new URLSearchParams()
+ const ban=[...new Set((params.get('ban')||'').split(',').filter(x=>/^\d{1,3}$/.test(x)&&+x<182).map(Number))]
+ const stop=[...new Set((params.get('stop')||'').split(',').filter(x=>['east','yungu','yuping','taiping','xihai'].includes(x)))]
+ if(ban.length)v.set('ban',ban.join(','))
+ if(stop.length)v.set('stop',stop.join(','))
+ for(const k of []){
+  const x=params.get(k)
+  if(x&&(k==='bus'?/^\d{3,4}$/:/^[a-zA-Z0-9.,]{1,48}$/).test(x))v.set(k,x)
+ }
+ return v.size?'?'+v.toString().replace(/%2C/ig,','):''
+}
+function localAnchor(el,suffix){
+ const href=el?.getAttribute('href')||''
+ const route=href.match(/^\.\/(index|trip|sources|winter-check)\.html(?:\?[^#]*)?(#.*)?$/)
+ if(route)el.setAttribute('href','./'+route[1]+'.html'+suffix+(route[2]||''))
+}
+link.search=retainChoices(params)
+for(const a of document.querySelectorAll('footer a,#load a'))localAnchor(a,link.search)
+const target=new URLSearchParams(location.hash.slice(1))
+link.hash='explore'
+if(target.has('start')||target.has('place')||target.has('walk')||target.has('sun')||target.has('ride'))link.hash=target.toString()
+if(target.has('route'))link.hash=({A:'east',B:'north',east:'east',west:'west'})[target.get('route')]||'explore'
+document.getElementById('lightFallback').href=link.href
+window.fail=reason=>{
+ const d=document.getElementById('load')
+ if(d.classList.contains('fallback'))return
+ d.hidden=false;d.classList.add('fallback')
+ const msg=reason==='unsupported'?'当前浏览器未启用 WebGL 2。':reason==='lost'?'设备中断了三维绘制。':'三维场景载入未完成。'
+ d.querySelector('p').textContent=msg+'轻量图仍可查看全山、地名和索道。'
+ for(const e of document.body.children)if(e!==d)e.inert=true
+ if(reason!=='unsupported'&&reason!=='lost')console.warn('三维场景未载入',reason)
+}
+window.addEventListener('unhandledrejection',e=>window.fail(e.reason))
+window.addEventListener('error',e=>window.fail(e.error))
+</script>
+<script>(()=>{ 'use strict';
+ const arrival=document.querySelector('#arrival'), mode=arrival.dataset.app
+ const hw=mode==='huangshan', msg=arrival.querySelector('[role="status"]'), startBtn=arrival.querySelector('[data-start]'),retry=arrival.querySelector('[data-retry]'), fallback=arrival.querySelector('[data-fallback]'),fine=document.querySelector('.arrival-fine');
+ const css=document.querySelector('#arrival-css'), initial='./'+arrival.dataset.entry
+ const connection=navigator.connection
+ let begun=false,done=false,failed=false,observer,oldFlag='',fontRestored=false,slow,idleStarted=false,latePending=0,lateFailed=0
+ const waiting=(()=>{try{return navigator.onLine===false||connection?.saveData||['2g','slow-2g'].includes(connection?.effectiveType)}catch{return false}})()
+ const afterFrames=f=>requestAnimationFrame(()=>requestAnimationFrame(f))
+ const nextTask=()=>new Promise(ok=>requestAnimationFrame(()=>setTimeout(ok,0)))
+ const whenIdle=f=>(window.requestIdleCallback?requestIdleCallback(f,{timeout:1200}):setTimeout(f,350))
+ let image
+ const tasks=[]
+ const note=text=>{if(msg.textContent!==text)msg.textContent=text}
+ const reflect=()=>{if(done){fine.hidden=latePending===0;fine.textContent='已可游玩 · 正在补齐近景细节'}}
+ function finalReveal(){
+  if(done||failed)return
+  done=true;clearTimeout(slow);observer?.disconnect()
+  const wasInside=arrival.contains(document.activeElement)
+  afterFrames(()=>{
+   arrival.hidden=true;document.documentElement.removeAttribute('data-arrival')
+   if(wasInside){const target=document.querySelector(hw?'#simpleMap':'#lake');target?.focus({preventScroll:true})}
+   latePending=tasks.length;reflect()
+   whenIdle(async ()=>{
+    idleStarted=true
+    // A few requests at a time. One decoded texture is applied per animation frame.
+    let i=0
+    async function group(){
+     while(i<tasks.length){
+      const fn=tasks[i++]
+      try{
+       const apply=await fn()
+       await nextTask()
+       apply?.()
+      }catch{lateFailed++}finally{latePending--;reflect()}
+     }
+    }
+    await Promise.all([group(),group()])
+    document.documentElement.dataset.details=lateFailed?'partial':'ready'
+   })
+  })
+ }
+ function stage(state,text){
+  arrival.dataset.state=state
+  note(text);startBtn.hidden=state!=='waiting'
+  retry.hidden=state!=='failed';if(state==='failed'||state==='unsupported')clearTimeout(slow)
+ }
+ function bad(){if(done||failed)return;failed=true;observer?.disconnect();stage('failed','三维没有加载完成，可以重试，或先看轻量内容。')}
+ function support(){
+  const c=document.createElement('canvas');c.width=c.height=1
+  try{const gl=c.getContext('webgl2');if(!gl)return false;gl.getExtension('WEBGL_lose_context')?.loseContext();return true}catch{return false}
+ }
+ function watch(){
+  const load=document.querySelector('#load')
+  if(hw&&load?.hidden||!hw&&document.body.dataset.ready==='true'&&load?.classList.contains('done')){finalReveal();return}
+  if(hw&&load?.classList.contains('fallback')||!hw&&load?.querySelector('#status button')){
+   const txt=(load.querySelector(hw?'p':'#status')?.textContent||'')
+   if(/WebGL\s?2/i.test(txt)){failed=true;observer?.disconnect();stage('unsupported','当前浏览器不支持 WebGL 2，可以先看轻量内容。')}
+   else bad()
+   return
+  }
+  const txt=load?.querySelector(hw?'p':'#status')?.textContent?.trim()||''
+  const key=/地形|影像|展开|载入/.test(txt)?'world':/群山|步道|楼阁|栽柳|湖面|模型|渲染|索道/.test(txt)?'scene':''
+  if(key&&key!==oldFlag){
+   oldFlag=key
+   note(key==='world'?'正在准备地形和步道…':'正在生成可操作的三维场景…')
+  }
+ }
+ function cssAvailable(){
+  if(css.sheet||css.dataset.loaded==='yes'){css.rel='stylesheet';css.media='all';return Promise.resolve()}
+  return new Promise((ok,no)=>{
+   const fail=()=>no(Error('Styles unavailable'))
+   css.addEventListener('load',()=>{css.media='all';ok()},{once:true})
+   css.addEventListener('error',fail,{once:true})
+   setTimeout(()=>{if(css.sheet){css.media='all';ok()}else fail()},22000)
+  })
+ }
+ function begin(){
+  if(begun)return;begun=true
+  stage('loading','正在下载 3D 引擎…')
+  if(!support()){failed=true;stage('unsupported','当前浏览器不支持 WebGL 2，可以先看轻量内容。');return}
+  observer=new MutationObserver(watch);observer.observe(document.querySelector('#load'),{attributes:true,subtree:true,childList:true,characterData:true})
+  observer.observe(document.body,{attributes:true,attributeFilter:['data-ready']})
+  slow=setTimeout(()=>{if(!done&&!failed)note('网络较慢，3D 仍在准备。也可以先看轻量内容。')},12000)
+  cssAvailable().then(()=>import(initial)).then(watch).catch(bad)
+ }
+ startBtn.addEventListener('click',begin)
+ retry.addEventListener('click',()=>location.reload())
+ if(hw){
+  const original=document.querySelector('#lightFallback')
+  if(original)fallback.href=original.href
+ }
+ if(waiting)stage('waiting',navigator.onLine===false?'网络离线。联网后可以手动加载 3D。':'已保留低流量入口，需要时再加载 3D。')
+ else afterFrames(begin)
+ async function atlas(name){
+  if(!image){
+   image=new Promise((ok,no)=>{
+    const frame=new Image(); frame.decoding='async'
+    frame.onload=()=>ok(frame);frame.onerror=no;frame.src='./'+name
+   })
+  }
+  return image
+ }
+ function part(img,i,tile=128,cols=4){
+  const c=document.createElement('canvas');c.width=c.height=tile
+  const g=c.getContext('2d')
+  g.drawImage(img,tile*(i%cols),tile*Math.floor(i/cols),tile,tile,0,0,tile,tile)
+  return c
+ }
+ async function buffer(name){
+  const raw=new URL(name,location.href)
+  if(typeof DecompressionStream==='function'){
+   try{
+    const zip=new URL(raw);zip.pathname+='.gz'
+    const res=await fetch(zip.href)
+    if(res.ok){
+     const payload=await res.arrayBuffer()
+     const v=new Uint8Array(payload.slice(0,2))
+     if(v[0]===31&&v[1]===139)return await new Response(new Blob([payload]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()
+     // A host may transparently decode a static content encoding.
+     return payload
+    }
+   }catch{}
+  }
+  const r=await fetch(raw.href);if(!r.ok)throw Error('地形资源暂不可用');return r.arrayBuffer()
+ }
+ function defer(fn){tasks.push(fn)}
+ window.__exhibitStream={atlas,part,buffer,defer}
+})();
+</script><noscript><style>#arrival .arrival-stage,#arrival .arrival-deck{display:none}</style></noscript></body></html>

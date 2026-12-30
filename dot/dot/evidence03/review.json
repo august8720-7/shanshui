@@ -1,0 +1,1590 @@
+{
+  "format": 1,
+  "build": "WestLake Dot03 · Park01",
+  "files": {
+    "WestLake-Dot03.html": {
+      "bytes": 58287196,
+      "sha256": "a95f0a383b15a0713eeb98b8a5cd60fbf742698a09b3614c3f001b2ba909f827"
+    },
+    "WestLake-Dot03-51Views.html": {
+      "bytes": 57347226,
+      "sha256": "88d2580ee6b0cf405afcc14a77c0b51103efd717cd15ddd16cbbdfc59f0e4f77"
+    },
+    "WestLake-Dot03-Walk.mp4": {
+      "bytes": 2399850,
+      "sha256": "ff47d79f5ad154c7b0c2099ec3ff7d945836d39b18dff0f1fe2aa5a10fee3c60"
+    }
+  },
+  "scope": "Authoring and software-renderer checks. Not a field survey, a GPU benchmark, or proof of AAA quality.",
+  "environment": {
+    "engine": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "driver": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "node": "v24.24.0",
+    "offline": true,
+    "mobile": "Chromium touch and viewport simulation, not phone hardware"
+  },
+  "plan": {
+    "mapPlaces": [
+      {
+        "id": "wuzhuang",
+        "name": "武状元坊",
+        "mode": "high",
+        "point": [
+          -1077.35,
+          1853.73
+        ],
+        "button": "看门楼\nV",
+        "sha256": "6bb14e12b7ee9d437859aa1787ceb12f69ed77013e9fefb04e9a5305a3d63a39",
+        "ui": "wuzhuang-ui.jpg",
+        "screenHash": "168e63a490d36ce54341212ce80f3efeef7d575f20b5e0af68e4863f18c0a4ba"
+      },
+      {
+        "id": "field-gate",
+        "name": "武状元坊站",
+        "mode": "high",
+        "point": [
+          -1064.201864628752,
+          1877.836781029522
+        ],
+        "button": "看站台\nV",
+        "sha256": "3ef1571701c8a0282c187218da1ad1119eea811b9855a8ced03ba6b1e13134bc",
+        "ui": "field-gate-ui.jpg",
+        "screenHash": "0912a2ba0c00ddb7dd1b4b3c50761adc002eb82e809fcc97aa1328dc6c4df8f2"
+      },
+      {
+        "id": "yuhu",
+        "name": "浴鹄湾",
+        "mode": "high",
+        "point": [
+          -998.68,
+          1860.24
+        ],
+        "button": "望霁虹桥\nV",
+        "sha256": "7cd0fc3e9891712c6a8ec5f20870a2bbf530667de0758a42681488f18bee06d9",
+        "ui": "yuhu-ui.jpg",
+        "screenHash": "e3df7b9a862ef97efae48a22c5fe425570166b1928fd56b1c541b154e6d3a89b"
+      },
+      {
+        "id": "court",
+        "name": "子久草堂",
+        "mode": "high",
+        "point": [
+          -1085.19,
+          1764.27
+        ],
+        "button": "看花窗\nV",
+        "sha256": "c9b5342828bb50657ac6ddd88355caafad03055e6ccb25e68b2f853efc1c3fc6",
+        "ui": "court-ui.jpg",
+        "screenHash": "819857eccf68969c4985fda338006bf5c28215088d92f0d2834a54c338a93c56"
+      },
+      {
+        "id": "lang",
+        "name": "霁虹桥西廊",
+        "mode": "high",
+        "point": [
+          -1025.88,
+          1772.9
+        ],
+        "button": "看长廊\nV",
+        "sha256": "c595c2546918ac17c3b92ddf9923a887d9128f6db8c2703212ce42fcfe3207c2",
+        "ui": "lang-ui.jpg",
+        "screenHash": "089a8e4ae1dcb19a295144a83514c41aa7c7873774291b4a7be270a6bb94eb88"
+      },
+      {
+        "id": "baybridge",
+        "name": "霁虹桥",
+        "mode": "high",
+        "point": [
+          -1009.23,
+          1746.8
+        ],
+        "button": "看折桥\nV",
+        "sha256": "944d559080a6b87448bb48aaad07fc796b9ceeef82f004b44cee78f6bcd1d53e",
+        "ui": "baybridge-ui.jpg",
+        "screenHash": "2283dc934fde2423c87fa723fad2ad8222fbdeb7e08cbf2d418b3b13e9b3a6d9"
+      },
+      {
+        "id": "su",
+        "name": "苏堤春晓",
+        "mode": "high",
+        "point": [
+          -824.95,
+          -125.8
+        ],
+        "button": "望压堤桥\nV",
+        "sha256": "6a2b96c9bc3d80d8dcc9ddf3ea40d4fd32466b7e827d1557bfcc47f8e4df5eaa",
+        "ui": "su-ui.jpg",
+        "screenHash": "84185695ed08182556bc201917fc013dee9e2df68aac31abf40d35d43694535e"
+      },
+      {
+        "id": "stele",
+        "name": "御碑亭",
+        "mode": "high",
+        "point": [
+          -835.77,
+          -130.59
+        ],
+        "button": "看题字\nV",
+        "sha256": "7df612d1322d225877d61666ecfd82d200783a6d58b31f5aa7f60ef2421a8122",
+        "ui": "stele-ui.jpg",
+        "screenHash": "66fa5aefad68dc5f5d754b9662048baa92c4f4e4f48d772ec28136a086923784"
+      },
+      {
+        "id": "renfeng",
+        "name": "仁风亭",
+        "mode": "high",
+        "point": [
+          -1007.47,
+          -755.74
+        ],
+        "button": "看湖亭\nV",
+        "sha256": "410e9fbb77d39b421924475ebfac479503b6579d8f1f7dbd80bab8ab73a10a17",
+        "ui": "renfeng-ui.jpg",
+        "screenHash": "f00fbcc69f2be0a5a1c510fe4bf697deaa533f1f4344ca49d8f6039e2c9c5a07"
+      },
+      {
+        "id": "field-map",
+        "name": "苏堤导览图",
+        "mode": "high",
+        "point": [
+          -1033.833520936788,
+          -826.4063282117987
+        ],
+        "button": "看导览图\nV",
+        "sha256": "ee9729939fab2b7ee39b2fa9a9dab4677ff5458957dec596948f4429b9d19c24",
+        "ui": "field-map-ui.jpg",
+        "screenHash": "a6ba811b14e323cbf4d7f3ce9e4ab2cbae51d8c6760ced443e0cf5ece86175a7"
+      },
+      {
+        "id": "lotus",
+        "name": "曲院风荷",
+        "mode": "high",
+        "point": [
+          -1441.44,
+          -743.3
+        ],
+        "button": "看荷塘\nV",
+        "sha256": "b830359784b8394bb3f23c7b49c7b4e287205fda0623b10cbfdf7433737ec758",
+        "ui": "lotus-ui.jpg",
+        "screenHash": "4662510fbb2c1b17eec494c4f7c48c44d269787a212167919f3d789238f4ddd9"
+      },
+      {
+        "id": "west",
+        "name": "杨公堤",
+        "mode": "high",
+        "point": [
+          -1360,
+          152
+        ],
+        "button": "望西里湖\nV",
+        "sha256": "0fdc74b58448b21e05576f4505d8fcfa97ea318e95154f05bcfb7d9fd5acb483",
+        "ui": "west-ui.jpg",
+        "screenHash": "b219e116631c7af166e445b87b20664459eac2072a6604a4163e0df46fca66e7"
+      },
+      {
+        "id": "fish",
+        "name": "花港观鱼",
+        "mode": "high",
+        "point": [
+          -602.65,
+          1298.15
+        ],
+        "button": "看锦鲤\nV",
+        "sha256": "ec03cca7986ed45844a184018d9c7b2f416e3fff79a246a0189a431551a67167",
+        "ui": "fish-ui.jpg",
+        "screenHash": "194b1c27d15a8d7b82127fcce346d022fa9e0c651547f4273e5222fc12a7cc45"
+      },
+      {
+        "id": "duan",
+        "name": "断桥残雪",
+        "mode": "high",
+        "point": [
+          516.42,
+          -1805.58
+        ],
+        "button": "望断桥\nV",
+        "sha256": "99ee47b771b68083a920e586e6e6d7c7cf14f469f8672a21172c71f4f765cfa5",
+        "ui": "duan-ui.jpg",
+        "screenHash": "b67e01bc5510c6c0968a8324d3c1454b5b2abb4eee5f0e0317b28962a3493ceb"
+      },
+      {
+        "id": "bai",
+        "name": "白堤",
+        "mode": "high",
+        "point": [
+          110.37,
+          -1266.82
+        ],
+        "button": "望白堤\nV",
+        "sha256": "b9096a2999883655ca046c4075097ea24fa30bd6c4580fba16b3fba2434bda91",
+        "ui": "bai-ui.jpg",
+        "screenHash": "5b32b133e280d1639d04a7b5dad33afcf46f4bed585fd17940dffa2581997bd0"
+      },
+      {
+        "id": "ping",
+        "name": "平湖秋月",
+        "mode": "high",
+        "point": [
+          -48.3,
+          -1030.92
+        ],
+        "button": "望外湖\nV",
+        "sha256": "e1cfb4cb18175ac23f0944814680417f83a5652f3c78e2ce85cbef1323c906a0",
+        "ui": "ping-ui.jpg",
+        "screenHash": "f6efd06778e0a5aa8d053c95ab2541d94ffe9d5336f6e5e613c48f1faba1aee4"
+      },
+      {
+        "id": "bao",
+        "name": "保俶塔",
+        "mode": "high",
+        "point": [
+          110.31,
+          -2001.32
+        ],
+        "button": "看保俶塔\nV",
+        "sha256": "5470f1e424a7d9822fbb1dedc0c74493b256e2f86d343b37f77f589d659095ff",
+        "ui": "bao-ui.jpg",
+        "screenHash": "1cd985d744f207aaa724ae4934c702c81b250695a784133f74a16e234929813f"
+      },
+      {
+        "id": "yue",
+        "name": "岳王庙",
+        "mode": "high",
+        "point": [
+          -1174.67,
+          -1011.52
+        ],
+        "button": "看山门\nV",
+        "sha256": "31a310be56d3dda298eda2e8f761b4dfc48a76bfade72aa87cfa624c0996e886",
+        "ui": "yue-ui.jpg",
+        "screenHash": "d95276e7e1de673a700dc072d82a0ba5bc14ef2e1e8f961f202b95f8ae2e8cde"
+      },
+      {
+        "id": "xiling",
+        "name": "西泠桥",
+        "mode": "high",
+        "point": [
+          -798,
+          -1027
+        ],
+        "button": "看西泠桥\nV",
+        "sha256": "ce7d0f3217c864f4a058483042bf33bff4ea3394beaa2816fc7e4e5420b19757",
+        "ui": "xiling-ui.jpg",
+        "screenHash": "8de0f681584b781f575cf9392c3c04294d92c83102e0a7137b897fc3dd136c0d"
+      },
+      {
+        "id": "moon",
+        "name": "三潭印月",
+        "mode": "boat",
+        "point": [
+          -168.31,
+          597.52
+        ],
+        "button": "跟随",
+        "sha256": "f9e7d553578bb07bfed0b3a9bc9ed5509dc5294c10073201a7fc56ab3298a628",
+        "ui": "moon-ui.jpg",
+        "screenHash": "6faccf02616ee5bf9e953b8ec5c9285b4c5daf88be90cbf1d789f55f67734283"
+      },
+      {
+        "id": "hu",
+        "name": "湖心亭",
+        "mode": "high",
+        "point": [
+          -211,
+          -376
+        ],
+        "button": "看湖心亭\nV",
+        "sha256": "7310387d4790715697bb7951373566d692352725ee012875a4012ca7319dca57",
+        "ui": "hu-ui.jpg",
+        "screenHash": "437a4e29946fce8ce4437c825ce51e8765e48cd13be12f9a5d7007c418ba9051"
+      },
+      {
+        "id": "island",
+        "name": "小瀛洲",
+        "mode": "high",
+        "point": [
+          -84.42,
+          363.2
+        ],
+        "button": "看九曲桥\nV",
+        "sha256": "7d9359fd5e8bebf4de1d3983d75f8a105c735a9e075bb88eceb75f46887a17b4",
+        "ui": "island-ui.jpg",
+        "screenHash": "bb9c701a1539a4d7e8065900bac7e60edf95b399985f35f3c4f7c515ff8508f7"
+      },
+      {
+        "id": "ruan",
+        "name": "阮公墩",
+        "mode": "high",
+        "point": [
+          -501,
+          -422
+        ],
+        "button": "看湖心\nV",
+        "sha256": "600c6eac5310a5d39f3a7a12f6e954ac25d0801f632c42e221cacfaad697a966",
+        "ui": "ruan-ui.jpg",
+        "screenHash": "07d96f33fadd6da8f919e35b2958f66f98f230ad55b27737b78306630342d241"
+      },
+      {
+        "id": "chang",
+        "name": "长桥公园",
+        "mode": "high",
+        "point": [
+          792.35,
+          1020.83
+        ],
+        "button": "望雷峰塔\nV",
+        "sha256": "4519f2fb9fe621da916ca1fb22cea1f9555f6474508ce8e4cb94ff8abe0b0b7f",
+        "ui": "chang-ui.jpg",
+        "screenHash": "4e21418fa3e2398973745b48d3669d7962581bafa0746886577149c2ea51ca82"
+      },
+      {
+        "id": "lei",
+        "name": "雷峰夕照",
+        "mode": "high",
+        "point": [
+          336,
+          1277.2
+        ],
+        "button": "看雷峰塔\nV",
+        "sha256": "d0c2612911203c91935d3ff4c2ea57bad2d6f7bb3493422197720925b71669cd",
+        "ui": "lei-ui.jpg",
+        "screenHash": "6eec3fcf78ad36357823d903bd7a45fa47925ce754a8e1ed54aabb3e9a175d7c"
+      },
+      {
+        "id": "bell",
+        "name": "南屏晚钟",
+        "mode": "high",
+        "point": [
+          180.09,
+          1518.9
+        ],
+        "button": "听钟处\nV",
+        "sha256": "28332e467ebbbd637c8d0431111176fb5549ba0ff279d3c71fdd8149e3090c5f",
+        "ui": "bell-ui.jpg",
+        "screenHash": "bca6553948218bf331727bd1d004b0caa6b31b6bc3e0677c6f2734fce5724c76"
+      },
+      {
+        "id": "peaks",
+        "name": "双峰插云",
+        "mode": "high",
+        "point": [
+          -2295.63,
+          -544.54
+        ],
+        "button": "望双峰\nV",
+        "sha256": "22c599f093f2fd7d1868b887013f4eebad8272f30acde25522bdf406884d83b5",
+        "ui": "peaks-ui.jpg",
+        "screenHash": "7fa9ec39db4cf42ccf52055aa2ec1c8f7d1d32d8e435b598712aaccbf087d025"
+      },
+      {
+        "id": "willow",
+        "name": "柳浪闻莺",
+        "mode": "high",
+        "point": [
+          746.68,
+          326.59
+        ],
+        "button": "看岸柳\nV",
+        "sha256": "af37b0d54c14cab6857f966c2226cdba52073b6cf3d6201143a5a11ac2162ae5",
+        "ui": "willow-ui.jpg",
+        "screenHash": "fc89aa2457446ac284fe053bff999405524f2d9c328ce04737292b4636d10fdd"
+      },
+      {
+        "id": "ji",
+        "name": "集贤亭",
+        "mode": "high",
+        "point": [
+          1447,
+          -874
+        ],
+        "button": "看集贤亭\nV",
+        "sha256": "77f81f21878729c246d9b815d3e6d7f77b2814ef839d4a76beb1828bd64e53f1",
+        "ui": "ji-ui.jpg",
+        "screenHash": "99cef32f85199afb32652a4836a3483a1c27399540b12721e37612dcc46971ee"
+      },
+      {
+        "id": "wushan",
+        "name": "城隍阁",
+        "mode": "high",
+        "point": [
+          1753.27,
+          617.74
+        ],
+        "button": "看城隍阁\nV",
+        "sha256": "10a89b6fcde9b83117d8c5ec9543b7a49397ad5d777d10c86bb12468ea87f22f",
+        "ui": "wushan-ui.jpg",
+        "screenHash": "d599babf0071e9297bc7ea6348bc9af3a9b81a315f3ccdb19033b32e61755f21"
+      },
+      {
+        "id": "fountain",
+        "name": "湖滨音乐喷泉",
+        "mode": "high",
+        "point": [
+          1374.1,
+          -1263.4
+        ],
+        "button": "看喷泉\nV",
+        "sha256": "bbbdf3f406120861293481ee66bc40678a5eccbb68d41252e90dede0348bea62",
+        "ui": "fountain-ui.jpg",
+        "screenHash": "767165a27ad6c784d662bd2298ac4d8de839325f5267590fc0d34ae487c35557"
+      }
+    ],
+    "atlas": [
+      {
+        "key": "wuzhuang",
+        "file": "wuzhuang.jpg",
+        "sha256": [
+          "a9e0f42f9bdf82ac2b3d02a68a67175815cdee923c3c601a5a46cd8dfcdc99d5",
+          "ec48503dd7d5e1d62b5d0c0161944f20f6dee6ffa5dafc5abe4a1f25ebcd02ec"
+        ],
+        "identical": false,
+        "calls": [
+          1156,
+          1192
+        ],
+        "triangles": [
+          1101166,
+          1384967
+        ]
+      },
+      {
+        "key": "field-gate",
+        "file": "field-gate.jpg",
+        "sha256": [
+          "64c92d657454cb6bacca35e66c2517c507f58b3e539b6cb71787990e4ca0ad1f",
+          "7a11693fc4f9713b7ba716763f3bf4868427776261d3fee073c2d7ce49db0f2d"
+        ],
+        "identical": false,
+        "calls": [
+          2275,
+          2477
+        ],
+        "triangles": [
+          2173007,
+          2851075
+        ]
+      },
+      {
+        "key": "yuhu",
+        "file": "yuhu.jpg",
+        "sha256": [
+          "dfc7d681faad85202adee002f5ac225e4fc48b04c1f4797af57b70de9d96189a",
+          "e91e84d1aa9021a8795cd7e322fedcfd6719eca391e00ecbce6036ae1d103882"
+        ],
+        "identical": false,
+        "calls": [
+          1814,
+          1995
+        ],
+        "triangles": [
+          1759532,
+          2455833
+        ]
+      },
+      {
+        "key": "court",
+        "file": "court.jpg",
+        "sha256": [
+          "4be22fb9bd90aa21dc00fcf87d444a25f73ce19cb74de75dbd401bd252793733",
+          "f84bf6c0ec19689165a62748e0b21c21716027790bf5ccee3ee2f0cf06e7754d"
+        ],
+        "identical": false,
+        "calls": [
+          2070,
+          2262
+        ],
+        "triangles": [
+          2147790,
+          3180267
+        ]
+      },
+      {
+        "key": "lang",
+        "file": "lang.jpg",
+        "sha256": [
+          "1159106999a7bd6de6ae3fa901d95468e5bea40851765a5a4808e456fdf8037a",
+          "3c929e5db070d5cc1bd686d13dfd087155c1dc408c261ffed3610aff735a7fc9"
+        ],
+        "identical": false,
+        "calls": [
+          1896,
+          2030
+        ],
+        "triangles": [
+          1985031,
+          2571673
+        ]
+      },
+      {
+        "key": "baybridge",
+        "file": "baybridge.jpg",
+        "sha256": [
+          "45f5713e860d422a01ab40cdd33de7bf9f968cef091c46fd4d404ea59efaab82",
+          "a0302dca39e4b1aaf9b95c2962cd137dd0cc5e6477fb99d1374e0e35d187394d"
+        ],
+        "identical": false,
+        "calls": [
+          1726,
+          1842
+        ],
+        "triangles": [
+          1906371,
+          2510030
+        ]
+      },
+      {
+        "key": "su",
+        "file": "su.jpg",
+        "sha256": [
+          "a20a0b80a7204e540038f1533c0f8160aad667bebc385bef1d6cf5f4abc496a8",
+          "47c6884d26d22c01b3ad64b948e180e8d263f7f3bab961c2e50152c094d441ff"
+        ],
+        "identical": false,
+        "calls": [
+          1709,
+          1914
+        ],
+        "triangles": [
+          1563519,
+          2234241
+        ]
+      },
+      {
+        "key": "stele",
+        "file": "stele.jpg",
+        "sha256": [
+          "dcaa2272334d05b4b7227e2a381670796097c8fbdbc39fb45345d26374c8c294",
+          "5b59d4d63d3497bc878198162f5046439ccbd7081e88136b9be7bf45010d6f90"
+        ],
+        "identical": false,
+        "calls": [
+          1443,
+          1583
+        ],
+        "triangles": [
+          1427906,
+          1704212
+        ]
+      },
+      {
+        "key": "renfeng",
+        "file": "renfeng.jpg",
+        "sha256": [
+          "bfb963331b8f7819a664a1845a41b122731604a956c155cd483d1cc3f805a345",
+          "2fe486315da5a6837effd4660c4b9c5e05c2098f3d749cf6c489edb9e326a5d2"
+        ],
+        "identical": false,
+        "calls": [
+          1140,
+          1240
+        ],
+        "triangles": [
+          1159443,
+          1335496
+        ]
+      },
+      {
+        "key": "field-map",
+        "file": "field-map.jpg",
+        "sha256": [
+          "661720d10aeb7cc254431e3bb61a4f53cd5a338546c570e6467a1f6d572ce98a",
+          "cb6a7afb2fb70a392ac09acf2bd9f2a6f1668f3cc0190b878636c45f46a93123"
+        ],
+        "identical": false,
+        "calls": [
+          1389,
+          1534
+        ],
+        "triangles": [
+          1270571,
+          1337879
+        ]
+      },
+      {
+        "key": "lotus",
+        "file": "lotus.jpg",
+        "sha256": [
+          "483c6d768f4ac943b4487ef60d9617ec07f02c4650a2dcecc61b9b9fcc0e3fc2",
+          "95c11417dbe7aabd08aea1b32cbf95bc3ca55daabde9d4effbc9c67a2857983d"
+        ],
+        "identical": false,
+        "calls": [
+          1497,
+          1683
+        ],
+        "triangles": [
+          1460807,
+          1940500
+        ]
+      },
+      {
+        "key": "west",
+        "file": "west.jpg",
+        "sha256": [
+          "082a5be271da2bb90a8127f165ea63e879125f54ee99ae8727cbe17cfb06e2fa",
+          "6bb33e6879505e4b8ba288798c9410703da77deed333aeb4c18d569dae3e7b3a"
+        ],
+        "identical": false,
+        "calls": [
+          1355,
+          1503
+        ],
+        "triangles": [
+          1278833,
+          1555969
+        ]
+      },
+      {
+        "key": "fish",
+        "file": "fish.jpg",
+        "sha256": [
+          "d5cb7a4cee2b06ab69e4a53cbaeee3475123eca5357e1a0cbc1a836b28622b82",
+          "73f296d5e5dc72a8641ec40ff3b8334f44d1b290b88ca6cb31e6825534e44f68"
+        ],
+        "identical": false,
+        "calls": [
+          1217,
+          1436
+        ],
+        "triangles": [
+          1425918,
+          2041711
+        ]
+      },
+      {
+        "key": "duan",
+        "file": "duan.jpg",
+        "sha256": [
+          "adb779540c98df26e783889c722116727aa45026e07d90507f3d05395954e814",
+          "e332695295f359ea6927c8c537267535f78cd8b42cb030a01542dcf0e6e22b02"
+        ],
+        "identical": false,
+        "calls": [
+          1595,
+          1689
+        ],
+        "triangles": [
+          1358134,
+          1602273
+        ]
+      },
+      {
+        "key": "bai",
+        "file": "bai.jpg",
+        "sha256": [
+          "68ebab4ed9a3737ff1ff733d80d2ff47d4451bd0e71f29c67796a13661571eae",
+          "878565073530e5561c0a0f37b8221231b307a21463140a90a04a45cd64901bf5"
+        ],
+        "identical": false,
+        "calls": [
+          928,
+          994
+        ],
+        "triangles": [
+          721303,
+          1039027
+        ]
+      },
+      {
+        "key": "ping",
+        "file": "ping.jpg",
+        "sha256": [
+          "d67a3ae8c934c6e4b39e82b82e8bad134335b4f13c729d5847b3c270958327a7",
+          "ea3e965d0c47d9b5c7a192c9cdd59f503d7e0177d9cf64792a387ebfc7981c81"
+        ],
+        "identical": false,
+        "calls": [
+          1360,
+          1413
+        ],
+        "triangles": [
+          1379343,
+          1339626
+        ]
+      },
+      {
+        "key": "bao",
+        "file": "bao.jpg",
+        "sha256": [
+          "1e446d2d4fce30fe6ebaf42496c934a8afb9042b12cd1446a3111161edd0872d",
+          "a388902d187d2a50c275e3b2973f3cd7ee34423f8ea707fe26d3b152f4cc0c16"
+        ],
+        "identical": false,
+        "calls": [
+          467,
+          494
+        ],
+        "triangles": [
+          515891,
+          762381
+        ]
+      },
+      {
+        "key": "yue",
+        "file": "yue.jpg",
+        "sha256": [
+          "826615f4149fa940ea1549476f5ddcc29247300e6db4f6b97fb8ec20f90fab02",
+          "f08782ab72a3e3775f01a9417398be507dc776ac66d86f791ae504ec1ce56514"
+        ],
+        "identical": false,
+        "calls": [
+          950,
+          1088
+        ],
+        "triangles": [
+          882337,
+          1232561
+        ]
+      },
+      {
+        "key": "xiling",
+        "file": "xiling.jpg",
+        "sha256": [
+          "c0234d340d55391ffcbf071821315d81d03696ec81ffaf2a87bb47b7f2c1c13f",
+          "14f5e82189320cf8df3aaa18bb629e845c7e04a5665c63f9b6932e5d1e07779c"
+        ],
+        "identical": false,
+        "calls": [
+          1291,
+          1488
+        ],
+        "triangles": [
+          1205704,
+          1440835
+        ]
+      },
+      {
+        "key": "moon",
+        "file": "moon.jpg",
+        "sha256": [
+          "d117f450ab607c03c7020d6ceceb31002d86da3b18fb25f52ad4fd3607a5a6a6",
+          "96ddf76ccc8578e4a88f4c6a6e9ff0db4eaf2f7b333947241dbdd930a982554c"
+        ],
+        "identical": false,
+        "calls": [
+          1275,
+          1328
+        ],
+        "triangles": [
+          1017273,
+          1051170
+        ]
+      },
+      {
+        "key": "hu",
+        "file": "hu.jpg",
+        "sha256": [
+          "735cc5b02761bfb3f8310374b5c24622a19d096fe74c5644c1b9bc006a6ff9ec",
+          "4fe15796fa3549c034b12b5f4c6bf8ec2e2ba9f062d87978603fdbf22fc87cfd"
+        ],
+        "identical": false,
+        "calls": [
+          1369,
+          1478
+        ],
+        "triangles": [
+          1056532,
+          1463046
+        ]
+      },
+      {
+        "key": "island",
+        "file": "island.jpg",
+        "sha256": [
+          "50913d9017501ba62e0a9985a91fcdc912ebe8cdc642ae089a756c3ebfc0cde0",
+          "16ac3677b523bc50216a9c54780513617ed190c40c866895ae0f3e960fc787fd"
+        ],
+        "identical": false,
+        "calls": [
+          1299,
+          1467
+        ],
+        "triangles": [
+          1224913,
+          1436933
+        ]
+      },
+      {
+        "key": "ruan",
+        "file": "ruan.jpg",
+        "sha256": [
+          "a2bd8251088981367830168af67ff6235926681a8eb848b5c9e4ce8e2b1847dd",
+          "2996120199467f76c963510059b5b99d82442027811a08331220de3e7d876bdb"
+        ],
+        "identical": false,
+        "calls": [
+          1248,
+          1295
+        ],
+        "triangles": [
+          1046047,
+          1566265
+        ]
+      },
+      {
+        "key": "chang",
+        "file": "chang.jpg",
+        "sha256": [
+          "653987efafd3532babaac575d29770bd28495591ad99c7f37cbe1aa237496876",
+          "148c8e33fb4906b246d5ea5f53e5369d59fbcf0fc7973699b18777862230733a"
+        ],
+        "identical": false,
+        "calls": [
+          1363,
+          1449
+        ],
+        "triangles": [
+          1491803,
+          1588493
+        ]
+      },
+      {
+        "key": "lei",
+        "file": "lei.jpg",
+        "sha256": [
+          "399124651efcf4954477f3641243be11a16835c357f04ba79191bfa88d452558",
+          "65dda8d69ff5d6e00abedbf87ee0c97319ab2255fe24a1952b2337be1fb534d3"
+        ],
+        "identical": false,
+        "calls": [
+          1449,
+          1598
+        ],
+        "triangles": [
+          1359793,
+          1674309
+        ]
+      },
+      {
+        "key": "bell",
+        "file": "bell.jpg",
+        "sha256": [
+          "5cd694e63f8840ec0f4a0e278ea19b29f3089a6d81bcb4e9abaffc9bda2000b4",
+          "f7962955bc902eb342ce5d762cd2c96a64e527dea20712a022c7fcfb1352b8e9"
+        ],
+        "identical": false,
+        "calls": [
+          1435,
+          1545
+        ],
+        "triangles": [
+          1337831,
+          1768035
+        ]
+      },
+      {
+        "key": "peaks",
+        "file": "peaks.jpg",
+        "sha256": [
+          "bd57cb414e8fe3f0e86485df14d4197f8252cbe73ecea7fea9ccf0baed7d8ae9",
+          "9a6745165424a78a356f59fcbfb0b4120b7f5ebe96ed21e0a88f08adb44c243e"
+        ],
+        "identical": false,
+        "calls": [
+          489,
+          545
+        ],
+        "triangles": [
+          702209,
+          934207
+        ]
+      },
+      {
+        "key": "willow",
+        "file": "willow.jpg",
+        "sha256": [
+          "05b64d62257367072009e0499391bfc904e8909b7c72d9c1a814e3672dc363b7",
+          "76f4c4efa71fc27a9e026c2b5b3a8198264166f79bdef320aaa1845808e57026"
+        ],
+        "identical": false,
+        "calls": [
+          1392,
+          1539
+        ],
+        "triangles": [
+          1334169,
+          1328671
+        ]
+      },
+      {
+        "key": "ji",
+        "file": "ji.jpg",
+        "sha256": [
+          "a6a5cdb6793b0d08460c3b7cc0fe5aa0ba1570302c7dc9adec9229ee1947307f",
+          "f9a0e654f05b1d9cb2c631cc54ed7c3f2575ba40997403f4619f7d7f036c7d2b"
+        ],
+        "identical": false,
+        "calls": [
+          1139,
+          1183
+        ],
+        "triangles": [
+          739572,
+          1002391
+        ]
+      },
+      {
+        "key": "wushan",
+        "file": "wushan.jpg",
+        "sha256": [
+          "b41e51f8f17f38884f437ac7d725650667cd212161548fde3b47c0dffc17810a",
+          "96c7ffeded68ccc9a32bd6a477d241fcc5a4f7b4d1b7fb8e2f43899aaa0cceef"
+        ],
+        "identical": false,
+        "calls": [
+          920,
+          969
+        ],
+        "triangles": [
+          1118554,
+          1444923
+        ]
+      },
+      {
+        "key": "fountain",
+        "file": "fountain.jpg",
+        "sha256": [
+          "3e8e0e5a3bdebaab9d3ce2e967ea142adfdba438193fd003c5ef45e988e194b1",
+          "745dd236629c868875f4f812ac0f02bb8f60b9da8c36a96d64842314cee8e1af"
+        ],
+        "identical": false,
+        "calls": [
+          1405,
+          1510
+        ],
+        "triangles": [
+          1086954,
+          1231443
+        ]
+      },
+      {
+        "key": "gate:f:afternoon:summer:17.5",
+        "file": "gate-f-afternoon-summer-17.5.jpg",
+        "sha256": [
+          "2f8f0854a3cd982b19d8c2357ac7b6f03f41ec8bfff28a1eaf4ba91f58212afd",
+          "85eac9be66303f16f6acbc6e8bdc79ed3a89fca87acc6c367505e816294303c8"
+        ],
+        "identical": false,
+        "calls": [
+          1089,
+          1176
+        ],
+        "triangles": [
+          1164028,
+          1663421
+        ]
+      },
+      {
+        "key": "route-243:f:day:summer:20",
+        "file": "route-243-f-day-summer-20.jpg",
+        "sha256": [
+          "7c688f1dd29e67ec150516144e6c10a94b8317f0134f6c5572fd5c3bfd7c7308",
+          "e0eaadd010cd69c08a1c588a2286a6bf3ed9065f75a9e072029526c56f170a7e"
+        ],
+        "identical": false,
+        "calls": [
+          722,
+          823
+        ],
+        "triangles": [
+          1109151,
+          1692571
+        ]
+      },
+      {
+        "key": "route-417:f:night:summer:17",
+        "file": "route-417-f-night-summer-17.jpg",
+        "sha256": [
+          "d7f603425a43933bee7ef6b4ec5fc95988b4570cb7fd0f50151583dfedf29eb3",
+          "43cc3d0d597cdbebb586ff1c43918ff929642deaa325db8e42602d671dc2c7c9"
+        ],
+        "identical": false,
+        "calls": [
+          560,
+          704
+        ],
+        "triangles": [
+          1143482,
+          1815365
+        ]
+      },
+      {
+        "key": "baybridge:f:afternoon:summer:20",
+        "file": "baybridge-f-afternoon-summer-20.jpg",
+        "sha256": [
+          "7f423683b749f8487a790f9c85ec5ba6979f711a96335ec701c1b92c8d23c662",
+          "ed42315b0f5481d4f0b652679741ebfa453a63b90141f9317000dd6d9a78d61c"
+        ],
+        "identical": false,
+        "calls": [
+          539,
+          634
+        ],
+        "triangles": [
+          1136238,
+          1620441
+        ]
+      },
+      {
+        "key": "su::afternoon",
+        "file": "su--afternoon.jpg",
+        "sha256": [
+          "bc90782402dff1721ba6ea0326a0e0dc7cdc710450f0a2e4ad16e9f3c9adb0c0",
+          "ea23dda0091db997418273ad7f0e25adbbb25dd7638ed3cdc882592b2e8fb7bd"
+        ],
+        "identical": false,
+        "calls": [
+          1699,
+          1903
+        ],
+        "triangles": [
+          1570513,
+          2190177
+        ]
+      },
+      {
+        "key": "yuhu::afternoon",
+        "file": "yuhu--afternoon.jpg",
+        "sha256": [
+          "837584ed82f73987fb5463b800bf6c81f0e2bf7c40bcdf0da85ca8d20d5198b5",
+          "2fc5574812343fec34eb7f2ce5eab1cf8f1a2645cce7d1751d4f9e57c3647574"
+        ],
+        "identical": false,
+        "calls": [
+          1996,
+          2162
+        ],
+        "triangles": [
+          1817738,
+          2528797
+        ]
+      },
+      {
+        "key": "duan::day:winter",
+        "file": "duan--day-winter.jpg",
+        "sha256": [
+          "22a862e9f12666f1233fc5b548f2d2b89ae154622f8c0d714e4d6cc7773bc506",
+          "d04c4c43b02baef363d8217b1572168989f08ab1d85d2b322cd3e076fc6bb021"
+        ],
+        "identical": false,
+        "calls": [
+          1575,
+          1682
+        ],
+        "triangles": [
+          1174937,
+          1445023
+        ]
+      },
+      {
+        "key": "moon::night",
+        "file": "moon--night.jpg",
+        "sha256": [
+          "62f32a48974cb7c4811a6faa0b523444918e1978bb8b2987849793af571a8cae",
+          "ff28df9bcda88c6b5f5f682facc8e25ed82ede04a143b5886ce63aec03a382a9"
+        ],
+        "identical": false,
+        "calls": [
+          1284,
+          1348
+        ],
+        "triangles": [
+          1017017,
+          1100104
+        ]
+      },
+      {
+        "key": "chang::sunset",
+        "file": "chang--sunset.jpg",
+        "sha256": [
+          "d19c931a30d5bd25692fbe05fa93689252927d76c813d52e34f078dd3bb1a347",
+          "f9354501d75cc64ca4923a260628cba512e59f07cff5429705337e4a39ef1c78"
+        ],
+        "identical": false,
+        "calls": [
+          1446,
+          1535
+        ],
+        "triangles": [
+          1524303,
+          1686210
+        ]
+      },
+      {
+        "key": "ji::sunset",
+        "file": "ji--sunset.jpg",
+        "sha256": [
+          "ba40d1fded97bedcd57d58535972f93cd48fbaa265fa67afcd589373e1d1101b",
+          "1b6f3671f216c8ba2d271287e5a492bac4d91cc229e50010530841686b98f073"
+        ],
+        "identical": false,
+        "calls": [
+          1152,
+          1196
+        ],
+        "triangles": [
+          741620,
+          1014941
+        ]
+      },
+      {
+        "key": "lang::night",
+        "file": "lang--night.jpg",
+        "sha256": [
+          "d26b3dad337fccc98f6fac821f450956539ffcd0c63de3730afb058751fb61c4",
+          "b458ceb277a778149768aebec73dc5784f31905cddfb2abbbbc7732e2b9b6515"
+        ],
+        "identical": false,
+        "calls": [
+          1928,
+          2063
+        ],
+        "triangles": [
+          2073203,
+          2702505
+        ]
+      },
+      {
+        "key": "all::afternoon",
+        "file": "all--afternoon.jpg",
+        "sha256": [
+          "54c5b219a6f69fa5714e471c01a3866e4d1cdb7a0a0a0e010da9160d3f321e0d",
+          "280b3c17f21c10f492c0c9a210213a042b28b662037101dfd97cd9e2adcaa859"
+        ],
+        "identical": false,
+        "calls": [
+          1977,
+          1995
+        ],
+        "triangles": [
+          942999,
+          968589
+        ]
+      },
+      {
+        "key": "fountain::night",
+        "file": "fountain--night.jpg",
+        "sha256": [
+          "cfab168fd728852572c0c61cf782448d4226be315469f0f3d83d640ddebc83c8",
+          "70191b4bbfc3c4c3f4948347dc9c78699225f8e7c624c85fc4c46d768853b08e"
+        ],
+        "identical": false,
+        "calls": [
+          1424,
+          1518
+        ],
+        "triangles": [
+          1094048,
+          1214703
+        ]
+      },
+      {
+        "key": "lei::night",
+        "file": "lei--night.jpg",
+        "sha256": [
+          "5a28ea0ef12ddbc7d7d524ed49ae154ea24877ac130a715a95f33d5c81ae8abb",
+          "815e7b049864b9ec537b6a7aed46c24985188fb45db2856e0de71eac0a97819d"
+        ],
+        "identical": false,
+        "calls": [
+          1468,
+          1634
+        ],
+        "triangles": [
+          1372185,
+          1757193
+        ]
+      },
+      {
+        "key": "renfeng::afternoon:autumn",
+        "file": "renfeng--afternoon-autumn.jpg",
+        "sha256": [
+          "8dd6c146dd4cf5824897e62101a44c362a1e2c9addf16dc5f2d342828fabde77",
+          "e2c8801a6922491165d17f0099d20e4de89d96b1816a1746c4a7f6a5ca6d1a22"
+        ],
+        "identical": false,
+        "calls": [
+          1100,
+          1204
+        ],
+        "triangles": [
+          1146133,
+          1262165
+        ]
+      },
+      {
+        "key": "lotus::day:spring",
+        "file": "lotus--day-spring.jpg",
+        "sha256": [
+          "9894c409b688ba7a3f63a9f4c98316a108ccc1b5c46c499503cb8732fd04952b",
+          "58c485c9bc89830672ed38f828a4e53c3c2b884de12f42fb65e64e4c42d4b6b3"
+        ],
+        "identical": false,
+        "calls": [
+          1453,
+          1658
+        ],
+        "triangles": [
+          1275077,
+          1880569
+        ]
+      },
+      {
+        "key": "lang:f:afternoon",
+        "file": "lang-f-afternoon.jpg",
+        "sha256": [
+          "53e7be9288fc06be895bbe4dc95102d99dda5bdf147ebcad71f5424073240c29",
+          "de31b2fc7fc25556e12e1427c07a152656095999def7631791fd73f42d8fa4d3"
+        ],
+        "identical": false,
+        "calls": [
+          616,
+          843
+        ],
+        "triangles": [
+          1202671,
+          2103446
+        ]
+      },
+      {
+        "key": "route-55:o:afternoon:summer:20",
+        "file": "route-55-o-afternoon-summer-20.jpg",
+        "sha256": [
+          "cde63843db8000fcc76267856ca5730573544bcb7c8b5c451a0cd278777fe10c",
+          "d8c129d22546b65c499276edf3fd88fc32b37d0aad1a6efa5cfeece08b3b41e0"
+        ],
+        "identical": false,
+        "calls": [
+          352,
+          521
+        ],
+        "triangles": [
+          739219,
+          1240471
+        ]
+      },
+      {
+        "key": "all::night",
+        "file": "all--night.jpg",
+        "sha256": [
+          "5403e0a7b6629ae60dc3f52b6c4999db23edb8439b74c6a3c6e2f8855e8118ff",
+          "fccbe5da8a64d31e122da9d69d0c60b826c3afe39c374204dbab1cdf1c7916c2"
+        ],
+        "identical": false,
+        "calls": [
+          1977,
+          1995
+        ],
+        "triangles": [
+          942999,
+          968589
+        ]
+      },
+      {
+        "key": "wuzhuang::afternoon",
+        "file": "wuzhuang--afternoon.jpg",
+        "sha256": [
+          "63459baf5c1168ed5e3d3cb326a44a64befc544ad2bc0e743c46e762a5936a6c",
+          "fe2a000189e2a711daad7da7d0d385338040720db04c88f196f2fcddc6f99513"
+        ],
+        "identical": false,
+        "calls": [
+          1233,
+          1284
+        ],
+        "triangles": [
+          1174525,
+          1517409
+        ]
+      }
+    ],
+    "counts": {
+      "label": "Multi-pass triangles / renderer calls; sums per view, not framerates. Dot02 then Dot03.",
+      "places31": {
+        "calls": [
+          42061,
+          45763
+        ],
+        "triangles": [
+          40238256,
+          51010442
+        ]
+      },
+      "remaining20": {
+        "calls": [
+          25590,
+          27878
+        ],
+        "triangles": [
+          24362086,
+          32372689
+        ]
+      },
+      "all51": {
+        "calls": [
+          67651,
+          73641
+        ],
+        "triangles": [
+          64600342,
+          83383131
+        ]
+      }
+    },
+    "controls": [
+      "session",
+      "touch",
+      "pointer",
+      "map",
+      "entrance",
+      "bar",
+      "hand",
+      "bridges",
+      "gallery",
+      "destination",
+      "boat-land",
+      "east",
+      "round"
+    ],
+    "routes": [
+      "bridges",
+      "su",
+      "lake",
+      "bai",
+      "cove",
+      "loop",
+      "yuhu"
+    ],
+    "bridgeViews": [
+      {
+        "route": "yuhu",
+        "position": 398.45,
+        "metres": 399.9460825336856,
+        "mode": "shoulder",
+        "hud": {
+          "foot": [
+            441.0615737768597,
+            452.605088568771
+          ],
+          "rail": [
+            563.609375,
+            378.203125,
+            938,
+            488
+          ],
+          "behindBar": false,
+          "visible": true,
+          "title": "浴鹄湾 · 霁虹桥",
+          "position": "697",
+          "lens": "shoulder",
+          "button": "切到第一人称平视 (V)",
+          "route": "yuhu"
+        }
+      },
+      {
+        "route": "yuhu",
+        "position": 522.59,
+        "metres": 525.6730703023122,
+        "mode": "shoulder",
+        "hud": {
+          "foot": [
+            451.63373766825237,
+            479.75477442737144
+          ],
+          "rail": [
+            563.609375,
+            378.203125,
+            938,
+            488
+          ],
+          "behindBar": false,
+          "visible": true,
+          "title": "浴鹄湾 · 霁虹桥",
+          "position": "916.11",
+          "lens": "shoulder",
+          "button": "切到第一人称平视 (V)",
+          "route": "yuhu"
+        }
+      },
+      {
+        "route": "loop",
+        "position": 6469.6,
+        "metres": 6470.3682623078785,
+        "mode": "shoulder",
+        "hud": {
+          "foot": [
+            441.0615737768325,
+            452.60508856876515
+          ],
+          "rail": [
+            563.609375,
+            378.203125,
+            938,
+            488
+          ],
+          "behindBar": false,
+          "visible": true,
+          "title": "环湖漫步 · 一湖两堤",
+          "position": "604.8",
+          "lens": "shoulder",
+          "button": "切到第一人称平视 (V)",
+          "route": "loop"
+        }
+      },
+      {
+        "route": "yuhu",
+        "position": 398.45,
+        "metres": 399.9460825336856,
+        "mode": "high"
+      },
+      {
+        "route": "yuhu",
+        "position": 522.59,
+        "metres": 525.6730703023122,
+        "mode": "high"
+      },
+      {
+        "route": "loop",
+        "position": 10679.5,
+        "metres": 10681.465745069125,
+        "mode": "high"
+      }
+    ],
+    "viewerChecks": [
+      "desk",
+      "desk-field",
+      "zoom",
+      "focus",
+      "survey",
+      "survey",
+      "survey",
+      "survey",
+      "survey",
+      "survey",
+      "survey",
+      "survey",
+      "survey",
+      "survey",
+      "survey",
+      "survey",
+      "survey",
+      "survey",
+      "mobile",
+      "mobile-field",
+      "mobile-pinch",
+      "mobile-index",
+      "mobile-bridge",
+      "mobile-focus",
+      "landscape"
+    ]
+  },
+  "activity": {
+    "video": {
+      "codec_name": "h264",
+      "width": 896,
+      "height": 560,
+      "r_frame_rate": "1000/1",
+      "avg_frame_rate": "1125/356",
+      "duration": "19.936000",
+      "nb_frames": "63"
+    },
+    "frames": 63,
+    "unique": 58,
+    "wall": 19.935451984405518,
+    "maxError": 0.0004989681243898758,
+    "original": "a95f0a383b15a0713eeb98b8a5cd60fbf742698a09b3614c3f001b2ba909f827",
+    "sha256": "ff47d79f5ad154c7b0c2099ec3ff7d945836d39b18dff0f1fe2aa5a10fee3c60",
+    "last": {
+      "gl": 0,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "lens": "high",
+      "area": "霁虹桥",
+      "href": ""
+    },
+    "inputs": [
+      "view:high",
+      "key:V",
+      "view:shoulder",
+      "down:W",
+      "up:W",
+      "key:B",
+      "view:high",
+      "click:miniRoute",
+      "click:pause",
+      "route-slider:drag",
+      "route-slider:release"
+    ],
+    "audio": false
+  },
+  "cpu": {
+    "build": "a3dd41bf8396574d2d17ea385fa0370169d7911f2faef997ec962140e57abcd5",
+    "passed": 59,
+    "commands": [
+      "lint",
+      "verify",
+      "logic",
+      "grid",
+      "rig",
+      "slots",
+      "follow25",
+      "dot02",
+      "dot03",
+      "passages",
+      "fieldplay",
+      "arrival-zoom",
+      "arrivals",
+      "brightwater",
+      "clock",
+      "crown",
+      "firmament",
+      "fleet",
+      "flight",
+      "foliage-color",
+      "gutter",
+      "heath",
+      "herbarium",
+      "hills",
+      "idle",
+      "koi",
+      "labels",
+      "landings",
+      "leaf-bed",
+      "ledge",
+      "lotus",
+      "margins",
+      "meadow-stream",
+      "mulch",
+      "passers",
+      "penumbra",
+      "prune",
+      "remember",
+      "response",
+      "screen",
+      "seam",
+      "scull",
+      "shoots",
+      "shore",
+      "shrub",
+      "silhouettes",
+      "sleeves",
+      "stations",
+      "street-stream",
+      "streets",
+      "stroll",
+      "tea",
+      "traveller",
+      "device-metrics",
+      "camera-bends",
+      "first-section",
+      "second-section",
+      "heritage",
+      "crossings"
+    ]
+  },
+  "omissions": [
+    "No measurements on the recipient’s Windows GPU or real phone.",
+    "No guarantee of clean geometry outside sampled routes / viewpoints.",
+    "No live map, survey or licensed-reconstruction assertion.",
+    "Guide cameras and detail screenshots do not demonstrate continuous traversal."
+  ]
+}

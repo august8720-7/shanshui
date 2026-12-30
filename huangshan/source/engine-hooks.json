@@ -1,0 +1,127 @@
+[
+ {
+  "why": "预备环境与模型沿用同一组真实材质和灯光",
+  "find": "import{launchH as hsHMount}from",
+  "put": "import {beginTerrain as hsStart,finishTerrain as hsReady} from \"./h-scenery.mjs\";import{launchH as hsHMount}from"
+ },
+ {
+  "why": "让岩石、屋顶和后续加载的地标也使用同一套霜雪状态，已处理过的材质不重复注入",
+  "find": "r(t.paving),i.traverse(l=>{if(l.material)for(let p of Array.isArray(l.material)?l.material:[l.material])r(p)});",
+  "put": "const scan=()=>i.traverse(l=>{if(l.material)for(let p of Array.isArray(l.material)?l.material:[l.material])r(p)});r(t.paving),scan();"
+ },
+ {
+  "why": "开放同一套霜雪材质登记供地标完成时复用",
+  "find": "return{count:a,apply:c,get enabled(){return!!n.value}}",
+  "put": "return{count:a,apply:c,scan,get enabled(){return!!n.value}}"
+ },
+ {
+  "why": "利用生成地标的时间预编译地形与林冠。模型就绪后再登记阴影和裁剪",
+  "find": "let u=Ny(f),W=oW(f),g=I5(",
+  "put": "let u=Ny(f),S=HW({T:li,scene:n,renderer:o,land:h,cable:u,sites:{}}),K=w5({scene:n,land:h,network:y});hsStart({T:li,scene:n,renderer:o,land:h,camera:a,ctrl:p,canvas:Go});let W=oW(f),g=I5("
+ },
+ {
+  "why": "正式交互仍等待原建筑、路网和地形。复用先前已设好的阴影相机与天气",
+  "find": "let q=O5({T:li,scene:n,land:h}),S=HW({T:li,scene:n,renderer:o,land:h,cable:u,sites:W}),K=w5({scene:n,land:h,network:y}),Y=GW(",
+  "put": "hsReady({sites:W,frost:K});let q=O5({T:li,scene:n,land:h}),Y=GW("
+ },
+ {
+  "why": "地标注册时复用刚生成的几何包围球，不改变半径和原有显隐距离",
+  "find": "if(!c)return;c.geometry.computeBoundingSphere();let p=c.geometry.boundingSphere.center.clone().add(c.position);",
+  "put": "if(!c)return;if(!c.geometry.boundingSphere)c.geometry.computeBoundingSphere();let p=c.geometry.boundingSphere.center.clone().add(c.position);"
+ },
+ {
+  "why": "【推断】东门小坪原有铺石收窄泥缝，保留地坪边界、砖行和随机序列",
+  "find": "J=ne+.01+.105*m(),C=ne+.924-.096*m(),se=w+.018+.125*m(),E=w+.694-.117*m(),R=[{u:J+.06*m(),v:se+.05*m()},{u:C-.06*m(),v:se+.068*m()},{u:C-.068*m(),v:E-.055*m()},{u:J+.057*m(),v:E-.048*m()}]",
+  "put": "J=ne+.003+.01*m(),C=ne+.957-.012*m(),se=w+.004+.008*m(),E=w+.707-.011*m(),R=[{u:J+.011*m(),v:se+.01*m()},{u:C-.013*m(),v:se+.011*m()},{u:C-.012*m(),v:E-.009*m()},{u:J+.014*m(),v:E-.009*m()}]"
+ },
+ {
+  "why": "【推断】小坪石边保留窄倒角，减少厚黑边",
+  "find": "Ne=f(Mo(Le.u,ie,.121),Mo(Le.v,Q,.172),pe),Ae=f(Mo(Qe.u,ie,.121),Mo(Qe.v,Q,.172),pe)",
+  "put": "Ne=f(Mo(Le.u,ie,.044),Mo(Le.v,Q,.063),pe),Ae=f(Mo(Qe.u,ie,.044),Mo(Qe.v,Q,.063),pe)"
+ },
+ {
+  "why": "首屏在场景和光照更新后异步准备可见材质。准备期间保留原加载页，主画面实际绘制后才允许进场",
+  "find": "let ge=Y(a,y.person,G);",
+  "put": "if(oa?.preparing?.(ot))return;let ge=Y(a,y.person,G);"
+ },
+ {
+  "why": "把场景、画质预算、雾凇层和近景阴影交给漫游层",
+  "find": "land:h,sites:W,renderer:o,gateFixture:g}),oa.mount()",
+  "put": "land:h,sites:W,renderer:o,gateFixture:g,scene:n,quality:s,frost:K,shade:S}),oa.mount()"
+ },
+ {
+  "why": "渲染前由漫游层最终确定镜头",
+  "find": "a.updateMatrixWorld();if(oa?.renderOverview?.()){",
+  "put": "oa?.lens?.(a,k,x);a.updateMatrixWorld();if(oa?.renderOverview?.()){"
+ },
+ {
+  "why": "地图、云海远眺与岔路选择时暂停步态积分，保持原处",
+  "find": "G?(ne.tick(k),oa?.tick(k))",
+  "put": "G?(oa?.paused?.()||ne.tick(k),oa?.tick(k))"
+ },
+ {
+  "why": "正交视图沿人物所在的平行视线局部剖开建筑，站立和行走共用",
+  "find": "let ge=Y(a,y.person,G);",
+  "put": "let ge=oa?.sightline?.(Y)??Y(a,y.person,G);"
+ },
+ {
+  "why": "气象站等主建筑有地标名而无额外遮挡编号。让主网格使用原有剖切，不改变模型和碰撞规则",
+  "find": "String(f.userData.occluderId||\"\").startsWith(\"landmark:\")&&m(f)",
+  "put": "(String(f.userData.occluderId||\"\").startsWith(\"landmark:\")||(f.userData.landmark&&f.name===f.userData.landmark))&&m(f)"
+ },
+ {
+  "why": "局部显示被挡住的人和脚下石阶，不挪动人物、路面或地标",
+  "find": "if(hsWorldPos.y>hsTo.y-.745)hsMargin=length(dst)-hsState.y*(1.-.588*t);",
+  "put": "if(hsState.y>.001&&hsWorldPos.y>hsTo.y-.745){vec3 up=vec3(0.,1.,0.)-u*u.y/max(.0001,dot(u,u));vec3 delta=dst+.60*up;float along=dot(delta,normalize(up));hsMargin=sqrt(max(0.,dot(delta,delta)-.31*along*along))-1.38;}"
+ },
+ {
+  "why": "沿用原剖切材质，局部开口边缘用屏幕抖动过渡，保留人物周围的台阶",
+  "find": "if(hsMargin<0.)discard;",
+  "put": "if(hsMargin<.46){float mask=fract(52.982*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))));if(hsMargin<-.08||mask>smoothstep(-.08,.46,hsMargin))discard;}"
+ },
+ {
+  "why": "游人只在原步道上错身。玩家停止时保持原来的横向落脚",
+  "find": "import{launchH as hsHMount}from",
+  "put": "import {stableShoulder as hsStay,approachRate as hsPass} from \"./h-passing.mjs\";import{launchH as hsHMount}from"
+ },
+ {
+  "why": "同一人物和路段共享最近一次停步位置",
+  "find": "function ug(i,e,t){let n=null",
+  "put": "function ug(i,e,t){const hsHold=hsStay();let n=null"
+ },
+ {
+  "why": "旁人从背面超过行者时，禁止推动停下的行者",
+  "find": "d=e.prepare(F,y,Y,X,t(),H);",
+  "put": "d=hsHold(F,e.prepare(F,y,Y,X,t(),H),H,Y);"
+ },
+ {
+  "why": "当游客即将撞上停住的玩家时，沿原步道逐步放慢",
+  "find": "N=G.rate;G.rate=u?oe:G.rate+",
+  "put": "N=G.rate;oe=hsPass(L,q,f,oe);G.rate=u?oe:G.rate+"
+ },
+ {
+  "why": "远处游客按覆盖率淡出，不在身体上留下固定的棋盘网点",
+  "find": "r.customProgramCacheKey=()=>p+(n?\"-shell15\":\"-visitor-dither3-shell15\")",
+  "put": "if(!n)r.alphaToCoverage=true;r.customProgramCacheKey=()=>p+(n?\"-shell15\":\"-visitor-coverage\")"
+ },
+ {
+  "why": "手臂和衣物在常规游览距离完整显示",
+  "find": "if(hsWeight<.997&&fract(52.982*fract(dot(gl_FragCoord.xy, vec2(.06711056,.00583715))))>hsWeight)discard;",
+  "put": "if(hsWeight<=.045)discard;"
+ },
+ {
+  "why": "仅最远处的游客使用多重采样边缘",
+  "find": "M.uniforms.hsWeight=c,M.fragmentShader=",
+  "put": "M.uniforms.hsWeight=c,M.fragmentShader=M.fragmentShader.replace(\"#include <opaque_fragment>\",\"diffuseColor.a*=smoothstep(.043,.26,hsWeight);\\n #include <opaque_fragment>\"),M.fragmentShader="
+ },
+ {
+  "why": "保留原来标记的北楼楼廓和步道重叠剖视。精细模式只开启这项，不再给其余楼房凿洞",
+  "find": "function(y,u,W){if(r.set(0,0,0),!W)return!1;o.copy(y.position);",
+  "put": "function(y,u,W,hsSurvey=false){if(r.set(0,0,0),!W)return!1;o.copy(y.position);"
+ },
+ {
+  "why": "单独区分原版遮挡切口和测绘重叠剖视",
+  "find": "s.copy(g),s.y+=1.02,r.set(1,1.64,0)",
+  "put": "s.copy(g),s.y+=1.02,r.set(1,hsSurvey?0:1.64,0)"
+ }
+]

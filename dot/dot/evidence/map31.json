@@ -1,0 +1,1081 @@
+{
+  "plan": [
+    "wuzhuang",
+    "field-gate",
+    "yuhu",
+    "court",
+    "lang",
+    "baybridge",
+    "su",
+    "stele",
+    "renfeng",
+    "field-map",
+    "lotus",
+    "west",
+    "fish",
+    "duan",
+    "bai",
+    "ping",
+    "bao",
+    "yue",
+    "xiling",
+    "moon",
+    "hu",
+    "island",
+    "ruan",
+    "chang",
+    "lei",
+    "bell",
+    "peaks",
+    "willow",
+    "ji",
+    "wushan",
+    "fountain"
+  ],
+  "results": [
+    {
+      "input": "wuzhuang",
+      "where": "武状元坊",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -1077.35,
+        1853.73
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [
+        "yuhu-jihong/near",
+        "field-opposite/near",
+        "field-gate/near"
+      ],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 59,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 18,
+        "calls": 1126,
+        "triangles": 836022,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "wuzhuang.jpg",
+      "bytes": 197662
+    },
+    {
+      "input": "field-gate",
+      "where": "武状元坊站",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -1064.201864628752,
+        1877.836781029522
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [
+        "yuhu-jihong/near",
+        "field-opposite/near",
+        "field-gate/near"
+      ],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 62,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 28,
+        "calls": 1889,
+        "triangles": 1690991,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "field-gate.jpg",
+      "bytes": 234986
+    },
+    {
+      "input": "yuhu",
+      "where": "浴鹄湾",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -998.68,
+        1860.24
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [
+        "yuhu-jihong/near",
+        "field-opposite/far",
+        "field-gate/far"
+      ],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 51,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 44,
+        "calls": 1456,
+        "triangles": 1377082,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "yuhu.jpg",
+      "bytes": 130679
+    },
+    {
+      "input": "court",
+      "where": "子久草堂",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -1085.19,
+        1764.27
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [
+        "yuhu-jihong/near",
+        "field-opposite/far",
+        "field-gate/far"
+      ],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 72,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 50,
+        "calls": 1774,
+        "triangles": 1828734,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "court.jpg",
+      "bytes": 209439
+    },
+    {
+      "input": "lang",
+      "where": "霁虹桥西廊",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -1025.88,
+        1772.9
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [
+        "yuhu-jihong/near",
+        "field-opposite/far",
+        "field-gate/far"
+      ],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 32,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 60,
+        "calls": 1577,
+        "triangles": 1542527,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "lang.jpg",
+      "bytes": 181201
+    },
+    {
+      "input": "baybridge",
+      "where": "霁虹桥",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -1009.23,
+        1746.8
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [
+        "yuhu-jihong/near",
+        "field-opposite/far",
+        "field-gate/far"
+      ],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 48,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 70,
+        "calls": 1449,
+        "triangles": 1481223,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "baybridge.jpg",
+      "bytes": 168189
+    },
+    {
+      "input": "su",
+      "where": "苏堤春晓",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -824.95,
+        -125.8
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [
+        "su-stele/near",
+        "su-yadi/near",
+        "field-dawn/near"
+      ],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 95,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 86,
+        "calls": 1477,
+        "triangles": 1234253,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "su.jpg",
+      "bytes": 252333
+    },
+    {
+      "input": "stele",
+      "where": "御碑亭",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -835.77,
+        -130.59
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [
+        "su-stele/near",
+        "su-yadi/near",
+        "field-dawn/near"
+      ],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 93,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 92,
+        "calls": 1210,
+        "triangles": 1105554,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "stele.jpg",
+      "bytes": 215650
+    },
+    {
+      "input": "renfeng",
+      "where": "仁风亭",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -1007.47,
+        -755.74
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [
+        "su-dongpu/far",
+        "su-kuahong/far",
+        "field-lotus/far",
+        "field-map/far"
+      ],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 130,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 108,
+        "calls": 946,
+        "triangles": 846747,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "renfeng.jpg",
+      "bytes": 235695
+    },
+    {
+      "input": "field-map",
+      "where": "苏堤导览图",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -1033.833520936788,
+        -826.4063282117987
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [
+        "su-dongpu/far",
+        "su-kuahong/near",
+        "field-map/near"
+      ],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 101,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 120,
+        "calls": 1222,
+        "triangles": 968761,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "field-map.jpg",
+      "bytes": 162212
+    },
+    {
+      "input": "lotus",
+      "where": "曲院风荷",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -1441.44,
+        -743.3
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 56,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 126,
+        "calls": 1185,
+        "triangles": 1031605,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "lotus.jpg",
+      "bytes": 268245
+    },
+    {
+      "input": "west",
+      "where": "杨公堤",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -1360,
+        152
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 76,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 136,
+        "calls": 991,
+        "triangles": 921759,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "west.jpg",
+      "bytes": 199242
+    },
+    {
+      "input": "fish",
+      "where": "花港观鱼",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -602.65,
+        1298.15
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [
+        "yuhu-jihong/far",
+        "su-yingbo/far",
+        "su-suolan/far"
+      ],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 78,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 152,
+        "calls": 970,
+        "triangles": 1051194,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "fish.jpg",
+      "bytes": 198675
+    },
+    {
+      "input": "duan",
+      "where": "断桥残雪",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        516.42,
+        -1805.58
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 34,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 158,
+        "calls": 1274,
+        "triangles": 1108440,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "duan.jpg",
+      "bytes": 146348
+    },
+    {
+      "input": "bai",
+      "where": "白堤",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        110.37,
+        -1266.82
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 52,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 168,
+        "calls": 842,
+        "triangles": 595747,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "bai.jpg",
+      "bytes": 247471
+    },
+    {
+      "input": "ping",
+      "where": "平湖秋月",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -48.3,
+        -1030.92
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 74,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 178,
+        "calls": 1068,
+        "triangles": 920621,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "ping.jpg",
+      "bytes": 147404
+    },
+    {
+      "input": "bao",
+      "where": "保俶塔",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        110.31,
+        -2001.32
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 46,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 188,
+        "calls": 439,
+        "triangles": 384241,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "bao.jpg",
+      "bytes": 197273
+    },
+    {
+      "input": "yue",
+      "where": "岳王庙",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -1174.67,
+        -1011.52
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [
+        "su-kuahong/far"
+      ],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 28,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 198,
+        "calls": 805,
+        "triangles": 611837,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "yue.jpg",
+      "bytes": 163546
+    },
+    {
+      "input": "xiling",
+      "where": "西泠桥",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -798,
+        -1027
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [
+        "su-kuahong/far"
+      ],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 47,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 208,
+        "calls": 956,
+        "triangles": 873570,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "xiling.jpg",
+      "bytes": 161972
+    },
+    {
+      "input": "moon",
+      "where": "三潭印月",
+      "mode": "boat",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -168.31,
+        597.52
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 19,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 218,
+        "calls": 1013,
+        "triangles": 715489,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "moon.jpg",
+      "bytes": 107591
+    },
+    {
+      "input": "hu",
+      "where": "湖心亭",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -211,
+        -376
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 85,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 228,
+        "calls": 1139,
+        "triangles": 903601,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "hu.jpg",
+      "bytes": 208511
+    },
+    {
+      "input": "island",
+      "where": "小瀛洲",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -84.42,
+        363.2
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 57,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 238,
+        "calls": 1010,
+        "triangles": 759379,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "island.jpg",
+      "bytes": 213441
+    },
+    {
+      "input": "ruan",
+      "where": "阮公墩",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -501,
+        -422
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [
+        "su-stele/far"
+      ],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 97,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 248,
+        "calls": 1070,
+        "triangles": 970565,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "ruan.jpg",
+      "bytes": 214793
+    },
+    {
+      "input": "chang",
+      "where": "长桥公园",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        792.35,
+        1020.83
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 71,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 258,
+        "calls": 1135,
+        "triangles": 1065807,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "chang.jpg",
+      "bytes": 174518
+    },
+    {
+      "input": "lei",
+      "where": "雷峰夕照",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        336,
+        1277.2
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 46,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 268,
+        "calls": 982,
+        "triangles": 841688,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "lei.jpg",
+      "bytes": 204493
+    },
+    {
+      "input": "bell",
+      "where": "南屏晚钟",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        180.09,
+        1518.9
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 24,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 278,
+        "calls": 1162,
+        "triangles": 961633,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "bell.jpg",
+      "bytes": 166637
+    },
+    {
+      "input": "peaks",
+      "where": "双峰插云",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        -2295.63,
+        -544.54
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 48,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 288,
+        "calls": 476,
+        "triangles": 470665,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "peaks.jpg",
+      "bytes": 201425
+    },
+    {
+      "input": "willow",
+      "where": "柳浪闻莺",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        746.68,
+        326.59
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 62,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 298,
+        "calls": 918,
+        "triangles": 779717,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "willow.jpg",
+      "bytes": 228253
+    },
+    {
+      "input": "ji",
+      "where": "集贤亭",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        1447,
+        -874
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 29,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 308,
+        "calls": 989,
+        "triangles": 618310,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "ji.jpg",
+      "bytes": 140927
+    },
+    {
+      "input": "wushan",
+      "where": "城隍阁",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        1753.27,
+        617.74
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 80,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 318,
+        "calls": 747,
+        "triangles": 753894,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "wushan.jpg",
+      "bytes": 187123
+    },
+    {
+      "input": "fountain",
+      "where": "湖滨音乐喷泉",
+      "mode": "walk",
+      "follow": false,
+      "sky": "day",
+      "season": "summer",
+      "origin": [
+        1374.1,
+        -1263.4
+      ],
+      "glErr": 0,
+      "errors": [],
+      "active": [],
+      "lightCount": 0,
+      "pixel": [
+        800,
+        504
+      ],
+      "trees": 34,
+      "grass": true,
+      "core": null,
+      "render": {
+        "frame": 328,
+        "calls": 1072,
+        "triangles": 801124,
+        "points": 0,
+        "lines": 0
+      },
+      "file": "fountain.jpg",
+      "bytes": 122049
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,6 @@
+gate 4482 triangles 4 merged meshes
+garden 79643 triangles 24 merged meshes
+bank 24378 triangles 18 merged meshes
+gallery 5620 triangles 3 merged meshes
+PASS: deterministic meshes, replace/disable/dispose, floor and centerline clearances, seasons, unchanged paths/trees/coast/obstacles
+{"triangles":114123,"draws":49,"highestAddedPavingMm":11.01,"lampBodyClearanceM":2.26,"geometrySHA256":"3fbbdd07f99f5b514d0a765d8c5edadcf83abcb9db1903f0136b1f33ecb083c4"}

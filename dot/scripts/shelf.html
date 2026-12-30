@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123d37">
+<title>西湖漫游　杭州 · 制作工程与影集</title>
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:Lake;src:url(@@font@@) format("truetype");font-display:swap}
+*{box-sizing:border-box}
+:root{--ink:#103e37;--paper:#faf8f1;--ochre:#91482e;--dim:#52665e;--line:#ccd5c8;--serif:"Noto Serif CJK SC","Songti SC","STSong","SimSun",serif;--body:"PingFang SC","Microsoft Yahei",system-ui,sans-serif}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 var(--body);font-variant-numeric:tabular-nums}
+a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible{outline:3px solid #d78a4b;outline-offset:4px}
+header{color:#fffdf1;position:relative;isolation:isolate;overflow:hidden;background:#113b35}
+.hero{--poster:url(@@cover@@);background-image:linear-gradient(90deg,#102e27dd,#132e2466 49%,#14272206 80%),linear-gradient(0deg,#122b2590,#16251d00 50%),var(--poster);position:absolute;inset:0;background-size:cover;background-position:58% 51%;z-index:-1}
+.top,.intro,main,nav,footer{width:min(1060px,88%);margin:auto}
+.top,nav,.actions,.cta,.get,.getlink,figcaption{display:flex;align-items:center}
+.top{justify-content:space-between;font-size:13px;letter-spacing:.16em;padding:26px 0;text-shadow:0 2px 6px #112c22}
+.top a{padding:6px 14px;border:1px solid #fff8;background:#152c2555;border-radius:40px}
+.top a:hover{background:#163d35}
+.intro{padding:clamp(54px,6vw,96px) 0 clamp(48px,6vw,82px)}
+h1,h2,h3,p{margin:0}
+h1{font:normal clamp(68px,8vw,118px)/1.07 Lake,var(--serif);letter-spacing:.005em;margin-left:-.035em;text-shadow:0 3px 18px #1636285c}
+.seal{display:inline-block;vertical-align:top;margin:.65em 0 0 .7em;background:#bc4b33;border-radius:.2em;padding:.28em .26em .34em;writing-mode:vertical-rl;color:white;font:normal clamp(14px,1.65vw,23px)/1 Lake,var(--serif);letter-spacing:.06em;box-shadow:0 0 0 1px #fff4 inset}
+.intro p{font-family:var(--serif);font-size:clamp(16px,1.5vw,19px);letter-spacing:.12em;margin:1.1em 0 1.9em;text-shadow:0 1px 6px #132e28}
+.actions{flex-wrap:wrap;gap:12px}
+.cta,.getlink{font-weight:600;font-size:15px;border-radius:4px;padding:12px 24px;gap:20px;color:var(--ink);background:#fffaf0;justify-content:center}
+.cta+ .cta{color:#fffcef;background:#0e4035e8;border:1px solid #eee7d3a3}
+.cta:hover,.getlink:hover{background:#dce5d4;color:#143a34}
+.strip{background:#eeeee4;border-bottom:1px solid #d9dfd4}
+nav{gap:clamp(12px,3vw,48px);padding:16px 0;flex-wrap:wrap;line-height:1.4}
+nav a{font-size:15px;font-weight:500}
+nav a:hover,.save:hover,footer a:hover,figcaption a:hover{color:var(--ochre);text-decoration:underline}
+.web-only{display:none}
+.is-web .web-only{display:inline-flex}
+nav .web-only:first-of-type{margin-left:auto}
+section{padding:58px 0 8px;scroll-margin-top:6px}
+.eyebrow{color:var(--ochre);font-size:12px;font-weight:600;letter-spacing:.19em;display:inline-block;margin-bottom:4px}
+h2{font:600 clamp(27px,3vw,38px)/1.45 var(--serif);letter-spacing:.05em}
+.lead,.setup p,article p,footer p{color:var(--dim);font-size:15px}
+.lead{max-width:49em;margin:8px 0 23px}
+article,.setup{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;padding:24px 0;border-top:1px solid var(--line)}
+article:last-of-type{border-bottom:1px solid var(--line)}
+h3{font-size:19px;line-height:1.5;margin-bottom:.22em;letter-spacing:.03em}
+.name{min-width:0}
+article p{max-width:46em}
+.get{gap:16px;flex-wrap:wrap;max-width:210px;justify-content:flex-end}
+.getlink{color:#fffcf0;background:var(--ink);min-width:102px;padding:10px 16px}
+.get small,.save,summary,code{font-size:13px}
+.get small{letter-spacing:.02em}
+.save{display:inline-block;text-align:right;margin-top:-8px}
+summary{cursor:pointer;margin-top:6px;color:#496b5f;width:fit-content}
+details[open] summary{color:var(--ochre)}
+code{font-family:ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+details code{display:block}
+.setup{grid-template-columns:4fr 6fr;margin:42px 0 0;align-items:start;gap:48px;background:#e7ede2;border:1px solid #d9e2d1;border-radius:6px;padding:40px}
+.setup h2{font-size:28px;margin:.18em 0 .68em}
+.setup ol{margin:0;padding-left:1.3em}
+.setup li{padding-left:.36em}
+.setup li+li{margin-top:14px}
+.setup ::marker{font-family:var(--serif);color:var(--ochre)}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+figure{margin:0;min-width:0}
+img{display:block;width:100%;height:auto;object-fit:cover;border-radius:4px}
+figcaption{gap:1em;justify-content:space-between;font:600 19px var(--serif);padding:12px 0 6px}
+figcaption a{color:var(--dim);font:14px var(--body)}
+footer{padding:55px 0 58px}
+footer h2{font-size:25px}
+footer p{max-width:60em;margin:12px 0}
+footer a{text-decoration:underline;text-underline-offset:.25em}
+footer small{display:block;margin-top:30px;color:var(--dim);font-size:12px}
+@media(max-width:800px){
+ .top,.intro,main,nav,footer{width:90%}
+ .setup{grid-template-columns:1fr;gap:24px;padding:26px}
+ .get{flex-direction:column-reverse;align-items:stretch;gap:4px;text-align:center;min-width:90px}
+ .save{margin:5px auto}
+ .getlink{font-size:14px;min-width:86px;padding:8px 9px}
+ article{gap:16px}
+ .gallery{gap:15px}
+ .top{padding:20px 0}
+ .hero{background-position:59% center}
+}
+@media(max-width:560px){
+ .hero{background-image:linear-gradient(0deg,#0b2c26ed,#102f2688 57%,#092b2320 100%),var(--poster);background-position:65% center}
+ .intro{padding:106px 0 32px}
+ .intro p{font-size:15px;letter-spacing:.04em;margin:1em 0 1.5em}
+ h1{font-size:clamp(51px,15vw,76px)}
+ .top{font-size:12px;letter-spacing:.08em}
+ .cta{padding:11px 15px;gap:12px;font-size:14px}
+ .actions{gap:8px}
+ section{padding-top:38px}
+ h2{font-size:27px}
+ .lead,.setup p,article p,footer p{font-size:14px}
+ article{padding:18px 0;gap:14px}
+ h3{font-size:17px}
+ .gallery{grid-template-columns:1fr}
+ .setup{padding:22px;margin-top:28px}
+ nav{column-gap:18px;row-gap:10px}
+ nav a{font-size:14px}
+ .get small{font-size:12px}
+ .getlink{min-width:78px}
+}
+</style>
+</head>
+<body id="top">
+<script>if(/^https?:$/.test(location.protocol))document.body.classList.add('is-web')</script>
+<header>
+<div class="hero"></div>
+<div class="top"><span>杭州　/　当代西湖　·　R2</span><a class="web-only" href="../?view=yuhu&amp;time=day">进入浴鹄湾　↗</a></div>
+<div class="intro"><h1>西湖漫游<span class="seal">杭州</span></h1><p>穿过霁虹桥，在苏堤的柳荫下走一程。</p>
+<div class="actions">@@buttons@@</div></div>
+</header>
+<div class="strip"><nav aria-label="目录">
+<a href="#start">游览</a><a href="#studio">制作</a><a href="#album">影集</a><a href="#parts">分包</a><a href="#ultra">超清</a><a href="#archive">留档</a><a href="#check">校验</a>
+<a class="web-only" href="../?view=su&amp;time=day&amp;season=spring">苏堤漫步 ↗</a>
+<a class="web-only" href="../?tour=bridges&amp;time=day">船看六桥 ↗</a>
+</nav></div>
+<main>@@body@@</main>
+<footer id="check">
+<h2>校验与资料说明</h2>
+<p><a download href="SHA256SUMS.txt">全部 SHA-256 校验值</a>　　 <a download href="files.json">文件清单 JSON</a>　　 <a href="#top">回到页首 ↑</a></p>
+<p>在 Windows 的 PowerShell 中进入下载目录，运行 <code>Get-FileHash -Algorithm SHA256 -LiteralPath '.\西湖工程-Windows.zip'</code>，核对字母与数字。也可在首次解压后运行 <code>py -3.12 scripts/package.py verify</code> 逐项核验。</p>
+<p>本地索引请与下载的文件放在同一目录。在线预览和下载页依赖当前工作环境，长期保存请下载所需工程与母材。云端测试使用 Linux，Windows 菜单和 RTX 硬件表现需要在本机确认。</p>
+<p>本版依据地理数据和程序建模制作当代西湖的室外场景。建筑细部、植被、人物、船只和部分路线含艺术推演，未逐栋实测。图像为模型渲染，影片为网页运行画面。</p>
+<small>地图 © OpenStreetMap contributors · ODbL 1.0　 /　Copernicus DEM 与 Sentinel 数据　 /　Poly Haven 材质与天空　 /　完整署名详见工程 public/NOTICE.txt</small>
+</footer>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "textures": {
+    "bark": "bark_willow",
+    "slab": "concrete_tiles_02",
+    "wood": "wood_floor_deck",
+    "cobble": "grey_stone_path",
+    "tile": "grey_roof_tiles_02",
+    "grass": "leafy_grass",
+    "wall": "rock_wall_08",
+    "stone": "stone_pavers",
+    "road": "asphalt_03",
+    "rock": "rock_pitted_mossy",
+    "beam": "rough_wood"
+  },
+  "skies": [
+    "kloofendal_38d_partly_cloudy_puresky",
+    "qwantani_late_afternoon_puresky",
+    "industrial_sunset_02_puresky",
+    "qwantani_moonrise_puresky"
+  ]
+}

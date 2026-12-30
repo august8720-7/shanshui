@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>西湖作坊 · 人文分件索引</title>
+<style>
+:root{color-scheme:light;--ink:#18372f;--faint:#4e6960;--line:#becdc2;--paper:#f7f5ed;--lake:#1c594e;--rust:#9b502a;--wash:#e5ece2;background:var(--paper);color:var(--ink);font:15px/1.64 system-ui,"Microsoft YaHei",sans-serif;scroll-padding-top:12px}
+*{box-sizing:border-box}body{max-width:1590px;padding:22px clamp(14px,3.7vw,64px) 48px;margin:auto}
+a{color:var(--lake);text-decoration:underline;text-underline-offset:.28em}
+header,footer,.row,.buttons,.label,.nav,.kv{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{justify-content:space-between;border-bottom:2px solid var(--lake);margin-bottom:24px;padding:4px 0 16px}
+header div{display:flex;align-items:center;gap:12px}
+.title{font:bold 1.8rem/1.32 Georgia,"Songti SC",SimSun,serif;letter-spacing:.09em}
+.seal{color:var(--paper);background:var(--rust);border-radius:3px;display:inline-grid;place-items:center;width:2.15rem;height:2.15rem;font:1.32rem serif;outline:1px solid #f3dfc8;outline-offset:-3px}
+small,.fine{color:var(--faint);font-size:13px}code,.mono,textarea{font:13px/1.6 ui-monospace,"Cascadia Code",Consolas,monospace;overflow-wrap:anywhere}
+button,input,select,textarea{font:inherit;color:inherit;border:1px solid var(--line);background:#fffdf6;border-radius:5px;line-height:1.45}
+input,select,textarea{max-width:100%;padding:9px}
+button,select{cursor:pointer}button:disabled{color:#61766a;opacity:.8;cursor:not-allowed}button{padding:8px 12px;min-height:39px}button:hover,input:hover,select:hover{border-color:#186b58;background:#edf3e7}
+:focus-visible{outline:3px solid #bc632a;outline-offset:3px}
+.layout{display:grid;grid-template-columns:minmax(251px,22%) minmax(0,1fr);gap:clamp(20px,3vw,54px);align-items:start}
+aside{position:sticky;top:10px;align-self:start;min-width:0}
+aside input,aside select{width:100%;margin-top:7px}.row,.label,.nav{justify-content:space-between}
+#results{overflow-y:auto;max-height:calc(100vh - 248px);padding:3px;min-height:156px;margin-top:12px}
+#results h3{font-size:13px;font-weight:500;letter-spacing:.08em;color:var(--faint);margin:.8em .6em .2em}
+#results a{display:grid;grid-template-columns:1.6rem minmax(0,1fr) auto;align-items:center;gap:6px;padding:8px 10px;text-decoration:none;border-radius:4px}
+#results .sub{grid-column:2/4;overflow-wrap:anywhere}
+#results a:hover{background:var(--wash)}#results a[aria-current=true],#parts a[aria-current=true]{background:var(--lake);color:white}
+#results a[aria-current=true] small,#parts a[aria-current=true] code{color:#d6ebe3}
+.nothing{color:var(--rust);margin:10px 0}#tx{max-width:100%;min-width:0}
+#area,.eyebrow{color:var(--rust);font-size:13px;letter-spacing:.11em}
+h1{margin:6px 0 8px;font:500 clamp(30px,3.5vw,50px)/1.2 Georgia,"Songti SC",SimSun,serif;letter-spacing:.05em}
+p{margin:5px 0 12px}#sub{color:var(--faint);margin-bottom:17px}h2,h3{font-weight:570;font-size:1.15rem;margin:0 0 .68em}
+#parts{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 22px}
+#parts a{font-size:14px;display:inline-flex;flex-direction:column;justify-content:center;min-height:44px;line-height:1.42;gap:3px;padding:6px 11px;border:1px solid var(--line);border-radius:5px;text-decoration:none;overflow-wrap:anywhere;max-width:100%}
+#parts code{font-size:12px;color:var(--faint)}
+#parts a:hover{border-color:var(--lake)}
+.strip{border-top:1px solid var(--line);padding-top:15px;margin-top:20px}
+.studio{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:start;gap:clamp(16px,2.1vw,38px)}
+svg{display:block;width:100%;height:auto;max-height:386px;background:#edf1e8;border-radius:5px}svg text{font:13.5px ui-monospace,monospace;fill:#24453e}
+.legend{display:flex;gap:8px 16px;flex-wrap:wrap;font-size:13px;margin:8px 0 10px}
+.legend span:before{content:"";display:inline-block;width:11px;height:11px;background:#66947b;margin-right:6px}
+.legend span:nth-child(2):before{border:1px dashed #618375;background:transparent}
+.legend span:nth-child(3):before{background:#b45929;border-radius:50%}
+.legend span:last-child:before{border:1px solid #854823;background:transparent;border-radius:50%}
+.letter{font-size:14px;color:var(--faint)}.nums{font-variant-numeric:tabular-nums}
+.kv{align-items:flex-start;gap:6px 14px;justify-content:space-between;border-bottom:1px solid #d6dfd5;padding:7px 0;overflow-wrap:anywhere}
+.kv>span:first-child{color:var(--faint)}.kv>span:last-child{font-variant-numeric:tabular-nums;max-width:100%;overflow-wrap:anywhere}
+.flinks{display:flex;gap:5px 12px;flex-wrap:wrap;overflow-wrap:anywhere}
+#toggle{background:#173f37;border:1px solid #173f37;color:#f7fbef;border-radius:6px;white-space:pre-wrap;width:100%;height:auto;min-height:126px;font:14px/1.6 Consolas,monospace;resize:vertical;overflow-wrap:anywhere}
+#scope{color:var(--rust);font-weight:520}#off{display:inline-flex;align-items:center;gap:7px;cursor:pointer;font-size:13px}
+#whole{width:16px;height:16px;accent-color:var(--lake)}
+#go{font-size:13px;padding:6px 0}.buttons a{padding-block:6px}
+details{padding:10px 0}summary{cursor:pointer;color:var(--lake)}
+#guard{margin:11px 0}.tip{padding:10px 14px;background:#ece8d9;border-left:2px solid var(--rust);font-size:14px;color:#5f412b;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding-top:14px;margin-top:30px}#up{display:none}
+@media(max-width:1080px){.layout{grid-template-columns:minmax(216px,26%) minmax(0,1fr)}.studio{grid-template-columns:1fr}#results a{padding:7px 6px}.studio svg{max-width:600px}.kv{gap:8px}}
+@media(max-width:740px){.layout{display:block}body{padding:16px 17px 32px}header{margin-bottom:12px;padding:2px 0 9px}aside{position:static}#results{min-height:auto;max-height:212px;margin:6px 0 22px;border-bottom:1px solid var(--line)}#results h3{margin:5px}.title{font-size:25px}#up{display:block}#parts{max-height:185px;overflow-y:auto;padding:3px}#parts a{flex:1 1 124px}input,select{font-size:16px}.nav{gap:6px}#tx{scroll-margin:10px}h2{margin-bottom:6px}.row{gap:3px}.buttons{gap:5px 14px}.nav button{padding:6px 9px}.kv span:last-child{font-size:14px}}
+[hidden]{display:none!important}
+#lookers{display:flex;gap:3px;margin:4px 0 11px;align-items:center;flex-wrap:wrap}
+#lookers button{font-size:14px;padding:7px 12px;min-height:36px;background:none;border-color:transparent}
+#lookers button[aria-pressed=true]{background:var(--lake);color:white}
+#lookers button:hover{border-color:var(--lake)}
+#lookers label{display:flex;align-items:center;gap:4px;margin-left:auto;color:var(--faint);font-size:13px;cursor:pointer}
+#lookers input{accent-color:var(--lake);width:16px;height:16px}
+#board{position:relative;width:100%;height:clamp(249px,22vw,361px);display:grid;place-items:center;overflow:hidden;background-color:#edf1e8;
+ background-image:linear-gradient(#dbe5dc8a 1px,transparent 1px),linear-gradient(90deg,#dbe5dc8a 1px,transparent 1px);
+ background-size:25px 25px;background-position:center center;border-radius:5px;border:1px solid #d7e2d7}
+#board img{width:100%;height:100%;object-fit:contain;padding:17px 14px;max-width:100%;max-height:100%;position:absolute}
+#plateFoot{margin-top:7px}
+#metric{margin-top:8px;padding-top:4px}#parts a code{font-variant-numeric:tabular-nums}
+#caption{color:#935226;line-height:1.5}#diagram{min-width:0}
+#switchCaption{display:block}
+@media(max-width:1080px){#board{height:314px;max-width:606px}}
+@media(max-width:740px){#board{height:clamp(192px,63vw,300px)}#lookers button{padding:5px 9px}#lookers{gap:2px}#lookers label{padding:5px 0}}
+</style>
+</head><body>
+<header id="start"><div><span class="seal">湖</span><span class="title">西湖作坊</span><small>Dot03 · 人文分件索引</small></div><div class="buttons"><a href="../DOT03.md">开玩说明</a><a href="DOT03-WORKSHOP.md">替换手册</a><a href="../field/dot03-heritage/README.md">人文分件</a></div></header>
+<noscript>此检索目录需要本地 JavaScript。请直接查看同目录下的 DOT03-WORKSHOP.md。</noscript>
+<div class="layout">
+<aside aria-label="地点索引"><div class="label"><label for="query">查找人文分件</label><small id="total" aria-live="polite"></small></div>
+<input type="search" id="query" placeholder="地名、ID 或源文件名…" autocomplete="off" spellcheck="false">
+<select aria-label="按区域筛选" id="zone"><option value="">全部区域</option></select>
+<div id="results"></div></aside>
+<main id="tx" tabindex="-1">
+<div class="nav"><span id="area"></span><div class="buttons"><a href="#start" id="up">回到检索</a><button type="button" id="prev">上一处</button><button type="button" id="next">下一处</button></div></div>
+<h1 id="name"></h1><p id="sub"></p>
+<div id="parts" role="navigation" aria-label="整层或分件"></div>
+<div class="studio">
+<section id="diagram">
+<div class="row"><h2>拆开来看</h2><label id="off" hidden><input type="checkbox" id="whole">带上入口和整层</label></div>
+<div id="lookers" role="group" aria-label="装配图视角">
+<button data-facing="front" aria-pressed="true" type="button">斜俯视</button>
+<button data-facing="back" aria-pressed="false" type="button">另一面</button>
+<button data-facing="plan" aria-pressed="false" type="button">平面定位</button>
+<label id="lens"><input type="checkbox" id="detail" checked>看局部</label>
+</div>
+<div id="board"><img id="sketch" decoding="sync" alt="只显示新增人文件的轴测图"></div>
+<div id="mapFrame" hidden>
+<svg id="sheet" viewBox="0 0 410 274" role="img" aria-label="选中模型在 X、Z 平面上的外接框，非实体轮廓"></svg>
+<div class="legend"><span>本件</span><span>整层</span><span>入口</span><span>整层阻挡</span></div>
+<p class="fine" id="away"></p></div>
+<div id="plateFoot"><p class="fine" id="caption" role="status"></p><p class="fine">图中只画新增件，不含原建筑主体和地形。着色用于区分构件，不是游戏材质。</p></div>
+<div id="xyz"></div>
+<p class="fine">“平面定位”按项目 X、Z 轴放置顶视图，方框是外接范围，并非实体轮廓或北向地图。Y 轴竖直。到达点不是资产原点；圆代表该层新设的阻挡。尺寸和坐标始终按所选整层或分件的完整范围标注。</p>
+</section>
+<section><h2>从哪里改</h2><p class="fine">从工程根目录进入 <code>field/dot03-heritage/</code>。以下文件只是这一层的建模入口，不包含所有依赖。</p>
+<div class="flinks" id="files"></div><div class="strip" id="metric"></div>
+<div class="tip" id="guard"></div><p class="fine">存储面数按原几何统计，展开面数含所有实例，不计距离裁剪。整层已经包含分件，不要相加。数值是构件规模，不是帧率。</p>
+</section>
+</div>
+<section class="strip"><div class="row"><h2>只做开关试验</h2><span id="scope"></span></div>
+<p>只在副本中打开 <a href="../src/main.js"><code>src/main.js</code></a>。在原有 <code>leafFloors.push(…)</code> 内，把 <code>heritage(w,R.mats,{refined:()=&gt;R.refined})</code> 这一段换成下面的表达式，保留外层调用。不会修改任何原件；本页也不会直接写入文件。</p>
+<label for="toggle" class="fine">单项关闭示例，用于未改过的 Dot03。本页每次只生成一项设置。</label>
+<textarea id="toggle" rows="6" readonly spellcheck="false"></textarea>
+<div class="buttons"><button id="select" type="button">选中示例代码</button><span class="fine" id="selhint" aria-live="polite"></span></div>
+<p class="fine">刷新本地开发预览，按 M 进入该地点。对照后恢复原表达式。需要替换为自制件，按<a href="../field/dot03-heritage/README.md">分件手册</a>使用同名工厂并复核接触范围。不要直接编辑已打包的游玩 HTML。</p>
+<details><summary>如何重新生成索引</summary><p>这里是随包版本的只读快照。后续移动资产后，从工程根目录运行 <code>python dot/dot03-workbench.py --out WORKSHOP-new.html</code>，再从 dot 子目录打开新文件。原版对照可运行 <code>python dot/dot03-workbench.py --check</code>。若正在试开关，请先还原装配入口。索引读取默认构件工厂，不读取在主场景临时传入的自定义工厂。</p></details>
+</section>
+</main>
+</div>
+<footer><a href="#start" id="top">回到开头</a><small id="foot"></small><small>本页只列新增人文层。植被、水面、人物、远城与镜头另见替换手册。所有补细都是艺术推演，而非实景测绘。</small></footer>
+<script id="snapshot" type="application/json">%%INDEX%%</script>
+<script id="drawings" type="application/json">%%PLATES%%</script>
+<script>
+'use strict';
+const get=id=>document.getElementById(id)
+const db=JSON.parse(get('snapshot').textContent)
+const rows=db.rows,drawings=JSON.parse(get('drawings').textContent)
+let facing='front'
+function plate(){return drawings[item?now.key+'/'+item.key:now.key]}
+function preview(){
+ const drawings=plate(),plan=facing==='plan',near=get('detail').checked&&drawings.near
+ const layer=near?drawings.near:drawings
+ for(const b of document.querySelectorAll('#lookers button'))b.setAttribute('aria-pressed',String(b.dataset.facing===facing))
+ get('lens').hidden=plan||!drawings.near
+ get('off').hidden=!plan
+ get('board').hidden=plan
+ get('mapFrame').hidden=!plan
+ if(plan){
+  get('caption').textContent=drawings.near?'虚线橙框标出两张斜视图中可单独放大的局部。':'平面图是完整选区。横、纵的实际比例以标尺为准。'
+  draw()
+  return
+ }
+ const pic=layer[facing]
+ get('sketch').src='data:image/png;base64,'+pic.png
+ get('sketch').alt=now.title+' · '+(item?label(item):'整层')+'新增件 '+(near?'局部':'全貌')+' · '+(facing==='front'?'斜俯视':'反向斜俯视')
+ get('caption').textContent=near?'局部 · 实取 '+fmt(layer.faces)+' / '+fmt(drawings.faces)+' 个三角面。其他物件相隔较远，可取消「看局部」或点「平面定位」。':'全貌 · '+fmt(drawings.faces)+' 个三角面，按画面单独缩放。'+(drawings.near?'勾选「看局部」可放大其中一组。':'')
+}
+
+const n=i=>String(i+1).padStart(2,'0')
+const fmt=x=>new Intl.NumberFormat('zh-CN').format(x)
+const meter=x=>x.toFixed(3).replace(/\.?0+$/,'')
+const names={'field-gate':'武状元坊站','field-opposite':'武状元坊对站','wuzhuang-eave':'门坊檐口','su-yingbo':'映波桥','su-suolan':'锁澜桥','su-wangshan':'望山桥','su-yadi':'压堤桥','su-dongpu':'东浦桥','su-kuahong':'跨虹桥','field-record':'六桥修缮记','field-dawn':'苏堤春晓牌','field-lotus':'曲院风荷牌'}
+const groups={vault:'桥拱侧石',walkway:'桥面饰件',side:'亭阁',stone:'石作',fixtures:'灯椅',edging:'路缘',transition:'过渡带',quay:'临水平台'}
+function label(f){
+ const [a,b]=f.key.split(':')
+ if(names[f.key])return names[f.key]
+ if(a==='side')return b
+ return (groups[a]||a)+(b&&/^\d+$/.test(b)&&a!=='quay'?' · '+b:'')
+}
+function el(tag,text,cls){
+ const v=document.createElement(tag)
+ if(text!=null)v.textContent=text
+ if(cls)v.className=cls
+ return v
+}
+function link(href,txt){
+ const v=el('a',txt); v.setAttribute('href',href);return v
+}
+function kv(key,value){
+ const box=el('div',null,'kv');box.append(el('span',key),el('span',value));return box
+}
+const slug=(row,detail)=>'#'+encodeURIComponent(row.key)+(detail?'/'+encodeURIComponent(detail.key):'')
+let now=rows[0],item=null
+let hits=[]
+for(const x of new Set(rows.map(row=>row.zone))){
+ const o=el('option',x);o.value=x;get('zone').append(o)
+}
+const s=db.summary
+get('foot').textContent=s.areas+' 区 · '+s.layers+' 整层 · '+s.fittings+' 分件 · '+s.handSlots+' 个手工槽 · '+s.contacts+' 个新增碰撞圆'
+function renderList(){
+ let drop=[]
+ const z=get('zone').value,q=get('query').value.trim().toLocaleLowerCase()
+ hits=[]
+ for(const [i,r] of rows.entries()){
+  if(z&&z!==r.zone)continue
+  const fs=r.fittings.filter(f=>[f.key,label(f),f.guardedBy,...f.sources].join(' ').toLocaleLowerCase().includes(q))
+  const layer=[r.key,r.title,r.zone,r.label,r.guardedBy,...r.sources].join(' ').toLocaleLowerCase().includes(q)
+  if(!layer&&!fs.length)continue
+  const m=fs.length>0&&!layer?fs[0]:null
+  if(!drop.length||drop.at(-1).zone!==r.zone){
+   const caption=el('h3',r.zone);caption.zone=r.zone;drop.push(caption)
+  }
+  const a=link(slug(r,m));a.append(el('small',n(i)),el('strong',r.title),el('small',r.fittings.length?r.fittings.length+' 分件':'整层'))
+  if(m)a.append(el('small',label(m)+' · '+m.key,'sub'))
+  a.dataset.key=r.key;a.zone=r.zone
+  if(r===now)a.setAttribute('aria-current','true')
+  drop.push(a);hits.push(r)
+ }
+ if(!hits.length)drop.push(el('p','当前筛选没有结果。','nothing'))
+ if(q||z){
+  const b=el('button','清空筛选');b.type='button'
+  b.onclick=()=>{get('query').value='';get('zone').value='';renderList();get('query').focus()}
+  drop.push(b)
+ }
+ get('prev').disabled=get('next').disabled=hits.length<2&&(!hits.length||hits.includes(now))
+ get('total').textContent=hits.length+' / '+rows.length+' 处'
+ get('results').replaceChildren(...drop)
+}
+function draw(){
+ const o=item||now,xz=now.arrival,c=now.contacts,parent=now.box,full=get('whole').checked
+ const B=o.box
+ const xmin=Math.min(B.min[0],full?Math.min(parent.min[0],xz[0]):Infinity)
+ const xmax=Math.max(B.max[0],full?Math.max(parent.max[0],xz[0]):-Infinity)
+ const zmin=Math.min(B.min[2],full?Math.min(parent.min[2],xz[2]):Infinity)
+ const zmax=Math.max(B.max[2],full?Math.max(parent.max[2],xz[2]):-Infinity)
+ const unit=Math.min(316/Math.max(.02,xmax-xmin),189/Math.max(.02,zmax-zmin))
+ const mx=(xmin+xmax)/2,mz=(zmin+zmax)/2
+ const X=x=>205+(x-mx)*unit,Z=z=>139+(z-mz)*unit
+ const inside=(x,z)=>X(x)>=21&&X(x)<=390&&Z(z)>=20&&Z(z)<=252
+ const sheet=get('sheet');sheet.replaceChildren()
+ const svg=(key,attrs,txt)=>{
+  const node=document.createElementNS('http://www.w3.org/2000/svg',key)
+  for(const [k,v] of Object.entries(attrs))node.setAttribute(k,String(v))
+  if(txt)node.textContent=txt
+  sheet.append(node)
+ }
+ for(let i=8;i<410;i+=22)svg('path',{d:'M'+i+' 0v274',stroke:'#dee7de'})
+ for(let i=8;i<274;i+=22)svg('path',{d:'M0 '+i+'h410',stroke:'#dee7de'})
+ const box=(b,sty)=>svg('rect',{x:X(b.min[0]),y:Z(b.min[2]),width:Math.max(.6,unit*(b.max[0]-b.min[0])),height:Math.max(.6,unit*(b.max[2]-b.min[2])),...sty})
+ if(item)box(parent,{'stroke-dasharray':'5 4',stroke:'#688378','stroke-width':1.6,fill:'none'})
+ const model=plate()
+ const spanX=(B.max[0]-B.min[0])*unit,spanZ=(B.max[2]-B.min[2])*unit
+ box(B,{fill:'#65987d','fill-opacity':.11,stroke:'#19513f','stroke-width':1.25})
+ svg('image',{x:X(B.min[0]),y:Z(B.min[2]),width:Math.max(.5,spanX),height:Math.max(.5,spanZ),preserveAspectRatio:'none',href:'data:image/png;base64,'+model.plan.png})
+ if(model.near)box(model.near,{stroke:'#c0601c','stroke-width':1.65,'stroke-dasharray':'5 3',fill:'none'})
+
+ let contacts=0
+ for(const [x,z,r] of c){
+  if(inside(x,z)){contacts++;svg('circle',{cx:X(x),cy:Z(z),r:r*unit,stroke:'#99502f',fill:'#cc804a','fill-opacity':.16,'stroke-width':1.1})}
+ }
+ const seen=inside(xz[0],xz[2])
+ if(seen){
+  svg('circle',{cx:X(xz[0]),cy:Z(xz[2]),r:6.2,fill:'#b45520',stroke:'#f7f5ed','stroke-width':2})
+ }
+ svg('text',{x:16,y:22},'+X →')
+ svg('text',{x:16,y:258},'+Z ↓')
+ const p=10**Math.floor(Math.log10(112/unit))
+ const len=[1,2,5].map(k=>k*p).filter(x=>x*unit<=112).at(-1)
+ svg('path',{d:'M'+(388-len*unit)+' 253v5h'+(len*unit)+'v-5',fill:'none',stroke:'#24453e','stroke-width':1.5})
+ svg('text',{x:388,y:249,'text-anchor':'end'},meter(len)+' m')
+ get('away').textContent=(seen?'到达点在图内。':'到达点在图外，可勾选「连同到达点显示」。')+' 本图显示整层新增阻挡 '+contacts+' / '+c.length+' 个。'
+}
+function render(){
+ const r=now,part=item||now,b=part.box
+ const title=item?label(item):r.title
+ get('area').textContent=n(rows.indexOf(r))+'　/　'+r.zone+'　·　'+r.key
+ get('name').textContent=item?(r.title+' · '+title):title
+ get('sub').textContent=r.label.replace('湖上造物 · ','')
+ const tab=(f)=>{
+  const a=link(slug(r,f));a.append(el('span',f?label(f):'整层'),el('code',(f||r).key))
+  if((f||null)===item)a.setAttribute('aria-current','true')
+  return a
+ }
+ get('parts').replaceChildren(tab(null),...r.fittings.map(tab))
+ const pts=b.min.map((v,i)=>meter(b.max[i]-v)+' m')
+ get('xyz').replaceChildren(kv('长宽 · X × Z',pts[0]+' × '+pts[2]),kv('高 · Y',pts[1]),kv('入口 · X / Y / Z',r.arrival.map(meter).join(' / ')),kv('下界 · X / Y / Z',b.min.map(meter).join(' / ')),kv('上界 · X / Y / Z',b.max.map(meter).join(' / ')))
+ get('files').replaceChildren(...part.sources.map(f=>link('../field/dot03-heritage/'+f,f)))
+ get('metric').replaceChildren(kv('当前范围',item?'分件 · '+item.key:'整层 · '+r.key),kv('网格 / 实例展开数',fmt(part.batches)+' / '+fmt(part.placements)),kv('三角面 · 存储 / 展开',fmt(part.stored)+' / '+fmt(part.expanded)),kv('材质槽',part.materials.join(' · ')),kv('切换距离 · 项目米',part.ranges.map(meter).join(' / ')),kv('所在整层新增阻挡',r.contacts.length+' 个'))
+ get('guard').textContent=part.guardedBy?'依附原手工槽 '+part.guardedBy+'。替换原件后默认饰件可能隐藏，请用原插槽核验新件，不要强制附着。':'本项不依附单个手工槽。换整层时，仍要复核它的分件、碰撞和旧物的相对位置。'
+ get('scope').textContent=item?'关闭选中分件，保留同层其余构件':'关闭整个 '+r.title+' 人文补细层'
+ const flag=JSON.stringify(part.key)+':false'
+ get('toggle').value='heritage(w,R.mats,{\n  refined:()=>R.refined,\n  '+(item?'fittings:{'+flag+'}':flag)+'\n})'
+ get('selhint').textContent=''
+ renderList();draw();preview()
+}
+function move(){
+ if(!location.hash||location.hash==='#start'){if(!get('name').textContent)render();return}
+ let pair
+ try{pair=location.hash.slice(1).split('/').map(decodeURIComponent)}catch{pair=[]}
+ const r=rows.find(x=>x.key===pair[0])||rows[0]
+ now=r;item=r.fittings.find(f=>f.key===pair[1])||null
+ render()
+ get('parts').querySelector('[aria-current]')?.scrollIntoView({block:'nearest'})
+ const active=get('results').querySelector('[aria-current]')
+ if(active&&matchMedia('(min-width:741px)').matches)active.scrollIntoView({block:'nearest'})
+ get('tx').scrollIntoView({block:'start'})
+}
+function step(dir){
+ const values=hits.length?hits:rows
+ const i=values.indexOf(now)
+ location.hash=slug(values[(i<0?0:(i+dir+values.length)%values.length)])
+}
+get('query').oninput=get('zone').onchange=renderList
+get('query').onkeydown=e=>{
+ if(e.isComposing)return
+ if(e.key==='Enter'&&hits.length===1){e.preventDefault();get('results').querySelector('a')?.click()}
+ if(e.key==='Escape'&&(get('query').value||get('zone').value)){e.preventDefault();get('zone').value='';get('query').value='';renderList()}
+}
+get('whole').onchange=draw
+for(const b of document.querySelectorAll('#lookers button'))b.onclick=()=>{facing=b.dataset.facing;preview()}
+get('detail').onchange=preview
+get('prev').onclick=()=>step(-1)
+get('next').onclick=()=>step(1)
+get('select').onclick=()=>{const t=get('toggle');t.focus();t.select();get('selhint').textContent='已选中，请按 Ctrl+C 复制。'}
+get('results').addEventListener('click',e=>{if(e.target.closest('a')?.hash===location.hash)get('tx').scrollIntoView()})
+window.addEventListener('hashchange',move);move()
+</script>
+</body></html>
+

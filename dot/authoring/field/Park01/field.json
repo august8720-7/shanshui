@@ -1,0 +1,856 @@
+{
+  "schema": 1,
+  "world": "westlake-enu-v1",
+  "tag": "Park01",
+  "scene": "Studio-Park01",
+  "sourceFrame": 1,
+  "sourceBlender": "4.5.17 LTS",
+  "sourceSet": "Stone02",
+  "base": "R2HD",
+  "parts": {
+    "field-record": {
+      "id": "field-record",
+      "label": "六桥修缮记",
+      "anchor": [
+        -307.2299999998585,
+        -1351.2337660001858,
+        1.1800000000000002
+      ],
+      "radius": 6,
+      "near": 36,
+      "far": 175,
+      "ratio": 0.26,
+      "limit": 110,
+      "objects": {
+        "XH_WEB": 23,
+        "XH_WEB_FAR": 9,
+        "XH_WALK": 0,
+        "XH_BLOCK": 5
+      }
+    },
+    "field-lotus": {
+      "id": "field-lotus",
+      "label": "曲院风荷牌",
+      "anchor": [
+        -982.9916249999116,
+        606.3546790000212,
+        1.1600000000000001
+      ],
+      "radius": 6,
+      "near": 36,
+      "far": 175,
+      "ratio": 0.26,
+      "limit": 110,
+      "objects": {
+        "XH_WEB": 23,
+        "XH_WEB_FAR": 9,
+        "XH_WALK": 0,
+        "XH_BLOCK": 5
+      }
+    },
+    "field-opposite": {
+      "id": "field-opposite",
+      "label": "武状元坊对站",
+      "anchor": [
+        -1077.85562499922,
+        -1881.819052500102,
+        1.9046114812577934
+      ],
+      "radius": 6,
+      "near": 36,
+      "far": 175,
+      "ratio": 0.26,
+      "limit": 110,
+      "objects": {
+        "XH_WEB": 136,
+        "XH_WEB_FAR": 94,
+        "XH_WALK": 1,
+        "XH_BLOCK": 7
+      }
+    },
+    "field-gate": {
+      "id": "field-gate",
+      "label": "武状元坊站",
+      "anchor": [
+        -1063.3988749998834,
+        -1873.083678500023,
+        1.2421789529184355
+      ],
+      "radius": 6,
+      "near": 36,
+      "far": 175,
+      "ratio": 0.26,
+      "limit": 110,
+      "place": {
+        "id": "field-gate",
+        "title": "武状元坊站",
+        "detail": "经过公交站，去浴鹄湾的长廊",
+        "x": -1064.201864628752,
+        "z": 1877.836781029522,
+        "yaw": -2.6999999999999886,
+        "pitch": -6.665749367255059,
+        "fov": 43,
+        "marker": [
+          -1063.3988749998834,
+          3.9921789529184357,
+          1873.083678500023
+        ],
+        "local": "yuhu"
+      },
+      "objects": {
+        "XH_WEB": 136,
+        "XH_WEB_FAR": 94,
+        "XH_WALK": 1,
+        "XH_BLOCK": 7
+      }
+    },
+    "field-map": {
+      "id": "field-map",
+      "label": "苏堤导览图",
+      "anchor": [
+        -1036.6798749994998,
+        825.6702109998787,
+        1.1600000000000001
+      ],
+      "radius": 6,
+      "near": 36,
+      "far": 175,
+      "ratio": 0.26,
+      "limit": 110,
+      "place": {
+        "id": "field-map",
+        "title": "苏堤导览图",
+        "detail": "从北端看全程六桥的位置与次序",
+        "x": -1033.833520936788,
+        "z": -826.4063282117987,
+        "yaw": -104.5,
+        "pitch": -3.115064759905487,
+        "fov": 43,
+        "marker": [
+          -1036.6798749994998,
+          3.91,
+          -825.6702109998787
+        ],
+        "local": "su"
+      },
+      "objects": {
+        "XH_WEB": 146,
+        "XH_WEB_FAR": 27,
+        "XH_WALK": 0,
+        "XH_BLOCK": 7
+      }
+    },
+    "field-dawn": {
+      "id": "field-dawn",
+      "label": "苏堤春晓牌",
+      "anchor": [
+        -840.8207499996756,
+        124.01348849991695,
+        1.2320000000000002
+      ],
+      "radius": 6,
+      "near": 36,
+      "far": 175,
+      "ratio": 0.26,
+      "limit": 110,
+      "objects": {
+        "XH_WEB": 23,
+        "XH_WEB_FAR": 9,
+        "XH_WALK": 0,
+        "XH_BLOCK": 5
+      }
+    }
+  },
+  "links": {
+    "su-stele": {
+      "variant": "Stone02",
+      "matrix": [
+        [
+          1,
+          0,
+          0,
+          -845
+        ],
+        [
+          0,
+          1,
+          0,
+          128
+        ],
+        [
+          0,
+          0,
+          1,
+          1.1200000047683716
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "yuhu-jihong": {
+      "variant": "Stone02",
+      "matrix": [
+        [
+          1,
+          0,
+          0,
+          -994.1279907226562
+        ],
+        [
+          0,
+          1,
+          0,
+          -1739.27001953125
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "su-yingbo": {
+      "variant": "Stone02",
+      "matrix": [
+        [
+          1,
+          0,
+          0,
+          -319.2449951171875
+        ],
+        [
+          0,
+          1,
+          0,
+          -1335.239990234375
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "su-suolan": {
+      "variant": "Stone02",
+      "matrix": [
+        [
+          1,
+          0,
+          0,
+          -543.135009765625
+        ],
+        [
+          0,
+          1,
+          0,
+          -895.7949829101562
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "su-wangshan": {
+      "variant": "Stone02",
+      "matrix": [
+        [
+          1,
+          0,
+          0,
+          -692.5250244140625
+        ],
+        [
+          0,
+          1,
+          0,
+          -399.29998779296875
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "su-yadi": {
+      "variant": "Stone02",
+      "matrix": [
+        [
+          1,
+          0,
+          0,
+          -831.780029296875
+        ],
+        [
+          0,
+          1,
+          0,
+          152.5800018310547
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "su-dongpu": {
+      "variant": "Stone02",
+      "matrix": [
+        [
+          1,
+          0,
+          0,
+          -970.364990234375
+        ],
+        [
+          0,
+          1,
+          0,
+          622.1300048828125
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "su-kuahong": {
+      "variant": "Stone02",
+      "matrix": [
+        [
+          1,
+          0,
+          0,
+          -1032.594970703125
+        ],
+        [
+          0,
+          1,
+          0,
+          862.5999755859375
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "files": {
+    "authoring/assets/su-dongpu/Stone02.blend": "74ace94d9f5c61a7f842a48db67eb4fdbf515d4ac2830945f253daab8cf3d316",
+    "authoring/assets/su-kuahong/Stone02.blend": "82e91dd92cfd6f63a23a4f97348b28f060e9cce6dd8ad9150dff51599d894a4d",
+    "authoring/assets/su-stele/Stone02.blend": "b1ec2fe0dc5abdaa02f96718941a31ead79eb6a4af010668092c56a3e15577b5",
+    "authoring/assets/su-suolan/Stone02.blend": "1ee85cc837aa5a7f09541e739e8a352e17bf7587d49255c1660887b34f09f29d",
+    "authoring/assets/su-wangshan/Stone02.blend": "125417c22838cabd8a624235098d6e54b7a5fcbafb95e0dc9d9f6d3ece85e369",
+    "authoring/assets/su-yadi/Stone02.blend": "b63302b26eda564cb1ad4d7cc5da80141f424b3caaa1a69a4f94c71fd4812d36",
+    "authoring/assets/su-yingbo/Stone02.blend": "8c4fccc61a400b4dc9f19f85223a603cca90ca546025515e63b74b4788b0d94b",
+    "authoring/assets/yuhu-jihong/Stone02.blend": "4a02482a203769dd3511d3c597e85dc9cfedb1f6f46de8a735c9455307a95706",
+    "authoring/base/R2HD/World.blend": "3dd42ab3e8b5ab1f2c1353e8bbb2cd4decddd2defbe836ea5c4ba7b21c958466",
+    "authoring/scenes/Studio-Park01.blend": "de5a56b09061e3ee299d4ca2771d7808e9bd7ca81f6f87ba6d9382fdd9a13fcf",
+    "field/data/fonts/LiberationSans-Bold.ttf": "1b5f2da6f4cadce4c05b9ecebe3a6fcd374eb95ae443605e799f4c3287978939",
+    "field/data/fonts/LiberationSans-Regular.ttf": "bade59d822652f76e6941aa87b40a87c13d1cc70db98ededb5011127efafd1d3",
+    "field/data/map2048/guide.png": "930d2270593416086791f64806b9c40365e4ab84a51c94265fad68fc3f5d0726",
+    "field/data/map8192/guide.png": "ac70517ca1bbff3019151c5c24b33c1da6b12a7a54799ebbc0e6e03b56e98ab9",
+    "masters/font/MaShanZheng-Regular.ttf": "6d2546bb189c732a8ca29af9e22457b152387d158aa459e4ac2ce1e51788b7fb",
+    "masters/studio/asphalt_03_ao_4k.exr": "ed2633a3c61a0c398644fd77a858fb75769b20211f0c94344f39789f2fab54bd",
+    "masters/studio/asphalt_03_diff_4k.exr": "dc1093ad87bd65ae4182d5e6d8364df28a40259eac3fdadd145fd10b2212af11",
+    "masters/studio/asphalt_03_disp_4k.exr": "1086e3c6e832a6977510c98d40c9f2809f36e9ff645ccec18150345c3cd9ab3e",
+    "masters/studio/asphalt_03_nor_gl_4k.exr": "c61a5f1a073d8717bb02e422f6cb5dd684a913163cea515eb284af3a7cb4fb7c",
+    "masters/studio/asphalt_03_rough_4k.exr": "9e578d2b489a134a085f174d97ce8da89a1420fb3e330fbb927d2103982c3c80",
+    "masters/studio/bark_willow_ao_4k.exr": "cb5e398f37c034500ece0e4ab44a3b85dfec737c25ca60e2223c258e8c873a64",
+    "masters/studio/bark_willow_diff_4k.exr": "cc1f59955e60749881c2874f0a596fbf70e506b2522470b5be6211352a98892e",
+    "masters/studio/bark_willow_disp_4k.exr": "13520247cd538b34b403429ac528791443413127bfd89acc4e2df0e5ccad94cc",
+    "masters/studio/bark_willow_nor_gl_4k.exr": "ab29b9b90b056cf27621cd5c47580552e72e5f4612eac6038357acf4bf70cace",
+    "masters/studio/bark_willow_rough_4k.exr": "01bd95f4cce2e194ad45d3be32dbeb939ff78820591263789066f2f83f9f17a3",
+    "masters/studio/concrete_tiles_02_ao_4k.exr": "565d58e6e06fdf02934fb7d7e30882772aac9b1ec2bc79e02f087c47ff21534c",
+    "masters/studio/concrete_tiles_02_diff_4k.exr": "8be1567936f86b3900860c5b747c64da75faa4aa08f43fe5c0856a084ace0291",
+    "masters/studio/concrete_tiles_02_disp_4k.exr": "ec1e0f19f2383137d55b113b8f574d1e41c841e6f6850dcf5ca200fa4b918bc4",
+    "masters/studio/concrete_tiles_02_nor_gl_4k.exr": "9a83e4c050f3ce293fe13d35e50406e54f7478a97c1f7496025802dc8b976546",
+    "masters/studio/concrete_tiles_02_rough_4k.exr": "ba2d0f7faa3e3c48de498de496379517b36e327fcf107050d0d07dc9c9da778c",
+    "masters/studio/grey_roof_tiles_02_ao_4k.exr": "f0ce1aa424a6f22932805a397c565caee5c6b9b59daeecd3f8417f701b4207b4",
+    "masters/studio/grey_roof_tiles_02_diff_4k.exr": "63a747d465c1393287f066668606bd450372cadb8152a6837421eae17fa24051",
+    "masters/studio/grey_roof_tiles_02_disp_4k.exr": "f0bac1bd68c11b008dedd67ac4cec3f593e21d05ef1b57d43bbeb63dd9f2703a",
+    "masters/studio/grey_roof_tiles_02_nor_gl_4k.exr": "2338a60d995a2799094d515b86afe0713145ea4d008b889a9f49e485ee7eb925",
+    "masters/studio/grey_roof_tiles_02_rough_4k.exr": "ecd829816eda7cad5f9fac86b90ccee8d7003be900b53e406c38ede7b176b764",
+    "masters/studio/grey_stone_path_ao_4k.exr": "928c2de1c79aa3a6ac8aac74cc3a89b768400d683599273ffde4c30ae34f1849",
+    "masters/studio/grey_stone_path_diff_4k.exr": "e2a72f9a1f759c173b4334ab347b822857f4af2b4cb136ab8d3e55ad588068b7",
+    "masters/studio/grey_stone_path_disp_4k.exr": "47b4311107f212538ea697be6b9c2b60219724c537c4ead1cd98c493833467e7",
+    "masters/studio/grey_stone_path_nor_gl_4k.exr": "ab32efac26d4d48c14eb637f363f1f5dcbbcf233919d0087510fac0d31600e4f",
+    "masters/studio/grey_stone_path_rough_4k.exr": "9541e82e3109536d5e114e78fcc3a35905793ce96cb6a3e1a56da5b1e9999182",
+    "masters/studio/kloofendal_38d_partly_cloudy_puresky_8k.hdr": "ba9b7c130a3637a8d4731ef85641e6a23bb5fb724d941d3c0b701c8c77c728f5",
+    "masters/studio/leafy_grass_ao_4k.exr": "4aedd6cab95ca6070c692cfaad46a683f3541188802cad700058eb69b90819fc",
+    "masters/studio/leafy_grass_diff_4k.exr": "0f1187647c0181fbee6e061584113828fd6465d57c1a1b4fc6475cb1d5aba46f",
+    "masters/studio/leafy_grass_disp_4k.exr": "d2a6271396f9d67339f766113045911d710c2bc695a453e17ada4a2258ad1c9c",
+    "masters/studio/leafy_grass_nor_gl_4k.exr": "1b312055e7ec20f3cc17379cc4f2de86d110ca8014288ad071bd7ae58f7a7285",
+    "masters/studio/leafy_grass_rough_4k.exr": "7021d63c50fb8c9899dbde72464fa6da5ee2eb70ab855ac4464f0ac0e8610e53",
+    "masters/studio/rock_pitted_mossy_ao_4k.exr": "a43226bc3cadae13eb2dc8497b4731bac06aa030101b1e6472c9ac606fcda308",
+    "masters/studio/rock_pitted_mossy_diff_4k.exr": "0c0ba7dc4472a75aca6cc783ebfcb4722f4ff05fe60bfd0e57cbc9c46ffdac6a",
+    "masters/studio/rock_pitted_mossy_disp_4k.exr": "c6bab59e8239abc77d2ad05c628d213b3aa6be5121e57c1443a4a7afd904166a",
+    "masters/studio/rock_pitted_mossy_nor_gl_4k.exr": "a3290689955c3bf3863414b82130edee43c55abfd18d873133e86a8d4f5a512f",
+    "masters/studio/rock_pitted_mossy_rough_4k.exr": "10b205d535d733e5ec5bece0c0f7867acf31edbbf3a1d7df58da97f9781499fd",
+    "masters/studio/rock_wall_08_ao_4k.exr": "b74aeb68dc50874dddcbf775c4ebd3ffb03d5ef4fbeb4a57895fc262411e7b23",
+    "masters/studio/rock_wall_08_diff_4k.exr": "6631e8852b318b566234538014a88b419c74c8522729eae4473b04524b8017bc",
+    "masters/studio/rock_wall_08_disp_4k.exr": "3093a0d7e7875236a05ae70af2559899a2300225bf7cc704fe77f60fb7c1d64c",
+    "masters/studio/rock_wall_08_nor_gl_4k.exr": "b0ce101ef7e497f86a69f814c4265ebf7719c3bf1d89a661fa2478cce07c283c",
+    "masters/studio/rock_wall_08_rough_4k.exr": "e69dd530f0720a80aac82d3849ee88107c954d628a4c10d811fe8bddcb630d9f",
+    "masters/studio/rough_wood_ao_4k.exr": "42fa10620a3baef435deeef3697038360295ceb34c1be4e1c42b2ac34f700e5d",
+    "masters/studio/rough_wood_diff_4k.exr": "fb3861ca5de11cf939ac4b3824a9b1a188b5d0cdde58750a9777b9b51dcec26c",
+    "masters/studio/rough_wood_disp_4k.exr": "872a6584b65922b74ef257cbb26de7f96e0cd08b1e33cffa271b1fec3bb13c1f",
+    "masters/studio/rough_wood_nor_gl_4k.exr": "da9fe99e232785942905f12f8c0ab1f88af30cfe39af616fe7cc5815ad82352f",
+    "masters/studio/rough_wood_rough_4k.exr": "220a016325ef4635f469be4a9634611b197e221935908ceef67d17bd9c813369",
+    "masters/studio/stone_pavers_ao_4k.exr": "672cbd9678653ff48fb5efa96884412338cc3ff4124acf4ef4f88dbaf1c005ae",
+    "masters/studio/stone_pavers_diff_4k.exr": "9a3178d961f7ecb4096a5195c19983865fe22a359c4b0c1e1c912e6ed3bccbb6",
+    "masters/studio/stone_pavers_disp_4k.exr": "8525d02b16e03954c1dcc07fc37abfbbcce0709b34fca629bf679d466999e979",
+    "masters/studio/stone_pavers_nor_gl_4k.exr": "cd432ed398593f4d05c8c82086a84f88b933ace665818845f446ad032715af4b",
+    "masters/studio/stone_pavers_rough_4k.exr": "ce3135c9d2f38e3360464aebc59dd95c343693d8c4c5f07c22aa2cbcadbf665a",
+    "masters/studio/wood_floor_deck_ao_4k.exr": "f2b00e21c493fe498767f4987c1a4887402d0156186f3f150c658948bf710af5",
+    "masters/studio/wood_floor_deck_diff_4k.exr": "29a9274813845dd29486f586f59fc6c241d18f7956ce6a83772e5eac1df484af",
+    "masters/studio/wood_floor_deck_disp_4k.exr": "18b383f5a7b8995d3a4d1c215221487946d2475f66def2bcf95fb382f74c5c31",
+    "masters/studio/wood_floor_deck_nor_gl_4k.exr": "c259f531f4b3934d3e36391a075266b9b842ba8b92a0c7b695af9af4e8e43b53",
+    "masters/studio/wood_floor_deck_rough_4k.exr": "ab5d07fdd5810f048e11102f26368b07d7694ed5ab60939bd24a238e0c7a758e"
+  },
+  "untracked": [],
+  "assets": {
+    "su-stele": {
+      "anchor": [
+        -845,
+        128,
+        1.12
+      ],
+      "near": {
+        "path": "models/su-stele/b4470e450269578308d8ff6b670a602e43795fb2b63084d89a26465858ca363b.glb",
+        "range": 106,
+        "bytes": 1539032,
+        "sha256": "b4470e450269578308d8ff6b670a602e43795fb2b63084d89a26465858ca363b",
+        "triangles": 42276,
+        "extent": 12.033
+      },
+      "far": {
+        "path": "models/su-stele/215a646ea2d321a2fe7cada14449ddf92e2e16eca68f0270ff6a4b1c58aceb3f.glb",
+        "range": 490,
+        "bytes": 431364,
+        "sha256": "215a646ea2d321a2fe7cada14449ddf92e2e16eca68f0270ff6a4b1c58aceb3f",
+        "triangles": 5052,
+        "extent": 12.033
+      }
+    },
+    "yuhu-jihong": {
+      "anchor": [
+        -994.128,
+        -1739.27,
+        0
+      ],
+      "near": {
+        "path": "models/yuhu-jihong/c0dec16add15d91c6c6a869e5e2274e0def990a1f87c99f7e2b0d84b3c47dbae.glb",
+        "range": 152,
+        "bytes": 7481592,
+        "sha256": "c0dec16add15d91c6c6a869e5e2274e0def990a1f87c99f7e2b0d84b3c47dbae",
+        "triangles": 96706,
+        "extent": 65.648
+      },
+      "far": {
+        "path": "models/yuhu-jihong/da71331cd0fc35368fa157b12cccde7e634ebb7d57aea20cf91c6aee7a8d68df.glb",
+        "range": 650,
+        "bytes": 2088532,
+        "sha256": "da71331cd0fc35368fa157b12cccde7e634ebb7d57aea20cf91c6aee7a8d68df",
+        "triangles": 29166,
+        "extent": 65.648
+      }
+    },
+    "su-yingbo": {
+      "anchor": [
+        -319.245,
+        -1335.24,
+        0
+      ],
+      "near": {
+        "path": "models/su-yingbo/a580f5846e2a2f4fbe92d907d590a182c0ec859a1c70e4e2075fb17be981e393.glb",
+        "range": 85,
+        "bytes": 1596488,
+        "sha256": "a580f5846e2a2f4fbe92d907d590a182c0ec859a1c70e4e2075fb17be981e393",
+        "triangles": 28504,
+        "extent": 18.287
+      },
+      "far": {
+        "path": "models/su-yingbo/89777c5e4a8ab35fd5ca093b41e8c8b98cb195f682d2e96db6f7010edbc096d2.glb",
+        "range": 420,
+        "bytes": 520828,
+        "sha256": "89777c5e4a8ab35fd5ca093b41e8c8b98cb195f682d2e96db6f7010edbc096d2",
+        "triangles": 5216,
+        "extent": 18.288
+      }
+    },
+    "su-suolan": {
+      "anchor": [
+        -543.135,
+        -895.795,
+        0
+      ],
+      "near": {
+        "path": "models/su-suolan/87e68194096f6e5fd524f89061bd57c17e29e604dc7beb51d8879a4391aaa6d7.glb",
+        "range": 85,
+        "bytes": 1946604,
+        "sha256": "87e68194096f6e5fd524f89061bd57c17e29e604dc7beb51d8879a4391aaa6d7",
+        "triangles": 34654,
+        "extent": 23.103
+      },
+      "far": {
+        "path": "models/su-suolan/fd84d96fe44b47cc4881a6a6f556e00be0c2bf9ab16a6421b90748abc8f6a233.glb",
+        "range": 420,
+        "bytes": 633232,
+        "sha256": "fd84d96fe44b47cc4881a6a6f556e00be0c2bf9ab16a6421b90748abc8f6a233",
+        "triangles": 6366,
+        "extent": 23.105
+      }
+    },
+    "su-wangshan": {
+      "anchor": [
+        -692.525,
+        -399.3,
+        0
+      ],
+      "near": {
+        "path": "models/su-wangshan/825106ba1e4c1ae5cf15017d90837f001084fd3007bf58cb2e1f9f64553d7da7.glb",
+        "range": 85,
+        "bytes": 1687572,
+        "sha256": "825106ba1e4c1ae5cf15017d90837f001084fd3007bf58cb2e1f9f64553d7da7",
+        "triangles": 27864,
+        "extent": 21.92
+      },
+      "far": {
+        "path": "models/su-wangshan/2c17530f6a5235e1f4a053129c967ece285d9e045e80a7256522083bbe3fa721.glb",
+        "range": 420,
+        "bytes": 595508,
+        "sha256": "2c17530f6a5235e1f4a053129c967ece285d9e045e80a7256522083bbe3fa721",
+        "triangles": 5944,
+        "extent": 21.921
+      }
+    },
+    "su-yadi": {
+      "anchor": [
+        -831.78,
+        152.58,
+        0
+      ],
+      "near": {
+        "path": "models/su-yadi/9f699e766af30da5098b080bf05506f07ae6e2cb1e07c04ed36d73c349940056.glb",
+        "range": 85,
+        "bytes": 1371920,
+        "sha256": "9f699e766af30da5098b080bf05506f07ae6e2cb1e07c04ed36d73c349940056",
+        "triangles": 25462,
+        "extent": 15.189
+      },
+      "far": {
+        "path": "models/su-yadi/311e35c7f142f15dd4b6352dbecf2b576b5fc863389463273063c648a40a4805.glb",
+        "range": 420,
+        "bytes": 425936,
+        "sha256": "311e35c7f142f15dd4b6352dbecf2b576b5fc863389463273063c648a40a4805",
+        "triangles": 4278,
+        "extent": 15.19
+      }
+    },
+    "su-dongpu": {
+      "anchor": [
+        -970.365,
+        622.13,
+        0
+      ],
+      "near": {
+        "path": "models/su-dongpu/be01409cb526fef103b662a56c68a8c87dcc060ed7404b1e5f974edffb003573.glb",
+        "range": 85,
+        "bytes": 1676364,
+        "sha256": "be01409cb526fef103b662a56c68a8c87dcc060ed7404b1e5f974edffb003573",
+        "triangles": 29722,
+        "extent": 20.071
+      },
+      "far": {
+        "path": "models/su-dongpu/9f2a620ba805e6244632dbcbe27f8852dda2cb3613693ae631694d26df09de49.glb",
+        "range": 420,
+        "bytes": 545776,
+        "sha256": "9f2a620ba805e6244632dbcbe27f8852dda2cb3613693ae631694d26df09de49",
+        "triangles": 5466,
+        "extent": 20.072
+      }
+    },
+    "su-kuahong": {
+      "anchor": [
+        -1032.595,
+        862.6,
+        0
+      ],
+      "near": {
+        "path": "models/su-kuahong/edb8f35c67ced792584a89c6ba413b0e679be3602b3030cd6061e4b11dbc908b.glb",
+        "range": 85,
+        "bytes": 1586456,
+        "sha256": "edb8f35c67ced792584a89c6ba413b0e679be3602b3030cd6061e4b11dbc908b",
+        "triangles": 29038,
+        "extent": 16.607
+      },
+      "far": {
+        "path": "models/su-kuahong/f4188ff8551c7ff775f4b1be2f35051696de5adef560a4862bf88ea0c653be76.glb",
+        "range": 420,
+        "bytes": 492828,
+        "sha256": "f4188ff8551c7ff775f4b1be2f35051696de5adef560a4862bf88ea0c653be76",
+        "triangles": 4942,
+        "extent": 16.608
+      }
+    },
+    "field-record": {
+      "anchor": [
+        -307.2299999998585,
+        -1351.2337660001858,
+        1.1800000000000002
+      ],
+      "near": {
+        "path": "models/field-record/4e4743a52ff112f53b9d37f095348af36d7c79842ff3f2a582bf6512770b9343.glb",
+        "range": 36,
+        "bytes": 1301704,
+        "sha256": "4e4743a52ff112f53b9d37f095348af36d7c79842ff3f2a582bf6512770b9343",
+        "triangles": 17983,
+        "extent": 1.876,
+        "navigation": {
+          "floors": 0,
+          "posts": 5,
+          "sha256": "35a0a646b4afc36fa71d01338062b97d3fdc63e9f771996ce5eee2e3d4483469"
+        }
+      },
+      "far": {
+        "path": "models/field-record/82739d5c127e9d702ffdd779603d740a340b4707ff398cad51f9f692e41da7bb.glb",
+        "range": 175,
+        "bytes": 76936,
+        "sha256": "82739d5c127e9d702ffdd779603d740a340b4707ff398cad51f9f692e41da7bb",
+        "triangles": 1692,
+        "extent": 1.876,
+        "navigation": {
+          "floors": 0,
+          "posts": 5,
+          "sha256": "35a0a646b4afc36fa71d01338062b97d3fdc63e9f771996ce5eee2e3d4483469"
+        }
+      }
+    },
+    "field-lotus": {
+      "anchor": [
+        -982.9916249999116,
+        606.3546790000212,
+        1.1600000000000001
+      ],
+      "near": {
+        "path": "models/field-lotus/4ef7f373f104a375c2fa60752da010bea6833d9767e6885ce0b4f97d2041df55.glb",
+        "range": 36,
+        "bytes": 1014432,
+        "sha256": "4ef7f373f104a375c2fa60752da010bea6833d9767e6885ce0b4f97d2041df55",
+        "triangles": 14108,
+        "extent": 1.875,
+        "navigation": {
+          "floors": 0,
+          "posts": 5,
+          "sha256": "1efef4707932b49e76e55645e3209770c413c279dbb2e8071aa3408b6c276970"
+        }
+      },
+      "far": {
+        "path": "models/field-lotus/a54e610d519f98c1fb089240058ae7b32e9c017d1291997d1a68d4b28387a423.glb",
+        "range": 175,
+        "bytes": 79592,
+        "sha256": "a54e610d519f98c1fb089240058ae7b32e9c017d1291997d1a68d4b28387a423",
+        "triangles": 1692,
+        "extent": 1.875,
+        "navigation": {
+          "floors": 0,
+          "posts": 5,
+          "sha256": "1efef4707932b49e76e55645e3209770c413c279dbb2e8071aa3408b6c276970"
+        }
+      }
+    },
+    "field-opposite": {
+      "anchor": [
+        -1077.85562499922,
+        -1881.819052500102,
+        1.9046114812577934
+      ],
+      "near": {
+        "path": "models/field-opposite/eacdd8243cc1b5f18d00ef766164b668451287d892358deda9f8581da759a474.glb",
+        "range": 36,
+        "bytes": 1572472,
+        "sha256": "eacdd8243cc1b5f18d00ef766164b668451287d892358deda9f8581da759a474",
+        "triangles": 32221,
+        "extent": 5.383,
+        "navigation": {
+          "floors": 2,
+          "posts": 7,
+          "sha256": "53f8e796f25f71813d64ece43e5c49dce7893546581114647d01b2268abb336d"
+        }
+      },
+      "far": {
+        "path": "models/field-opposite/cfad4b41c7aecf56938a64e36ec6a8fe5ea39a8c54416880b2ff940d32a9fd92.glb",
+        "range": 175,
+        "bytes": 808480,
+        "sha256": "cfad4b41c7aecf56938a64e36ec6a8fe5ea39a8c54416880b2ff940d32a9fd92",
+        "triangles": 17672,
+        "extent": 5.383,
+        "navigation": {
+          "floors": 2,
+          "posts": 7,
+          "sha256": "53f8e796f25f71813d64ece43e5c49dce7893546581114647d01b2268abb336d"
+        }
+      }
+    },
+    "field-gate": {
+      "anchor": [
+        -1063.3988749998834,
+        -1873.083678500023,
+        1.2421789529184355
+      ],
+      "near": {
+        "path": "models/field-gate/cc4e0fecf8bab3f4d8405ff57aea7b79f4c437bad72cd05d6c448bf3f7ca3f1c.glb",
+        "range": 36,
+        "bytes": 1568348,
+        "sha256": "cc4e0fecf8bab3f4d8405ff57aea7b79f4c437bad72cd05d6c448bf3f7ca3f1c",
+        "triangles": 32221,
+        "extent": 4.476,
+        "navigation": {
+          "floors": 2,
+          "posts": 7,
+          "sha256": "7687a887422c83c5df1550161d0106c6bbd07cd062657611d2ef4d2c3a59bf6a"
+        }
+      },
+      "far": {
+        "path": "models/field-gate/4efc7a27caf04fc271a2e8d0d73edf92f69ed89b00feafa9fc7023f56503a16a.glb",
+        "range": 175,
+        "bytes": 804736,
+        "sha256": "4efc7a27caf04fc271a2e8d0d73edf92f69ed89b00feafa9fc7023f56503a16a",
+        "triangles": 17672,
+        "extent": 4.476,
+        "navigation": {
+          "floors": 2,
+          "posts": 7,
+          "sha256": "7687a887422c83c5df1550161d0106c6bbd07cd062657611d2ef4d2c3a59bf6a"
+        }
+      }
+    },
+    "field-map": {
+      "anchor": [
+        -1036.6798749994998,
+        825.6702109998787,
+        1.1600000000000001
+      ],
+      "near": {
+        "path": "models/field-map/d3c69266472b2fef9c6b242e88d688f34eab34f7d955c044afeff7c86d22b07c.glb",
+        "range": 36,
+        "bytes": 3859400,
+        "sha256": "d3c69266472b2fef9c6b242e88d688f34eab34f7d955c044afeff7c86d22b07c",
+        "triangles": 34942,
+        "extent": 3.048,
+        "navigation": {
+          "floors": 0,
+          "posts": 7,
+          "sha256": "056366a67e9087529f0dc2e3d326071afd0787578595e9faca4f7749903ac7b2"
+        }
+      },
+      "far": {
+        "path": "models/field-map/81ead07e3df907e1afc0e6ba52a5ebfda5a56e98eb3234d0598d0137c6369ad7.glb",
+        "range": 175,
+        "bytes": 243572,
+        "sha256": "81ead07e3df907e1afc0e6ba52a5ebfda5a56e98eb3234d0598d0137c6369ad7",
+        "triangles": 5076,
+        "extent": 3.048,
+        "navigation": {
+          "floors": 0,
+          "posts": 7,
+          "sha256": "056366a67e9087529f0dc2e3d326071afd0787578595e9faca4f7749903ac7b2"
+        }
+      }
+    },
+    "field-dawn": {
+      "anchor": [
+        -840.8207499996756,
+        124.01348849991695,
+        1.2320000000000002
+      ],
+      "near": {
+        "path": "models/field-dawn/bb25f12b68685a6c0cd9ac4ebd718cb220968c46b30f2265dd611d61cd6bbf9d.glb",
+        "range": 36,
+        "bytes": 1096976,
+        "sha256": "bb25f12b68685a6c0cd9ac4ebd718cb220968c46b30f2265dd611d61cd6bbf9d",
+        "triangles": 14798,
+        "extent": 1.886,
+        "navigation": {
+          "floors": 0,
+          "posts": 5,
+          "sha256": "3a449d6caea6e14618694c15719201436bfb61e56c946b20c29cfc8777d82276"
+        }
+      },
+      "far": {
+        "path": "models/field-dawn/3cb8d28cc01070dae1db2e33b933709a2550a892b3a552a891f31949c36f9ece.glb",
+        "range": 175,
+        "bytes": 77400,
+        "sha256": "3cb8d28cc01070dae1db2e33b933709a2550a892b3a552a891f31949c36f9ece",
+        "triangles": 1692,
+        "extent": 1.886,
+        "navigation": {
+          "floors": 0,
+          "posts": 5,
+          "sha256": "3a449d6caea6e14618694c15719201436bfb61e56c946b20c29cfc8777d82276"
+        }
+      }
+    }
+  }
+}

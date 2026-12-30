@@ -1,0 +1,20 @@
+西湖漫游 Dot04 · 可编辑工程
+
+只想玩：请下载另交付的 WestLake-Dot04.html，保存到电脑后用 Chrome 或 Edge 打开，不必解压这个工程，也不必联网。
+要编辑：将本包解压到新文件夹，打开 WestLake-Dot04/DOT04.md，进入同一工程目录后执行：
+  node dot.mjs check-dot04
+  node dot.mjs dev 3000
+然后打开 http://127.0.0.1:3000/ 。Ctrl+C 结束本地服务。
+
+包含原来全部 31 个景点、7 条游线、14 个手工槽。32 个 GLB、两份 Stone02 工程、地形、数据和旧版校验清单保持原字节。
+如需要编辑构件，双击 dot/WORKSHOP.html 查 Dot03 延续的人文层。本次新增摄影视线、衣物和全湖地图都在 src/dot04-*，不需要在 Blender 里覆盖原件。
+
+本目录已经是完整 Dot04，不要重复打补丁。Upgrade 仅供无改动的 Dot03 副本迁移。
+  node dot.mjs check-dot03
+  git apply --check 你的补丁路径/Dot03-to-Dot04.patch
+  git apply 你的补丁路径/Dot03-to-Dot04.patch
+  node dot.mjs check-dot04
+如果拥有自己的历史修改，不应强制合并。请留原目录作备份。
+若要回到 Dot03，只在未继续制作的 Dot04 副本将同一补丁反向应用；先加 --check，验证后再用 --reverse。完整树正逆均已校验。
+
+这是基于接手包的程序化漫游，不是实景扫描、测绘或现实导航，不代表全部场景达到 3A。图像与交互验收区分软件渲染和实际设备。

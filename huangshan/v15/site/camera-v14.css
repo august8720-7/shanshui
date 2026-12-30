@@ -1,0 +1,57 @@
+/* Keep the three lenses visible as actual choices, with the hike and camera
+   controls in separate groups. Other pages and the original weather notices
+   need no new CSS. */
+#walkViews{display:flex;align-items:center;gap:4px;border-top:1px solid #fff6df29;margin:7px -2px -2px;padding:6px 0 0;}
+#walkViews span{font:560 12px/1 system-ui;letter-spacing:.072em;color:#d0dfd2;padding:0 7px 0 4px;}
+#walkViews [data-lens]{flex:1;font-weight:630;min-height:33px;padding:6px 10px;color:#f6f2e1;border:1px solid transparent;}
+#walkViews [data-lens][aria-pressed="true"]{background:#e9efdc;color:#1e473a;border-color:#f2f2e8;}
+#walkViews [data-lens][aria-pressed="true"]:hover{background:#f3f3e4;}
+#play #alignV14{font-size:12px;color:#d0e0d4;padding:5px 8px;min-height:33px;margin-left:auto;}
+#walkViews button:focus-visible{outline:2px solid #ffcf7d;outline-offset:2px;}
+body[data-mode="walk"] main canvas{cursor:grab;}
+body[data-mode="walk"] main canvas:active{cursor:grabbing;}
+/* Touch targets are comfortably full-height except on explicitly compact
+   horizontal consoles. Keep the caution text on its own row. */
+@media (max-width:600px){
+  #walkViews{margin-top:6px;padding-top:5px;gap:3px;}
+  #walkViews [data-lens],#play #alignV14{min-height:40px;padding-inline:4px;font-size:13px;}
+  #walkViews span{font-size:11px;padding-inline:2px;}
+}
+@media (max-width:375px) {
+  #walkViews span{display:none;}
+}
+@media (orientation:landscape) and (max-height:480px) {
+  #play{bottom:calc(var(--bottom) + 48px);}
+  #walkViews{margin-top:3px;padding-top:3px;gap:3px;}
+  #walkViews [data-lens],#play #alignV14{min-height:26px;padding-block:3px;font-size:11px;}
+  #walkViews span{font-size:11px;}
+  #play.gapEdge small{display:block!important;white-space:normal;color:#ffda9a;}
+}
+@media(prefers-reduced-motion:reduce){
+  #walkViews button{transition:none!important;}
+}
+
+/* A small lens console leaves the foreground steps visible in first person.
+   The slider is never removed; expansion restores the elevation canvas. */
+#play .walkProgress{display:grid;grid-template-columns:minmax(0,1fr);align-items:center;}
+#play .walkProgress:has(#foldProfile:not([hidden])){grid-template-columns:minmax(0,1fr) auto;gap:6px;}
+#play #foldProfile{color:#e3ebdb;font-size:11px;min-width:40px;min-height:27px;padding:4px 7px;margin-bottom:3px;background:#fff9de12;border-radius:6px;}
+#play #foldProfile[aria-expanded="true"]{color:#fff2c6;}
+#play #foldProfile:focus-visible{outline:2px solid #ffcf7d;outline-offset:2px;}
+body[data-walk-view="eye"] #play[data-folded="true"] #altitudeStrip{display:none;}
+body[data-walk-view="eye"] #play[data-folded="true"]:not(.gapEdge) small{display:none;}
+body[data-walk-view="eye"] #play[data-folded="true"] .walkProgress{margin:4px 0 2px;}
+body[data-walk-view="eye"] #play[data-folded="true"] input[type=range]{margin-block:0;}
+body[data-walk-view="eye"] #play[data-folded="true"] #walkAction button{min-height:31px;padding-block:5px;}
+@media (max-width:600px){
+ #play #foldProfile{min-height:34px;min-width:44px;}
+ body[data-walk-view="eye"] #play[data-folded="true"] #walkAction button{min-height:34px;}
+}
+@media (orientation:landscape) and (max-height:480px){
+ body[data-walk-view="eye"] #play[data-folded="true"] #walkAction button{min-height:28px;}
+ #play #foldProfile{min-height:23px;font-size:10px;padding-block:2px;}
+}
+
+
+body[data-trail-ink="0"]:not(.viewFork) #guideOverlay{visibility:hidden;}
+

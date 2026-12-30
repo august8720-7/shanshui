@@ -1,0 +1,129 @@
+/* Walking locator. Keep the legacy #map node so every tour/quiet/exit state
+   continues to hide the whole widget. Geometry is fitted to the live HUD. */
+#map.track {
+  --track-paper:#fffdf5; --track-ink:#173d35; --track-muted:#50695e;
+  --track-tap:35px; --track-font:13px;
+  width:var(--track-width,240px); height:auto; top:auto; right:var(--track-right,20px);
+  bottom:var(--track-bottom,27px); color:var(--track-ink);
+  background:var(--track-paper); padding:0; border:1px solid #f3f2e8;
+  border-radius:16px; box-shadow:0 2px 5px #1629241b,0 9px 30px #0d251f34;
+  cursor:default; z-index:3; font:550 var(--track-font)/1.2 system-ui,"Microsoft YaHei",sans-serif;
+}
+body.viewFork #map.track,body:has(#sectionHint:not([hidden])) #map.track{
+  top:auto; bottom:var(--track-bottom,27px); right:var(--track-right,20px);
+}
+#map.track button{
+  font:inherit; border:0; padding:0; margin:0; gap:4px; color:inherit;
+  border-radius:0; background:transparent; box-shadow:none;
+}
+#map.track button:focus-visible{outline:2px solid #d78236;outline-offset:-3px}
+#map.track button:active{transform:none;background:#d5e4d7}
+#map.track .track-title {
+  width:100%; display:flex; gap:5px; justify-content:start;
+  padding:0 10px; height:var(--track-tap); font-size:var(--track-font);
+}
+#map.track .track-pin{width:14px;height:16px;color:#b34e28;flex:none}
+#map.track .track-place{overflow:hidden;text-overflow:ellipsis;flex:0 1 auto;white-space:nowrap}
+#map.track .track-fold{margin-left:auto;flex:none;width:16px;height:16px}
+#map.track .track-bearing{margin-left:auto;color:var(--track-muted);font-size:11px}
+#map.track .track-bearing:not([hidden])+.track-fold{margin-left:0}
+#map.track[data-folded] .track-fold{transform:rotate(180deg)}
+#map.track[data-folded] .track-content{display:none}
+#map.track[data-folded] .track-bearing{display:none}
+#map.track .track-face{position:relative;display:block;width:100%;cursor:zoom-in}
+#map.track[data-big] .track-face{cursor:zoom-out}
+#map.track .track-face canvas{
+  width:100%;height:var(--track-h,170px);border-radius:0;display:block;
+  background:#e2eadc; pointer-events:none
+}
+#map.track .track-face svg{
+  pointer-events:none; position:absolute; right:6px;bottom:6px; width:24px;
+  height:24px;padding:4px;border-radius:7px;background:#fffef4ed;
+  box-shadow:0 1px 4px #173d3526;
+}
+#map.track .track-keys{display:flex;align-items:center;justify-content:stretch;height:var(--track-tap)}
+#map.track .track-keys button,#map.track #markScale{
+  position:static;transform:none;flex:1;height:100%;font-size:calc(var(--track-font) - .4px)
+}
+#map.track .track-keys button[aria-pressed=true]{color:#fffcf2;background:#184b3e}
+#map.track .track-keys button[aria-pressed=true]:focus-visible{outline-color:#f9d9a4}
+#map.track .track-keys button:not([aria-pressed=true]):hover,
+#map.track .track-title:hover{background:#ebf0e6}
+#map.track .track-face:focus-visible{outline-offset:-4px}
+#map.track .track-note{
+  display:flex;align-items:center;flex-wrap:wrap;gap:5px 13px;
+  border-top:1px solid #2848361b;padding:8px 11px 10px;font-size:11px;
+  line-height:1.35;color:var(--track-muted)
+}
+#map.track .track-note span{display:flex;gap:4px;align-items:center;white-space:nowrap}
+#map.track .track-note span::before{content:'';width:15px;border-top:3px solid #0d604c}
+#map.track .track-note span+span::before{border-top:2px solid #395d71}
+#map.track .track-note span+span+span::before{border-top:dashed 2px #b95342}
+#map.track .track-note .track-safety{font-size:11px;color:#8b4025}
+#map.track .track-note .track-safety:empty{display:none}
+#map.track .track-distance{width:100%;font:inherit;letter-spacing:0}
+#map.track:not([data-big]) .track-note,
+#map.track[data-slim] .track-keys,
+#map.track[data-slim] .track-note{display:none}
+#map.track[data-touch]{--track-tap:44px}
+#map.track[data-compact]{--track-font:12px;border-radius:13px}
+#map.track[data-compact] .track-title{gap:4px;padding-inline:7px}
+#map.track[data-compact] .track-pin{width:12px;height:14px}
+#map.track[data-compact] .track-fold{width:14px;height:14px}
+#map.track[data-mini]{--track-font:11px}
+#map.track[data-mini] .track-pin{display:none}
+#map.track[data-mini] .track-face svg{width:20px;height:20px;right:4px;bottom:4px;padding:3px}
+#map.track[data-pop]{z-index:20}
+#trackShade{position:fixed;inset:0;z-index:19;background:#0b241e60;touch-action:none}
+body.trailScenic #trackShade,body.stargazing #trackShade,body:has(aside:not([hidden])) #trackShade{display:none}
+@media(prefers-reduced-motion:no-preference){
+  #map.track button{transition:background-color .14s ease,color .14s ease}
+}
+/* A short landscape screen has more usable width than height. Give the
+   legend and controls a side rail instead of cropping/squashing the map. */
+#map.track[data-side]{
+  display:grid;grid-template-columns:1fr var(--track-side);
+  grid-template-rows:var(--track-tap) var(--track-tap) 1fr;
+}
+#map.track[data-side] .track-content{display:contents}
+#map.track[data-side] .track-title{grid-column:2;grid-row:1}
+#map.track[data-side] .track-face{grid-column:1;grid-row:1 / span 3;min-width:0}
+#map.track[data-side] .track-keys{grid-column:2;grid-row:2;border-top:1px solid #2848361b}
+#map.track[data-side] .track-note{
+  grid-column:2;grid-row:3;align-content:start;
+  gap:7px 13px;padding:9px 10px;overflow-y:auto
+}
+#map.track[data-pico] .track-face svg{display:none}
+
+/* Existing Xihai cross-section notice: the measured top of #play is the
+   authority, including after folding the eye-view elevation chart. Keep a
+   clear centre corridor for the hiker in phone and desktop compositions. */
+body:not(.trailScenic) #sectionHint[data-above-track] {
+  --walk-centre-gap:clamp(31px,6.4vh,60px);
+  --walk-side:calc(50% + var(--walk-centre-gap));
+  left:auto;right:var(--walk-side);
+  max-width:calc(100% - var(--walk-side) - max(10px,env(safe-area-inset-left)));
+  bottom:var(--walk-console-bottom);top:auto;transform:none;
+  z-index:2;text-align:start;text-wrap:balance;white-space:normal;
+  line-height:1.42;font-size:12px;padding:7px 10px;
+}
+@media(max-width:850px),(max-height:460px) {
+  body:not(.trailScenic) #sectionHint[data-above-track] {
+    font-size:11px;padding:5px 7px;border-radius:9px
+  }
+  #sectionHint[data-above-track] i{width:11px;margin-right:4px}
+  body:not(.trailScenic) #sectionHint[data-above-track][data-side-slot] {
+    left:var(--walk-side);right:auto;
+    max-width:calc(100% - var(--walk-side) - 65px)
+  }
+  body:not(.trailScenic) #sectionHint[data-above-track][data-fork-slot] {
+    top:max(52px,calc(env(safe-area-inset-top) + 44px));bottom:auto
+  }
+}
+
+@media(max-height:345px) and (max-width:540px) and (orientation:landscape){
+  body:not(.trailScenic) #sectionHint[data-above-track] {
+    padding-inline:5px;font-size:10.5px
+  }
+  #sectionHint[data-above-track] i {display:none}
+}

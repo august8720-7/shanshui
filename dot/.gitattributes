@@ -1,0 +1,18 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.blend binary
+*.tif binary
+*.exr binary
+*.hdr binary
+*.raw binary
+*.bin binary
+*.glb binary
+*.gz binary
+*.jpg binary
+*.png binary
+*.webp binary
+*.ttf binary
+*.pbf binary
+*.wav binary
+*.mp4 binary
+*.zip binary

@@ -1,0 +1,2957 @@
+{
+  "build": "WestLake Dot04 · Park01",
+  "artifact": {
+    "name": "WestLake-Dot04.html",
+    "bytes": 58320652,
+    "sha256": "0cb881c01caa1cecf77467248ec82f5bd6117fa9de095c16bf65f13160513a38"
+  },
+  "counts": {
+    "worldSites": 31,
+    "testedOfflineArrivals": 31,
+    "routes": 7,
+    "protectedSlots": 14,
+    "protectedGLBFiles": 32,
+    "protectedBlender": 2,
+    "cpuFrustumStates": 6240,
+    "cpuHeadingAndTakeoverStates": 1045,
+    "cssScreenCases": 56,
+    "mapScaleAndRelativePosition": 84,
+    "shortPortraitShoeProjectionCases": 5440,
+    "nativeChecks": 46,
+    "touchStates": 8
+  },
+  "arrivals": {
+    "stages": [
+      {
+        "input": {
+          "filename": "WestLake-Walk-I7.html",
+          "sha256": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533",
+          "bytes": 58311182
+        },
+        "size": [
+          1088,
+          680
+        ],
+        "quality": "auto",
+        "ids": [
+          "wuzhuang",
+          "field-gate",
+          "yuhu",
+          "court",
+          "lang",
+          "baybridge",
+          "su",
+          "stele",
+          "renfeng",
+          "field-map",
+          "lotus",
+          "west",
+          "fish",
+          "duan",
+          "bai",
+          "ping",
+          "bao",
+          "yue",
+          "xiling",
+          "moon",
+          "hu",
+          "island",
+          "ruan",
+          "chang",
+          "lei",
+          "bell",
+          "peaks",
+          "willow",
+          "ji",
+          "wushan",
+          "fountain"
+        ]
+      },
+      {
+        "input": {
+          "filename": "WestLake-Walk-I11.html",
+          "sha256": "0cb881c01caa1cecf77467248ec82f5bd6117fa9de095c16bf65f13160513a38",
+          "bytes": 58320652
+        },
+        "size": [
+          1088,
+          680
+        ],
+        "quality": "auto",
+        "ids": [
+          "ruan"
+        ]
+      }
+    ],
+    "sites": [
+      {
+        "id": "wuzhuang",
+        "address": "武状元坊",
+        "button": "看门楼\nV",
+        "at": [
+          -1077.35,
+          1853.73
+        ],
+        "mode": "high",
+        "camera": [
+          -1084.362277890695,
+          68.55967943626209,
+          1779.5478485297579,
+          0.01580193283591261,
+          0.9410116512216947,
+          0.3350791765636288,
+          -0.04437698296537621,
+          14
+        ],
+        "gl": 0,
+        "active": [
+          [
+            "yuhu-jihong",
+            "near",
+            "c0dec16add15d91c6c6a869e5e2274e0def990a1f87c99f7e2b0d84b3c47dbae"
+          ],
+          [
+            "field-opposite",
+            "near",
+            "eacdd8243cc1b5f18d00ef766164b668451287d892358deda9f8581da759a474"
+          ],
+          [
+            "field-gate",
+            "near",
+            "cc4e0fecf8bab3f4d8405ff57aea7b79f4c437bad72cd05d6c448bf3f7ca3f1c"
+          ]
+        ],
+        "name": "wuzhuang-ui.jpg",
+        "sha256": "6129cdc1c303089d7724deabdff9d502ff1c76d87024b7981088e86e21654d5d",
+        "mapMarker": "59.37,104.92",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "field-gate",
+        "address": "武状元坊站",
+        "button": "看站台\nV",
+        "at": [
+          -1064.201864628752,
+          1877.836781029522
+        ],
+        "mode": "high",
+        "camera": [
+          -1055.545189114552,
+          42.27562834140136,
+          1908.633884999395,
+          -0.4108071643296402,
+          0.12428261160184186,
+          0.05663884921311795,
+          0.9014340502492012,
+          14
+        ],
+        "gl": 0,
+        "active": [
+          [
+            "yuhu-jihong",
+            "near",
+            "c0dec16add15d91c6c6a869e5e2274e0def990a1f87c99f7e2b0d84b3c47dbae"
+          ],
+          [
+            "field-opposite",
+            "near",
+            "eacdd8243cc1b5f18d00ef766164b668451287d892358deda9f8581da759a474"
+          ],
+          [
+            "field-gate",
+            "near",
+            "cc4e0fecf8bab3f4d8405ff57aea7b79f4c437bad72cd05d6c448bf3f7ca3f1c"
+          ]
+        ],
+        "name": "field-gate-ui.jpg",
+        "sha256": "5860d99bf39fae80c41198f463d13d63d39d91efb4a259daf5eba25c4f43fdd4",
+        "mapMarker": "59.70,105.54",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "yuhu",
+        "address": "浴鹄湾",
+        "button": "望霁虹桥\nV",
+        "at": [
+          -998.68,
+          1860.24
+        ],
+        "mode": "high",
+        "camera": [
+          -824.8702397143971,
+          379.62630172084874,
+          2181.6944269821406,
+          -0.35530290997873404,
+          0.22823830137738352,
+          0.0899054578491117,
+          0.9019889847409179,
+          14
+        ],
+        "gl": 0,
+        "active": [
+          [
+            "yuhu-jihong",
+            "near",
+            "c0dec16add15d91c6c6a869e5e2274e0def990a1f87c99f7e2b0d84b3c47dbae"
+          ],
+          [
+            "field-opposite",
+            "far",
+            "cfad4b41c7aecf56938a64e36ec6a8fe5ea39a8c54416880b2ff940d32a9fd92"
+          ],
+          [
+            "field-gate",
+            "far",
+            "4efc7a27caf04fc271a2e8d0d73edf92f69ed89b00feafa9fc7023f56503a16a"
+          ]
+        ],
+        "name": "yuhu-ui.jpg",
+        "sha256": "b1876d02d06688d42733a3e537bfefdfc22db9af7315e995ce8e3b17f816fb07",
+        "mapMarker": "61.38,105.09",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "court",
+        "address": "子久草堂",
+        "button": "看花窗\nV",
+        "at": [
+          -1085.19,
+          1764.27
+        ],
+        "mode": "high",
+        "camera": [
+          -1146.131432620348,
+          71.00707105063924,
+          1779.4644056856337,
+          -0.30155865993082137,
+          -0.5687970360090783,
+          -0.23560344655257795,
+          0.728027006656045,
+          14
+        ],
+        "gl": 0,
+        "active": [
+          [
+            "yuhu-jihong",
+            "near",
+            "c0dec16add15d91c6c6a869e5e2274e0def990a1f87c99f7e2b0d84b3c47dbae"
+          ],
+          [
+            "field-opposite",
+            "far",
+            "cfad4b41c7aecf56938a64e36ec6a8fe5ea39a8c54416880b2ff940d32a9fd92"
+          ],
+          [
+            "field-gate",
+            "far",
+            "4efc7a27caf04fc271a2e8d0d73edf92f69ed89b00feafa9fc7023f56503a16a"
+          ]
+        ],
+        "name": "court-ui.jpg",
+        "sha256": "d60c11b732201eac07f89ce481dbebd8f36999d19adf7ab70d858c0ad6c660eb",
+        "mapMarker": "59.17,102.63",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "lang",
+        "address": "霁虹桥西廊",
+        "button": "看长廊\nV",
+        "at": [
+          -1025.88,
+          1772.9
+        ],
+        "mode": "high",
+        "camera": [
+          -1065.8571251050246,
+          76.62154480069763,
+          1824.068386757312,
+          -0.36944354005149177,
+          -0.29968706630736647,
+          -0.127209612391215,
+          0.8703544378686093,
+          14
+        ],
+        "gl": 0,
+        "active": [
+          [
+            "yuhu-jihong",
+            "near",
+            "c0dec16add15d91c6c6a869e5e2274e0def990a1f87c99f7e2b0d84b3c47dbae"
+          ],
+          [
+            "field-opposite",
+            "far",
+            "cfad4b41c7aecf56938a64e36ec6a8fe5ea39a8c54416880b2ff940d32a9fd92"
+          ],
+          [
+            "field-gate",
+            "far",
+            "4efc7a27caf04fc271a2e8d0d73edf92f69ed89b00feafa9fc7023f56503a16a"
+          ]
+        ],
+        "name": "lang-ui.jpg",
+        "sha256": "352e9103dda61bd2356d248952b5a74f955b5d38060ac4ff41016ab72a33282f",
+        "mapMarker": "60.68,102.85",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "baybridge",
+        "address": "霁虹桥",
+        "button": "看折桥\nV",
+        "at": [
+          -1009.23,
+          1746.8
+        ],
+        "mode": "high",
+        "camera": [
+          -1074.7682905520874,
+          68.60532768459991,
+          1734.4756365892401,
+          -0.22879358211393214,
+          -0.7185564992676842,
+          -0.27582799720981604,
+          0.5960276588371279,
+          14
+        ],
+        "gl": 0,
+        "active": [
+          [
+            "yuhu-jihong",
+            "near",
+            "c0dec16add15d91c6c6a869e5e2274e0def990a1f87c99f7e2b0d84b3c47dbae"
+          ],
+          [
+            "field-opposite",
+            "far",
+            "cfad4b41c7aecf56938a64e36ec6a8fe5ea39a8c54416880b2ff940d32a9fd92"
+          ],
+          [
+            "field-gate",
+            "far",
+            "4efc7a27caf04fc271a2e8d0d73edf92f69ed89b00feafa9fc7023f56503a16a"
+          ]
+        ],
+        "name": "baybridge-ui.jpg",
+        "sha256": "e5c90f3317f3952a1da51834b25af86155bca51fe449c78964ed678f9d9b1067",
+        "mapMarker": "61.11,102.19",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "su",
+        "address": "苏堤春晓",
+        "button": "望压堤桥\nV",
+        "at": [
+          -824.95,
+          -125.8
+        ],
+        "mode": "high",
+        "camera": [
+          -757.9343017737647,
+          118.56804906085034,
+          -34.40212008153341,
+          -0.3483154662681811,
+          0.28944466261699203,
+          0.11401528471566587,
+          0.88425032546905,
+          13.999999999999998
+        ],
+        "gl": 0,
+        "active": [
+          [
+            "su-stele",
+            "near",
+            "b4470e450269578308d8ff6b670a602e43795fb2b63084d89a26465858ca363b"
+          ],
+          [
+            "su-yadi",
+            "near",
+            "9f699e766af30da5098b080bf05506f07ae6e2cb1e07c04ed36d73c349940056"
+          ],
+          [
+            "field-dawn",
+            "near",
+            "bb25f12b68685a6c0cd9ac4ebd718cb220968c46b30f2265dd611d61cd6bbf9d"
+          ]
+        ],
+        "name": "su-ui.jpg",
+        "sha256": "39fa147054983a1635869be71b4403dc851a776a3c739dfdcc675951f554bfb8",
+        "mapMarker": "65.83,54.23",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "stele",
+        "address": "御碑亭",
+        "button": "看题字\nV",
+        "at": [
+          -835.77,
+          -130.59
+        ],
+        "mode": "high",
+        "camera": [
+          -763.7031686688277,
+          76.32937416263785,
+          -126.8131374099678,
+          -0.265850596810369,
+          0.6404571902262811,
+          0.252282796413044,
+          0.6749010581537435,
+          13.999999999999998
+        ],
+        "gl": 0,
+        "active": [
+          [
+            "su-stele",
+            "near",
+            "b4470e450269578308d8ff6b670a602e43795fb2b63084d89a26465858ca363b"
+          ],
+          [
+            "su-yadi",
+            "near",
+            "9f699e766af30da5098b080bf05506f07ae6e2cb1e07c04ed36d73c349940056"
+          ],
+          [
+            "field-dawn",
+            "near",
+            "bb25f12b68685a6c0cd9ac4ebd718cb220968c46b30f2265dd611d61cd6bbf9d"
+          ]
+        ],
+        "name": "stele-ui.jpg",
+        "sha256": "673497caeb4b63e1f2492ace0aa5a820b38d9be8a822c234743dabe7764834e1",
+        "mapMarker": "65.55,54.11",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "renfeng",
+        "address": "仁风亭",
+        "button": "看湖亭\nV",
+        "at": [
+          -1007.47,
+          -755.74
+        ],
+        "mode": "high",
+        "camera": [
+          -1090.2845097637319,
+          92.44561468976617,
+          -776.987746090461,
+          -0.22962485321058682,
+          -0.7325693757208791,
+          -0.29597724003492376,
+          0.5683414553991702,
+          14
+        ],
+        "gl": 0,
+        "active": [
+          [
+            "su-dongpu",
+            "far",
+            "9f2a620ba805e6244632dbcbe27f8852dda2cb3613693ae631694d26df09de49"
+          ],
+          [
+            "su-kuahong",
+            "far",
+            "f4188ff8551c7ff775f4b1be2f35051696de5adef560a4862bf88ea0c653be76"
+          ],
+          [
+            "field-lotus",
+            "far",
+            "a54e610d519f98c1fb089240058ae7b32e9c017d1291997d1a68d4b28387a423"
+          ],
+          [
+            "field-map",
+            "far",
+            "81ead07e3df907e1afc0e6ba52a5ebfda5a56e98eb3234d0598d0137c6369ad7"
+          ]
+        ],
+        "name": "renfeng-ui.jpg",
+        "sha256": "76aff3c70f2dc9912d998ef32f7fb59e2ee8b359bdbc162cd28a62a15253bd21",
+        "mapMarker": "61.16,38.10",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "field-map",
+        "address": "苏堤导览图",
+        "button": "看导览图\nV",
+        "at": [
+          -1033.833520936788,
+          -826.4063282117987
+        ],
+        "mode": "high",
+        "camera": [
+          -1019.4102197669937,
+          49.34080508832982,
+          -843.9031916500066,
+          -0.17403997592035714,
+          0.8067453044828733,
+          0.4847414830491569,
+          0.2896511610330286,
+          14
+        ],
+        "gl": 0,
+        "active": [
+          [
+            "su-dongpu",
+            "far",
+            "9f2a620ba805e6244632dbcbe27f8852dda2cb3613693ae631694d26df09de49"
+          ],
+          [
+            "su-kuahong",
+            "near",
+            "edb8f35c67ced792584a89c6ba413b0e679be3602b3030cd6061e4b11dbc908b"
+          ],
+          [
+            "field-map",
+            "near",
+            "d3c69266472b2fef9c6b242e88d688f34eab34f7d955c044afeff7c86d22b07c"
+          ]
+        ],
+        "name": "field-map-ui.jpg",
+        "sha256": "4434fb7d7540bb66e305d6170b4c930e77cb58c6dcdb5caaa8968c120d2fa793",
+        "mapMarker": "60.48,36.29",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "lotus",
+        "address": "曲院风荷",
+        "button": "看荷塘\nV",
+        "at": [
+          -1441.44,
+          -743.3
+        ],
+        "mode": "high",
+        "camera": [
+          -1516.6540176931169,
+          89.36228679563774,
+          -701.7796315511791,
+          -0.31562569671802365,
+          -0.47292202275937834,
+          -0.18628893891392734,
+          0.8012625107907916,
+          14
+        ],
+        "gl": 0,
+        "active": [],
+        "name": "lotus-ui.jpg",
+        "sha256": "4336e225805cad4de6bb8b3349028756c34518422cc0ec02e26cdb6d4110923e",
+        "mapMarker": "50.04,38.42",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "west",
+        "address": "杨公堤",
+        "button": "望西里湖\nV",
+        "at": [
+          -1360,
+          152
+        ],
+        "mode": "high",
+        "camera": [
+          -1415.498525575256,
+          74.51546202853102,
+          203.75321235732304,
+          -0.3211612071080267,
+          -0.37349716335097055,
+          -0.13964486720796135,
+          0.8589846675466125,
+          13.999999999999998
+        ],
+        "gl": 0,
+        "active": [],
+        "name": "west-ui.jpg",
+        "sha256": "98c17c83c49bf884ec7d80d0d501b55a8842fe28d811aabf379f3c9c827bb1c3",
+        "mapMarker": "52.13,61.34",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "fish",
+        "address": "花港观鱼",
+        "button": "看锦鲤\nV",
+        "at": [
+          -602.65,
+          1298.15
+        ],
+        "mode": "high",
+        "camera": [
+          -579.1734809015073,
+          52.358037154795106,
+          1305.3274921822594,
+          -0.40798819509239337,
+          0.5125166583600469,
+          0.30189538343949973,
+          0.6926265119287736,
+          14
+        ],
+        "gl": 0,
+        "active": [
+          [
+            "yuhu-jihong",
+            "far",
+            "da71331cd0fc35368fa157b12cccde7e634ebb7d57aea20cf91c6aee7a8d68df"
+          ],
+          [
+            "su-yingbo",
+            "far",
+            "89777c5e4a8ab35fd5ca093b41e8c8b98cb195f682d2e96db6f7010edbc096d2"
+          ],
+          [
+            "su-suolan",
+            "far",
+            "fd84d96fe44b47cc4881a6a6f556e00be0c2bf9ab16a6421b90748abc8f6a233"
+          ]
+        ],
+        "name": "fish-ui.jpg",
+        "sha256": "efe51d9f5d3786294ff8bab1d5a1a20feb3f0c6c78cf3a7bf1512c7813b03fdb",
+        "mapMarker": "71.52,90.70",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "duan",
+        "address": "断桥残雪",
+        "button": "望断桥\nV",
+        "at": [
+          516.42,
+          -1805.58
+        ],
+        "mode": "high",
+        "camera": [
+          700.1464949502354,
+          182.67431272732728,
+          -1873.396715394288,
+          -0.19553851293428456,
+          0.7709720683278135,
+          0.2806108843219728,
+          0.5372376489206825,
+          14
+        ],
+        "gl": 0,
+        "active": [],
+        "name": "duan-ui.jpg",
+        "sha256": "f00c0ceab62813044fc7ba9cfbdf29eaa8a853039520ab376e3c1c52d39c3d08",
+        "mapMarker": "100.18,11.21",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "bai",
+        "address": "白堤",
+        "button": "望白堤\nV",
+        "at": [
+          110.37,
+          -1266.82
+        ],
+        "mode": "high",
+        "camera": [
+          80.08601136931088,
+          124.94949686307699,
+          -1136.6823120545607,
+          -0.33978767145620675,
+          -0.1071909492149143,
+          -0.03901431489696896,
+          0.9335589547349941,
+          14
+        ],
+        "gl": 0,
+        "active": [],
+        "name": "bai-ui.jpg",
+        "sha256": "2542e767251b264c9aca03d9e87fe0166d4a5ee75e9e2e04171581409b5bcdc9",
+        "mapMarker": "89.78,25.01",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "ping",
+        "address": "平湖秋月",
+        "button": "望外湖\nV",
+        "at": [
+          -48.3,
+          -1030.92
+        ],
+        "mode": "high",
+        "camera": [
+          -39.15123326573305,
+          87.97367906872286,
+          -1117.9647010164838,
+          0.01918119216482798,
+          -0.9291424630413713,
+          -0.3659989495306656,
+          -0.04869429312557326,
+          14
+        ],
+        "gl": 0,
+        "active": [],
+        "name": "ping-ui.jpg",
+        "sha256": "a59687b719f3dce50120955a11a882695b2c71d7da891237ac67d24b83b0d711",
+        "mapMarker": "85.72,31.05",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "bao",
+        "address": "保俶塔",
+        "button": "看保俶塔\nV",
+        "at": [
+          110.31,
+          -2001.32
+        ],
+        "mode": "high",
+        "camera": [
+          -168.27111920131034,
+          345.00233609102224,
+          -1822.474100047976,
+          -0.28860182718143956,
+          -0.4527886737503025,
+          -0.15767769875481624,
+          0.8287515584216792,
+          14
+        ],
+        "gl": 0,
+        "active": [],
+        "name": "bao-ui.jpg",
+        "sha256": "2bdaa052c0912e1a938454bc305d94229836753fee5639e8edb614b1c4b56ab3",
+        "mapMarker": "89.78,6.20",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "yue",
+        "address": "岳王庙",
+        "button": "看山门\nV",
+        "at": [
+          -1174.67,
+          -1011.52
+        ],
+        "mode": "high",
+        "camera": [
+          -1226.6977628314485,
+          97.29810343219454,
+          -927.0822204967964,
+          -0.33694253816768127,
+          -0.2553519265995237,
+          -0.0954721732324903,
+          0.9011937548015395,
+          13.999999999999998
+        ],
+        "gl": 0,
+        "active": [
+          [
+            "su-kuahong",
+            "far",
+            "f4188ff8551c7ff775f4b1be2f35051696de5adef560a4862bf88ea0c653be76"
+          ]
+        ],
+        "name": "yue-ui.jpg",
+        "sha256": "5107e17d5b02d0169ff0254f1b3396272953ddbc6830a6bc928897edfe940a33",
+        "mapMarker": "56.87,31.55",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "xiling",
+        "address": "西泠桥",
+        "button": "看西泠桥\nV",
+        "at": [
+          -798,
+          -1027
+        ],
+        "mode": "high",
+        "camera": [
+          -887.7822252270396,
+          89.01185574127139,
+          -1066.9736221019098,
+          -0.181804245694478,
+          -0.7905656747031986,
+          -0.2799539882176648,
+          0.5133993520735705,
+          14
+        ],
+        "gl": 0,
+        "active": [
+          [
+            "su-kuahong",
+            "far",
+            "f4188ff8551c7ff775f4b1be2f35051696de5adef560a4862bf88ea0c653be76"
+          ]
+        ],
+        "name": "xiling-ui.jpg",
+        "sha256": "dd4f10f7d81755ecbf4fc09f100f00b5c9aa8618ec137d2bf8e687933f505b4d",
+        "mapMarker": "66.52,31.15",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "moon",
+        "address": "三潭印月",
+        "button": "跟随",
+        "at": [
+          -168.31,
+          597.52
+        ],
+        "mode": "boat",
+        "camera": [
+          -170.21245075322213,
+          1.9521130740281423,
+          599.2329743522787,
+          -0.0085180495612405,
+          0.91334510202726,
+          0.019131852556484835,
+          0.4066474390085878,
+          48
+        ],
+        "gl": 0,
+        "active": [],
+        "name": "moon-ui.jpg",
+        "sha256": "1fc1509dd9dc0a5b82813f48b6aae943118ebde0877cb54856b0bbb14416e5dc",
+        "mapMarker": "82.65,72.75",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "hu",
+        "address": "湖心亭",
+        "button": "看湖心亭\nV",
+        "at": [
+          -211,
+          -376
+        ],
+        "mode": "high",
+        "camera": [
+          -188.36174093686412,
+          148.671400942482,
+          -259.53625342216804,
+          -0.40486410825427965,
+          0.08755945184918751,
+          0.03898397963314983,
+          0.9093396755730495,
+          14
+        ],
+        "gl": 0,
+        "active": [],
+        "name": "hu-ui.jpg",
+        "sha256": "a4f25f10244f80f7eee2f968d85017d5a8105d0b809a93ab1c797355a2d8b130",
+        "mapMarker": "81.55,47.82",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "island",
+        "address": "小瀛洲",
+        "button": "看九曲桥\nV",
+        "at": [
+          -84.42,
+          363.2
+        ],
+        "mode": "high",
+        "camera": [
+          -34.393162250373415,
+          102.37319915280455,
+          440.2345747010868,
+          -0.36692442715874546,
+          0.262395963891092,
+          0.10868796695565124,
+          0.8858339284126221,
+          14.000000000000002
+        ],
+        "gl": 0,
+        "active": [],
+        "name": "island-ui.jpg",
+        "sha256": "c1ae8b1ccd85fa598477b01aa1cd9761f652dae60704a10873513e5a5211859f",
+        "mapMarker": "84.80,66.75",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "ruan",
+        "address": "阮公墩",
+        "button": "看湖心\nV",
+        "at": [
+          -501,
+          -422
+        ],
+        "mode": "high",
+        "camera": [
+          -655.4232544019754,
+          140.26588853025456,
+          -432.79832587027175,
+          -0.22765573057504507,
+          -0.689404343810079,
+          -0.24413088212648773,
+          0.642879951051734,
+          14
+        ],
+        "gl": 0,
+        "active": [
+          [
+            "su-stele",
+            "far",
+            "215a646ea2d321a2fe7cada14449ddf92e2e16eca68f0270ff6a4b1c58aceb3f"
+          ]
+        ],
+        "name": "ruan-arrival.jpg",
+        "sha256": "4ed3b23f77c9d2fd0d521d2d0344a01b49fce56c4b5f9c49084a3d878db174f4",
+        "mapMarker": "74.13,46.64",
+        "testedBuild": "0cb881c01caa1cecf77467248ec82f5bd6117fa9de095c16bf65f13160513a38"
+      },
+      {
+        "id": "chang",
+        "address": "长桥公园",
+        "button": "望雷峰塔\nV",
+        "at": [
+          792.35,
+          1020.83
+        ],
+        "mode": "high",
+        "camera": [
+          865.9316953643402,
+          78.19484049246138,
+          994.0484531005368,
+          -0.2055514114026248,
+          0.7647443148733717,
+          0.29355783847768696,
+          0.5354797340773546,
+          14
+        ],
+        "gl": 0,
+        "active": [],
+        "name": "chang-ui.jpg",
+        "sha256": "5eaee635d2d10e92558b94e38cab3a9d35948669c17699eb9779586db6dbbcd7",
+        "mapMarker": "107.25,83.59",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "lei",
+        "address": "雷峰夕照",
+        "button": "看雷峰塔\nV",
+        "at": [
+          336,
+          1277.2
+        ],
+        "mode": "high",
+        "camera": [
+          806.3041251784234,
+          446.0157850942183,
+          1396.2052389523715,
+          -0.2575516408526898,
+          0.5806433205912044,
+          0.20049848207260437,
+          0.7458691877490908,
+          14
+        ],
+        "gl": 0,
+        "active": [],
+        "name": "lei-ui.jpg",
+        "sha256": "e8463b011849d25fc40c62d00e06a6e6f58b29b7512ff1ae77417501385762e4",
+        "mapMarker": "95.56,90.16",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "bell",
+        "address": "南屏晚钟",
+        "button": "听钟处\nV",
+        "at": [
+          180.09,
+          1518.9
+        ],
+        "mode": "high",
+        "camera": [
+          115.49358608835058,
+          99.05188233944622,
+          1583.4964139116494,
+          -0.3386029820108569,
+          -0.35605538844814044,
+          -0.14025394740887007,
+          0.8595937477475212,
+          14
+        ],
+        "gl": 0,
+        "active": [],
+        "name": "bell-ui.jpg",
+        "sha256": "8393be3e46ef0c0344994a7817e2874e29bc62933b671dbea1185be642e5c5db",
+        "mapMarker": "91.57,96.35",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "peaks",
+        "address": "双峰插云",
+        "button": "望双峰\nV",
+        "at": [
+          -2295.63,
+          -544.54
+        ],
+        "mode": "high",
+        "camera": [
+          -2227.8928023628423,
+          80.54254937390023,
+          -510.7674790770327,
+          -0.31165513360860947,
+          0.48959867908245125,
+          0.19285804853781593,
+          0.7911826491084749,
+          14
+        ],
+        "gl": 0,
+        "active": [],
+        "name": "peaks-ui.jpg",
+        "sha256": "ded325e0a73297c8ca9d48d009dc11e625f8076eb79bae5880cc59a2c4a03375",
+        "mapMarker": "28.17,43.51",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "willow",
+        "address": "柳浪闻莺",
+        "button": "看岸柳\nV",
+        "at": [
+          746.68,
+          326.59
+        ],
+        "mode": "high",
+        "camera": [
+          860.9655255957064,
+          129.1746144074837,
+          291.6494083787635,
+          -0.22282453783107947,
+          0.7453231025470283,
+          0.3011300801498254,
+          0.551510084204267,
+          14.000000000000002
+        ],
+        "gl": 0,
+        "active": [],
+        "name": "willow-ui.jpg",
+        "sha256": "73dbe4ffde60d0ab58124bdd95fa9a06e82da190612c3bbc4fcc41b3988ee42d",
+        "mapMarker": "106.08,65.82",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "ji",
+        "address": "集贤亭",
+        "button": "看集贤亭\nV",
+        "at": [
+          1447,
+          -874
+        ],
+        "mode": "high",
+        "camera": [
+          1516.6730820953096,
+          87.44425911244224,
+          -793.8502875238399,
+          -0.29255543190157274,
+          0.3326872244341324,
+          0.10938199388805812,
+          0.8898124012263877,
+          14.000000000000002
+        ],
+        "gl": 0,
+        "active": [],
+        "name": "ji-ui.jpg",
+        "sha256": "913c94b18eb0e17c01c174a35382a41606d554ea6882b300a93cf15c19db4ad3",
+        "mapMarker": "124.01,35.07",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "wushan",
+        "address": "城隍阁",
+        "button": "看城隍阁\nV",
+        "at": [
+          1753.27,
+          617.74
+        ],
+        "mode": "high",
+        "camera": [
+          1497.803361622285,
+          454.8476662934609,
+          337.9683323691455,
+          0.1459318943020835,
+          0.8530386754886311,
+          0.3762348846579007,
+          -0.3308718965286466,
+          14
+        ],
+        "gl": 0,
+        "active": [],
+        "name": "wushan-ui.jpg",
+        "sha256": "d6bc98f58be9075dc46df246c24e140c2e51b3b3e2e10408bf0d8eab7215b15e",
+        "mapMarker": "131.86,73.27",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      },
+      {
+        "id": "fountain",
+        "address": "湖滨音乐喷泉",
+        "button": "看喷泉\nV",
+        "at": [
+          1374.1,
+          -1263.4
+        ],
+        "mode": "high",
+        "camera": [
+          1661.4830338113145,
+          313.11661299607124,
+          -1306.6573990828426,
+          -0.2443794821883272,
+          0.7027188228064171,
+          0.283916833801801,
+          0.6048604436090105,
+          14
+        ],
+        "gl": 0,
+        "active": [],
+        "name": "fountain-ui.jpg",
+        "sha256": "12980906689732aa154f2c35414eb57ca57c2ed4fec720f7d43065516a305449",
+        "mapMarker": "122.15,25.10",
+        "testedBuild": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533"
+      }
+    ]
+  },
+  "visibility": {
+    "input": {
+      "filename": "WestLake-Walk-I10.html",
+      "sha256": "8774fffe4e42a04f72c89ab45efb98d03e2ba4729cf9fc631d2e74fdfb085cae",
+      "bytes": 58320653
+    },
+    "size": [
+      1152,
+      648
+    ],
+    "quality": "auto",
+    "observations": [
+      {
+        "t": 31,
+        "tour": "yuhu",
+        "roi": [
+          493,
+          367,
+          510,
+          400
+        ],
+        "panel": [
+          1002,
+          563
+        ],
+        "hi": 228,
+        "diff": 328,
+        "pixels": 561,
+        "shadeMode": 0,
+        "duplicate": false,
+        "error": 0,
+        "byMap": false,
+        "camera": [
+          -830.3027733046769,
+          79.95409256945652,
+          1814.5556834185118
+        ],
+        "player": [
+          -904.2020998307227,
+          1865.08175569275
+        ],
+        "canopy": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "t": 44,
+        "tour": "yuhu",
+        "roi": [
+          493,
+          387,
+          510,
+          417
+        ],
+        "panel": [
+          1002,
+          563
+        ],
+        "hi": 193,
+        "diff": 292,
+        "pixels": 510,
+        "shadeMode": 0,
+        "duplicate": false,
+        "error": 0,
+        "byMap": false,
+        "camera": [
+          -842.7856405008865,
+          94.19954325290747,
+          1847.4500900584826
+        ],
+        "player": [
+          -914.7923382384711,
+          1872.5834567139905
+        ],
+        "canopy": [
+          0.43855988298603715,
+          0.004863575767683164,
+          0,
+          -0.15707963267948966
+        ]
+      },
+      {
+        "t": 49,
+        "tour": "yuhu",
+        "roi": [
+          493,
+          366,
+          510,
+          400
+        ],
+        "panel": [
+          1002,
+          563
+        ],
+        "hi": 226,
+        "diff": 334,
+        "pixels": 578,
+        "shadeMode": 0,
+        "duplicate": false,
+        "error": 0,
+        "byMap": false,
+        "camera": [
+          -833.6172979075627,
+          79.75673166736667,
+          1848.4309395074686
+        ],
+        "player": [
+          -919.4584486393526,
+          1874.3799571250076
+        ],
+        "canopy": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "t": "wuzhuang",
+        "tour": "yuhu",
+        "roi": [
+          492,
+          374,
+          510,
+          411
+        ],
+        "panel": [
+          1002,
+          563
+        ],
+        "hi": 267,
+        "diff": 358,
+        "pixels": 666,
+        "shadeMode": 0,
+        "duplicate": false,
+        "error": 0,
+        "byMap": true,
+        "camera": [
+          -1107.2312517011612,
+          74.09869466151108,
+          1790.800230077841
+        ],
+        "player": [
+          -1077.35,
+          1853.73
+        ],
+        "canopy": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "realControls": {
+    "native": {
+      "input": {
+        "filename": "WestLake-Walk-I11.html",
+        "sha256": "0cb881c01caa1cecf77467248ec82f5bd6117fa9de095c16bf65f13160513a38",
+        "bytes": 58320652
+      },
+      "checks": [
+        [
+          "initial no WebGL error",
+          true
+        ],
+        [
+          "actual first entry",
+          true
+        ],
+        [
+          "R opens automatic tours",
+          true
+        ],
+        [
+          "actual yuhu tour started",
+          true
+        ],
+        [
+          "on-trail no WebGL error",
+          true
+        ],
+        [
+          "paused high tour",
+          true
+        ],
+        [
+          "using real keyboard scrub near 31 m",
+          true
+        ],
+        [
+          "constant full-lake map and body marker",
+          true
+        ],
+        [
+          "timeline does not cover heels",
+          true
+        ],
+        [
+          "full no WebGL error",
+          true
+        ],
+        [
+          "F uses immersion",
+          true
+        ],
+        [
+          "before-map no WebGL error",
+          true
+        ],
+        [
+          "opened no WebGL error",
+          true
+        ],
+        [
+          "all 31 locations in full atlas",
+          true
+        ],
+        [
+          "open exact route and progress",
+          true
+        ],
+        [
+          "open playing/paused preserved",
+          true
+        ],
+        [
+          "open same view",
+          true
+        ],
+        [
+          "open position preserved",
+          true
+        ],
+        [
+          "open exact camera",
+          true
+        ],
+        [
+          "held-map no WebGL error",
+          true
+        ],
+        [
+          "while opened exact route and progress",
+          true
+        ],
+        [
+          "while opened playing/paused preserved",
+          true
+        ],
+        [
+          "while opened same view",
+          true
+        ],
+        [
+          "while opened position preserved",
+          true
+        ],
+        [
+          "while opened exact camera",
+          true
+        ],
+        [
+          "closed no WebGL error",
+          true
+        ],
+        [
+          "close control exact route and progress",
+          true
+        ],
+        [
+          "close control playing/paused preserved",
+          true
+        ],
+        [
+          "close control same view",
+          true
+        ],
+        [
+          "close control position preserved",
+          true
+        ],
+        [
+          "close control exact camera",
+          true
+        ],
+        [
+          "keyboard focus restored",
+          true
+        ],
+        [
+          "re-open with M",
+          true
+        ],
+        [
+          "escaped no WebGL error",
+          true
+        ],
+        [
+          "Escape closes map without ending tour",
+          true
+        ],
+        [
+          "Escape closes map exact route and progress",
+          true
+        ],
+        [
+          "Escape closes map playing/paused preserved",
+          true
+        ],
+        [
+          "Escape closes map same view",
+          true
+        ],
+        [
+          "Escape closes map position preserved",
+          true
+        ],
+        [
+          "Escape closes map exact camera",
+          true
+        ],
+        [
+          "U makes clean view recoverable",
+          true
+        ],
+        [
+          "U restores full controls",
+          true
+        ],
+        [
+          "scenic-destination no WebGL error",
+          true
+        ],
+        [
+          "real map arrival after native fullscreen",
+          true
+        ],
+        [
+          "scenic view action and WebGL checked",
+          true
+        ],
+        [
+          "offline, no console or request failure",
+          true
+        ]
+      ]
+    },
+    "touch": {
+      "input": {
+        "filename": "WestLake-Walk-I7.html",
+        "sha256": "578f229c69461509bb0d3aa5aca6cb971c909cfca1df5a887527c40ac24d2533",
+        "bytes": 58311182
+      },
+      "states": [
+        {
+          "id": "entry",
+          "loc": "武状元坊",
+          "lens": "high",
+          "route": "",
+          "d": 0,
+          "progress": "",
+          "playing": false,
+          "modal": false,
+          "card": [
+            14,
+            95,
+            125,
+            138.703125
+          ],
+          "toolbar": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "scope": false,
+          "point": "47.38,72.61",
+          "globalOpen": "打开全湖地图。当前位置：武状元坊",
+          "loaded": false,
+          "errors": 0,
+          "visible3D": [
+            [
+              "map",
+              true,
+              true
+            ],
+            [
+              "sky",
+              true,
+              true
+            ],
+            [
+              "sound",
+              true,
+              true
+            ],
+            [
+              "help",
+              true,
+              true
+            ],
+            [
+              "joystick",
+              true,
+              true
+            ],
+            [
+              "walk",
+              true,
+              true
+            ],
+            [
+              "boat",
+              true,
+              true
+            ],
+            [
+              "air",
+              true,
+              true
+            ],
+            [
+              "follow25",
+              true,
+              true
+            ],
+            [
+              "view",
+              true,
+              true
+            ],
+            [
+              "pearl secondary trail-open",
+              true,
+              true
+            ],
+            [
+              "miniRoute",
+              true,
+              true
+            ],
+            [
+              "boost",
+              true,
+              true
+            ],
+            [
+              "globalMap",
+              true,
+              true
+            ],
+            [
+              "atlas-zoom-toggle",
+              true,
+              true
+            ]
+          ]
+        },
+        {
+          "id": "route",
+          "loc": "浴鹄湾",
+          "lens": "high",
+          "route": "浴鹄湾 · 霁虹桥",
+          "d": 1.26,
+          "progress": "1 米 / 574 米",
+          "playing": false,
+          "modal": false,
+          "card": [
+            14,
+            95,
+            125,
+            165.703125
+          ],
+          "toolbar": [
+            15,
+            643.90625,
+            360,
+            120.09375
+          ],
+          "scope": false,
+          "point": "50.78,72.16",
+          "globalOpen": "打开全湖地图。当前位置：浴鹄湾。下一站 南岸 · 138 米",
+          "loaded": true,
+          "errors": 0,
+          "visible3D": [
+            [
+              "map",
+              true,
+              true
+            ],
+            [
+              "sky",
+              true,
+              true
+            ],
+            [
+              "sound",
+              true,
+              true
+            ],
+            [
+              "help",
+              true,
+              true
+            ],
+            [
+              "joystick",
+              true,
+              true
+            ],
+            [
+              "walk",
+              true,
+              true
+            ],
+            [
+              "boat",
+              true,
+              true
+            ],
+            [
+              "air",
+              true,
+              true
+            ],
+            [
+              "follow25",
+              true,
+              true
+            ],
+            [
+              "forward",
+              true,
+              true
+            ],
+            [
+              "view",
+              true,
+              true
+            ],
+            [
+              "stop",
+              true,
+              true
+            ],
+            [
+              "pause",
+              true,
+              true
+            ],
+            [
+              "speed",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "globalMap",
+              true,
+              true
+            ],
+            [
+              "atlas-zoom-toggle",
+              true,
+              true
+            ]
+          ]
+        },
+        {
+          "id": "scrubbed",
+          "loc": "浴鹄湾",
+          "lens": "high",
+          "route": "浴鹄湾 · 霁虹桥",
+          "d": 130.43,
+          "progress": "75 米 / 574 米",
+          "playing": false,
+          "modal": false,
+          "card": [
+            14,
+            95,
+            125,
+            165.703125
+          ],
+          "toolbar": [
+            15,
+            643.90625,
+            360,
+            120.09375
+          ],
+          "scope": false,
+          "point": "49.68,72.73",
+          "globalOpen": "打开全湖地图。当前位置：浴鹄湾。下一站 南岸 · 64 米",
+          "loaded": true,
+          "errors": 0,
+          "visible3D": [
+            [
+              "map",
+              true,
+              true
+            ],
+            [
+              "sky",
+              true,
+              true
+            ],
+            [
+              "sound",
+              true,
+              true
+            ],
+            [
+              "help",
+              true,
+              true
+            ],
+            [
+              "joystick",
+              true,
+              true
+            ],
+            [
+              "walk",
+              true,
+              true
+            ],
+            [
+              "boat",
+              true,
+              true
+            ],
+            [
+              "air",
+              true,
+              true
+            ],
+            [
+              "follow25",
+              true,
+              true
+            ],
+            [
+              "forward",
+              true,
+              true
+            ],
+            [
+              "view",
+              true,
+              true
+            ],
+            [
+              "stop",
+              true,
+              true
+            ],
+            [
+              "pause",
+              true,
+              true
+            ],
+            [
+              "speed",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "globalMap",
+              true,
+              true
+            ],
+            [
+              "atlas-zoom-toggle",
+              true,
+              true
+            ]
+          ]
+        },
+        {
+          "id": "local",
+          "loc": "浴鹄湾",
+          "lens": "high",
+          "route": "浴鹄湾 · 霁虹桥",
+          "d": 130.43,
+          "progress": "75 米 / 574 米",
+          "playing": false,
+          "modal": false,
+          "card": [
+            14,
+            95,
+            125,
+            165.703125
+          ],
+          "toolbar": [
+            15,
+            643.90625,
+            360,
+            120.09375
+          ],
+          "scope": true,
+          "point": "56.50,42.00",
+          "globalOpen": "打开全湖地图。局部位置：浴鹄湾。下一站 南岸 · 64 米",
+          "loaded": true,
+          "errors": 0,
+          "visible3D": [
+            [
+              "map",
+              true,
+              true
+            ],
+            [
+              "sky",
+              true,
+              true
+            ],
+            [
+              "sound",
+              true,
+              true
+            ],
+            [
+              "help",
+              true,
+              true
+            ],
+            [
+              "joystick",
+              true,
+              true
+            ],
+            [
+              "walk",
+              true,
+              true
+            ],
+            [
+              "boat",
+              true,
+              true
+            ],
+            [
+              "air",
+              true,
+              true
+            ],
+            [
+              "follow25",
+              true,
+              true
+            ],
+            [
+              "forward",
+              true,
+              true
+            ],
+            [
+              "view",
+              true,
+              true
+            ],
+            [
+              "stop",
+              true,
+              true
+            ],
+            [
+              "pause",
+              true,
+              true
+            ],
+            [
+              "speed",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "globalMap",
+              true,
+              true
+            ],
+            [
+              "atlas-zoom-toggle",
+              true,
+              true
+            ]
+          ]
+        },
+        {
+          "id": "whole",
+          "loc": "浴鹄湾",
+          "lens": "high",
+          "route": "浴鹄湾 · 霁虹桥",
+          "d": 130.43,
+          "progress": "75 米 / 574 米",
+          "playing": false,
+          "modal": false,
+          "card": [
+            14,
+            95,
+            125,
+            165.703125
+          ],
+          "toolbar": [
+            15,
+            643.90625,
+            360,
+            120.09375
+          ],
+          "scope": false,
+          "point": "49.68,72.73",
+          "globalOpen": "打开全湖地图。当前位置：浴鹄湾。下一站 南岸 · 64 米",
+          "loaded": true,
+          "errors": 0,
+          "visible3D": [
+            [
+              "map",
+              true,
+              true
+            ],
+            [
+              "sky",
+              true,
+              true
+            ],
+            [
+              "sound",
+              true,
+              true
+            ],
+            [
+              "help",
+              true,
+              true
+            ],
+            [
+              "joystick",
+              true,
+              true
+            ],
+            [
+              "walk",
+              true,
+              true
+            ],
+            [
+              "boat",
+              true,
+              true
+            ],
+            [
+              "air",
+              true,
+              true
+            ],
+            [
+              "follow25",
+              true,
+              true
+            ],
+            [
+              "forward",
+              true,
+              true
+            ],
+            [
+              "view",
+              true,
+              true
+            ],
+            [
+              "stop",
+              true,
+              true
+            ],
+            [
+              "pause",
+              true,
+              true
+            ],
+            [
+              "speed",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "globalMap",
+              true,
+              true
+            ],
+            [
+              "atlas-zoom-toggle",
+              true,
+              true
+            ]
+          ]
+        },
+        {
+          "id": "map",
+          "loc": "浴鹄湾",
+          "lens": "high",
+          "route": "浴鹄湾 · 霁虹桥",
+          "d": 130.43,
+          "progress": "75 米 / 574 米",
+          "playing": false,
+          "modal": true,
+          "card": [
+            14,
+            95,
+            125,
+            165.703125
+          ],
+          "toolbar": [
+            15,
+            643.90625,
+            360,
+            120.09375
+          ],
+          "scope": false,
+          "point": "49.68,72.73",
+          "globalOpen": "打开全湖地图。当前位置：浴鹄湾。下一站 南岸 · 64 米",
+          "loaded": true,
+          "errors": 0,
+          "visible3D": [
+            [
+              "map",
+              true,
+              false
+            ],
+            [
+              "sky",
+              true,
+              false
+            ],
+            [
+              "sound",
+              true,
+              false
+            ],
+            [
+              "help",
+              true,
+              false
+            ],
+            [
+              "joystick",
+              true,
+              false
+            ],
+            [
+              "walk",
+              true,
+              false
+            ],
+            [
+              "boat",
+              true,
+              false
+            ],
+            [
+              "air",
+              true,
+              false
+            ],
+            [
+              "follow25",
+              true,
+              false
+            ],
+            [
+              "forward",
+              true,
+              false
+            ],
+            [
+              "view",
+              true,
+              false
+            ],
+            [
+              "stop",
+              true,
+              false
+            ],
+            [
+              "pause",
+              true,
+              false
+            ],
+            [
+              "speed",
+              true,
+              false
+            ],
+            [
+              "",
+              true,
+              false
+            ],
+            [
+              "",
+              true,
+              false
+            ],
+            [
+              "",
+              true,
+              false
+            ],
+            [
+              "",
+              true,
+              false
+            ],
+            [
+              "",
+              true,
+              false
+            ],
+            [
+              "globalMap",
+              true,
+              false
+            ],
+            [
+              "atlas-zoom-toggle",
+              true,
+              false
+            ]
+          ]
+        },
+        {
+          "id": "resume",
+          "loc": "浴鹄湾",
+          "lens": "high",
+          "route": "浴鹄湾 · 霁虹桥",
+          "d": 130.43,
+          "progress": "75 米 / 574 米",
+          "playing": false,
+          "modal": false,
+          "card": [
+            14,
+            95,
+            125,
+            165.703125
+          ],
+          "toolbar": [
+            15,
+            643.90625,
+            360,
+            120.09375
+          ],
+          "scope": false,
+          "point": "49.68,72.73",
+          "globalOpen": "打开全湖地图。当前位置：浴鹄湾。下一站 南岸 · 64 米",
+          "loaded": true,
+          "errors": 0,
+          "visible3D": [
+            [
+              "map",
+              true,
+              true
+            ],
+            [
+              "sky",
+              true,
+              true
+            ],
+            [
+              "sound",
+              true,
+              true
+            ],
+            [
+              "help",
+              true,
+              true
+            ],
+            [
+              "joystick",
+              true,
+              true
+            ],
+            [
+              "walk",
+              true,
+              true
+            ],
+            [
+              "boat",
+              true,
+              true
+            ],
+            [
+              "air",
+              true,
+              true
+            ],
+            [
+              "follow25",
+              true,
+              true
+            ],
+            [
+              "forward",
+              true,
+              true
+            ],
+            [
+              "view",
+              true,
+              true
+            ],
+            [
+              "stop",
+              true,
+              true
+            ],
+            [
+              "pause",
+              true,
+              true
+            ],
+            [
+              "speed",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "globalMap",
+              true,
+              true
+            ],
+            [
+              "atlas-zoom-toggle",
+              true,
+              true
+            ]
+          ]
+        },
+        {
+          "id": "near",
+          "loc": "浴鹄湾",
+          "lens": "shoulder",
+          "route": "浴鹄湾 · 霁虹桥",
+          "d": 130.43,
+          "progress": "75 米 / 574 米",
+          "playing": false,
+          "modal": false,
+          "card": [
+            14,
+            95,
+            125,
+            165.703125
+          ],
+          "toolbar": [
+            15,
+            643.90625,
+            360,
+            120.09375
+          ],
+          "scope": false,
+          "point": "49.68,72.73",
+          "globalOpen": "打开全湖地图。当前位置：浴鹄湾。下一站 南岸 · 64 米",
+          "loaded": true,
+          "errors": 0,
+          "visible3D": [
+            [
+              "map",
+              true,
+              true
+            ],
+            [
+              "sky",
+              true,
+              true
+            ],
+            [
+              "sound",
+              true,
+              true
+            ],
+            [
+              "help",
+              true,
+              true
+            ],
+            [
+              "joystick",
+              true,
+              true
+            ],
+            [
+              "walk",
+              true,
+              true
+            ],
+            [
+              "boat",
+              true,
+              true
+            ],
+            [
+              "air",
+              true,
+              true
+            ],
+            [
+              "follow25",
+              true,
+              true
+            ],
+            [
+              "view",
+              true,
+              true
+            ],
+            [
+              "stop",
+              true,
+              true
+            ],
+            [
+              "pause",
+              true,
+              true
+            ],
+            [
+              "speed",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "",
+              true,
+              true
+            ],
+            [
+              "globalMap",
+              true,
+              true
+            ],
+            [
+              "atlas-zoom-toggle",
+              true,
+              true
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "shortPortraitProjection": [
+    {
+      "id": "yuhu",
+      "width": 320,
+      "h": 438,
+      "cardTop": 0.6301369863013698,
+      "max": {
+        "high": 0.6010726968097544,
+        "shoulder": 0.6260932788081539
+      },
+      "min": {
+        "high": 0.547763854647352,
+        "shoulder": 0.5962017336780673
+      },
+      "sample": 340,
+      "hidden": 0
+    },
+    {
+      "id": "su",
+      "width": 320,
+      "h": 438,
+      "cardTop": 0.6301369863013698,
+      "max": {
+        "high": 0.5832579906898185,
+        "shoulder": 0.6044507198021862
+      },
+      "min": {
+        "high": 0.5712657866434231,
+        "shoulder": 0.5942448423392543
+      },
+      "sample": 340,
+      "hidden": 0
+    },
+    {
+      "id": "bai",
+      "width": 320,
+      "h": 438,
+      "cardTop": 0.6301369863013698,
+      "max": {
+        "high": 0.5828234901056679,
+        "shoulder": 0.5999956329202469
+      },
+      "min": {
+        "high": 0.5477638546473483,
+        "shoulder": 0.5974395600859392
+      },
+      "sample": 340,
+      "hidden": 0
+    },
+    {
+      "id": "loop",
+      "width": 320,
+      "h": 438,
+      "cardTop": 0.6301369863013698,
+      "max": {
+        "high": 0.5947398687669745,
+        "shoulder": 0.6027450007567708
+      },
+      "min": {
+        "high": 0.5816447642588464,
+        "shoulder": 0.5975494124332911
+      },
+      "sample": 340,
+      "hidden": 0
+    },
+    {
+      "id": "yuhu",
+      "width": 320,
+      "h": 480,
+      "cardTop": 0.6625,
+      "max": {
+        "high": 0.6154508650619077,
+        "shoulder": 0.6210627726308514
+      },
+      "min": {
+        "high": 0.5522928127180512,
+        "shoulder": 0.594395440863078
+      },
+      "sample": 340,
+      "hidden": 0
+    },
+    {
+      "id": "su",
+      "width": 320,
+      "h": 480,
+      "cardTop": 0.6625,
+      "max": {
+        "high": 0.5936666925181211,
+        "shoulder": 0.6024226845616453
+      },
+      "min": {
+        "high": 0.5797687577485248,
+        "shoulder": 0.5924911818802904
+      },
+      "sample": 340,
+      "hidden": 0
+    },
+    {
+      "id": "bai",
+      "width": 320,
+      "h": 480,
+      "cardTop": 0.6625,
+      "max": {
+        "high": 0.5933306456262947,
+        "shoulder": 0.5980873312509334
+      },
+      "min": {
+        "high": 0.5522928127180649,
+        "shoulder": 0.5955999805208128
+      },
+      "sample": 340,
+      "hidden": 0
+    },
+    {
+      "id": "loop",
+      "width": 320,
+      "h": 480,
+      "cardTop": 0.6625,
+      "max": {
+        "high": 0.607607034150173,
+        "shoulder": 0.6007628011391586
+      },
+      "min": {
+        "high": 0.5921072068414951,
+        "shoulder": 0.5957068790103719
+      },
+      "sample": 340,
+      "hidden": 0
+    },
+    {
+      "id": "yuhu",
+      "width": 320,
+      "h": 568,
+      "cardTop": 0.7147887323943662,
+      "max": {
+        "high": 0.6806444241377668,
+        "shoulder": 0.6492775635809716
+      },
+      "min": {
+        "high": 0.5704095396337616,
+        "shoulder": 0.6358242192012582
+      },
+      "sample": 340,
+      "hidden": 0
+    },
+    {
+      "id": "su",
+      "width": 320,
+      "h": 568,
+      "cardTop": 0.7147887323943662,
+      "max": {
+        "high": 0.6392852854596125,
+        "shoulder": 0.6436746943843459
+      },
+      "min": {
+        "high": 0.6164887085862982,
+        "shoulder": 0.6339635525294857
+      },
+      "sample": 340,
+      "hidden": 0
+    },
+    {
+      "id": "bai",
+      "width": 320,
+      "h": 568,
+      "cardTop": 0.7147887323943662,
+      "max": {
+        "high": 0.6395521831132952,
+        "shoulder": 0.6394334058961333
+      },
+      "min": {
+        "high": 0.5704095396337652,
+        "shoulder": 0.6370015127129741
+      },
+      "sample": 340,
+      "hidden": 0
+    },
+    {
+      "id": "loop",
+      "width": 320,
+      "h": 568,
+      "cardTop": 0.7147887323943662,
+      "max": {
+        "high": 0.6653131029444372,
+        "shoulder": 0.6420504358405599
+      },
+      "min": {
+        "high": 0.6380996514174067,
+        "shoulder": 0.637106005496668
+      },
+      "sample": 340,
+      "hidden": 0
+    },
+    {
+      "id": "yuhu",
+      "width": 375,
+      "h": 667,
+      "cardTop": 0.7571214392803598,
+      "max": {
+        "high": 0.7423860876921197,
+        "shoulder": 0.7063697679035762
+      },
+      "min": {
+        "high": 0.5892312721080661,
+        "shoulder": 0.7001731650524154
+      },
+      "sample": 340,
+      "hidden": 0
+    },
+    {
+      "id": "su",
+      "width": 375,
+      "h": 667,
+      "cardTop": 0.7571214392803598,
+      "max": {
+        "high": 0.6843279108272189,
+        "shoulder": 0.7083710395284183
+      },
+      "min": {
+        "high": 0.6527861194065991,
+        "shoulder": 0.6982326128181898
+      },
+      "sample": 340,
+      "hidden": 0
+    },
+    {
+      "id": "bai",
+      "width": 375,
+      "h": 667,
+      "cardTop": 0.7571214392803598,
+      "max": {
+        "high": 0.6848727524328614,
+        "shoulder": 0.7039399862071115
+      },
+      "min": {
+        "high": 0.5892312721080734,
+        "shoulder": 0.701401489348543
+      },
+      "sample": 340,
+      "hidden": 0
+    },
+    {
+      "id": "loop",
+      "width": 375,
+      "h": 667,
+      "cardTop": 0.7571214392803598,
+      "max": {
+        "high": 0.7208042498906067,
+        "shoulder": 0.7066735301224452
+      },
+      "min": {
+        "high": 0.6830580727300062,
+        "shoulder": 0.70151052963244
+      },
+      "sample": 340,
+      "hidden": 0
+    }
+  ],
+  "lookAheadComparison": {
+    "n": 260,
+    "old": 15.662,
+    "after": 43.896,
+    "medianGain": 26,
+    "minY": 0.5962208539176329,
+    "maxY": 0.7701699915775146
+  },
+  "limits": [
+    "Chromium with SwiftShader and simulated touch; no physical Windows GPU or handset performance claim.",
+    "Frustum and HUD projection are mathematical checks, not proof of exact real foliage visibility.",
+    "The project uses existing terrain and authored scenery, not a field survey, photo scan or evidence of AAA quality."
+  ],
+  "independentChecks": {
+    "atlas": {
+      "inputSHA256": "9fbd4238ebe092a65fe55d70f550b5fa1cb87936241389689fc682e31309cd78",
+      "actualOfflineFullscreenFallback": [
+        [
+          "WebGL2",
+          true
+        ],
+        [
+          "desktop fullscreen fallback (real F handler)",
+          true
+        ],
+        [
+          "desktop-fallback-map map current pixel",
+          true
+        ],
+        [
+          "desktop-fallback-map paper map not occluded",
+          true
+        ],
+        [
+          "desktop-fallback-map 31 list-backed sites",
+          true
+        ],
+        [
+          "desktop-fallback-map webgl error 0",
+          true
+        ],
+        [
+          "map visible during fallback",
+          true
+        ],
+        [
+          "map Esc leaves fallback intact",
+          true
+        ],
+        [
+          "Esc exits only page fallback",
+          true
+        ],
+        [
+          "tour-open map current pixel",
+          true
+        ],
+        [
+          "tour-open paper map not occluded",
+          true
+        ],
+        [
+          "tour-open 31 list-backed sites",
+          true
+        ],
+        [
+          "tour-open webgl error 0",
+          true
+        ],
+        [
+          "actual yuhu tour retained",
+          true
+        ],
+        [
+          "390-fit map current pixel",
+          true
+        ],
+        [
+          "390-fit paper map not occluded",
+          true
+        ],
+        [
+          "390-fit 31 list-backed sites",
+          true
+        ],
+        [
+          "390-fit webgl error 0",
+          true
+        ],
+        [
+          "390-center map current pixel",
+          true
+        ],
+        [
+          "390-center paper map not occluded",
+          true
+        ],
+        [
+          "390-center 31 list-backed sites",
+          true
+        ],
+        [
+          "390-center webgl error 0",
+          true
+        ],
+        [
+          "390 center closer",
+          true
+        ],
+        [
+          "390-plus map current pixel",
+          true
+        ],
+        [
+          "390-plus paper map not occluded",
+          true
+        ],
+        [
+          "390-plus 31 list-backed sites",
+          true
+        ],
+        [
+          "390-plus webgl error 0",
+          true
+        ],
+        [
+          "390 zoom closer around centered point",
+          true
+        ],
+        [
+          "390 zoom out back",
+          true
+        ],
+        [
+          "390-reset map current pixel",
+          true
+        ],
+        [
+          "390-reset paper map not occluded",
+          true
+        ],
+        [
+          "390-reset 31 list-backed sites",
+          true
+        ],
+        [
+          "390-reset webgl error 0",
+          true
+        ],
+        [
+          "390 fit exact center",
+          true
+        ],
+        [
+          "390 tour position retained",
+          true
+        ],
+        [
+          "touch close restores exact paused tour and camera lens",
+          true
+        ],
+        [
+          "projected paper target maps to same list id",
+          true
+        ],
+        [
+          "touch chart opens matching scenery or highlights same list entry",
+          true
+        ],
+        [
+          "offline without request failure",
+          true
+        ],
+        [
+          "no JS/console errors",
+          true
+        ]
+      ],
+      "sameSceneAndCameraAfterClosing": true,
+      "touchCanvasWithoutWebGL": 17,
+      "locationsInEachLayout": 31,
+      "canvasLocationChecks": 217,
+      "atlasUIGeometryChecks": 220,
+      "noPhysicalPhonePerformanceClaim": true
+    },
+    "motion": {
+      "statements": "Real route, Three.js camera, and verified host proxy geometry; no display, leaf alpha, GPU, or physical site claim.",
+      "testedFramesAlongTheYuguTrail": 5541,
+      "bridgeShoulderFrames": 1170,
+      "bridgeMinBoom": 1.864,
+      "inputOwnershipCases": 60,
+      "follow25": "3f8c1eddd9f8db0825192e8589a9c0d30579ba75b65603856891e4f9b25ebfd9",
+      "comparisonKeyframes": [
+        {
+          "screen": "desktop",
+          "old": 7.594491,
+          "new": 1.024145
+        },
+        {
+          "screen": "portrait",
+          "old": 7.447384,
+          "new": 0.310862
+        }
+      ]
+    }
+  }
+}

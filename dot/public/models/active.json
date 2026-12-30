@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "world": "westlake-enu-v1",
+  "assets": {
+    "su-stele": {
+      "anchor": [
+        -845,
+        128,
+        1.12
+      ],
+      "near": {
+        "path": "models/su-stele/3b1b8cb1a3f74f154760fefdf5e32650f7a31c7465e92b547064371b8b38355b.glb",
+        "sha256": "3b1b8cb1a3f74f154760fefdf5e32650f7a31c7465e92b547064371b8b38355b",
+        "bytes": 1237556,
+        "range": 106,
+        "triangles": 40348,
+        "extent": 12.033
+      },
+      "far": {
+        "path": "models/su-stele/ceb2533469c05a4a95352dc101ab8aaaa05320cc5cad2fb04fe90827245b5fda.glb",
+        "sha256": "ceb2533469c05a4a95352dc101ab8aaaa05320cc5cad2fb04fe90827245b5fda",
+        "bytes": 274844,
+        "range": 490,
+        "triangles": 5052,
+        "extent": 12.033
+      }
+    },
+    "yuhu-jihong": {
+      "anchor": [
+        -994.128,
+        -1739.27,
+        0
+      ],
+      "near": {
+        "path": "models/yuhu-jihong/77b30e7885f6cecda6ec668d6f416d3b673502cc89013937a774e28531b421f9.glb",
+        "sha256": "77b30e7885f6cecda6ec668d6f416d3b673502cc89013937a774e28531b421f9",
+        "bytes": 6018388,
+        "range": 152,
+        "triangles": 82170,
+        "extent": 65.648
+      },
+      "far": {
+        "path": "models/yuhu-jihong/fdf9d54692476b4459aae21dfd04b7182f102b0f97ac2bd893bccdd819e53be9.glb",
+        "sha256": "fdf9d54692476b4459aae21dfd04b7182f102b0f97ac2bd893bccdd819e53be9",
+        "bytes": 1724528,
+        "range": 650,
+        "triangles": 29166,
+        "extent": 65.648
+      }
+    }
+  }
+}
