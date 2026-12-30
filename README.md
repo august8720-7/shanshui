@@ -13,7 +13,7 @@
 
 ## 在自己的电脑上运行
 
-Windows 上使用 Python 3.12、Node.js 24 和支持 WebGL 2 的浏览器。下载并解压仓库，或用有访问权限的账号克隆。在项目根目录打开 PowerShell，首次运行时联网安装项目依赖。
+Windows 上使用 Python 3.12、Node.js 24 和支持 WebGL 2 的浏览器。[下载源码压缩包](https://github.com/august8720-7/shanshui/archive/refs/heads/main.zip)并解压，或用 Git 克隆仓库。在项目根目录打开 PowerShell，首次运行时联网安装项目依赖。
 
 ```powershell
 npm.cmd ci --prefix dot --ignore-scripts --no-audit --no-fund
@@ -40,7 +40,7 @@ npm.cmd ci --prefix dot --ignore-scripts --no-audit --no-fund
 
 这项检查会从选景页分别进入两地，验证返回、地图、路线限制、索道和西湖上下船、湖笺保存等操作。输出放在 `huangshan/.build/` 与 `dot/.build/`。可查看[独立副本的入口记录](docs/shots/github/gallery.json)和[黄山路线复算](docs/shots/summit/checks/routing/routing.json)。
 
-私有仓库保存可编辑源码、运行所需模型与地形、依赖锁文件、测试和精选实机图。历史压缩包、本机工作记录、原始录像和生成缓存另存。原工程的 `--full` 还会比对历史提交和原包，只能在保留这些材料的环境中完成。
+本仓库提供可编辑源码、运行所需模型与地形、依赖锁文件、测试和精选实机图。历史压缩包、本机工作记录、原始录像和生成缓存另存。原工程的 `--full` 还会比对历史提交和原包，只能在保留这些材料的环境中完成。
 
 ## 地理与许可
 
